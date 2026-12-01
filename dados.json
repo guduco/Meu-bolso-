@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T11:28:11+00:00",
+ "atualizado": "2026-12-01T01:50:26+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "26/11/2026"
+   "data": "27/11/2026"
   },
   "ipca12m": {
    "valor": 4.63,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "YZi Labs aplicou mais capital em robótica do que em cripto nos últimos dois anos",
-   "fonte": "cointelegraph.com.br",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTJSalRWNkxqNTgya05HaVF2aVdwTzMxY3N0RUNwWWF6aE9zTngza0pIWmRFc1B4WEptanZXTDFaTXhpeW5ubUZKMk9lb1dhdkx6ZmFsUHRwSVFQTHg2cmlOZENyYlVpaWc2Q0hnejVaVmNKQlhjWXk1SGpwb3ptbHhFUGVWaFVoNDNXMTNoNWtGQQ?oc=5",
-   "data": "2026-11-30T11:25:47+00:00"
+   "titulo": "IBGE atualiza cesta de produtos e serviços que é usada para medir a inflação oficial no país",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeGtLVHYyb0hQRTVrUXVjSEJOTkJMMURlLS1DanV3SmVZaGFZRm0ycW9QVkE5UVV1eUFGRTNxdEJPQ2dQRUhnX2dEMGFpSkxXeGR1bVZaR2kzTnVIRm9hQk03LXFnQ0hHek45cnRNTFVVejN5N2NRa0xaaW5WX3ZoYzNxb0p0ZDdBNVVZX3ROYUo3bndDV2prWGFyenZ1MVJjZHkySEtRa1VxbnRjcWJwOG5CelVZVXMtTkRsZkhwRTlGXzRVVE5YakMxRDczTm11c180ajRTc0s0ZGlNOEJjc0ppNG4wY3ZWR0HSAfgBQVVfeXFMT2FsV0FWdVJpY1l4NXVnSkpaUzREMVVnaFRKeHZPWWJxdWxXRlRmMkdVbnQzcHlScHphSXhpYktZd0RKMWpaMEpCSzdxejVHd3pnZ1FKcXNiNlp3enh5UkZ1LS10bk52dElybnNITTBHdTlER1BkMXlZZi1MeHk0ODIwajREWHpqclZHSm1URzlwVHl6eU9vY2RSdm43WmFIb2xMYmFKZkkzRVJCcFU1bWkwTzlXYmpELXluRnRiWklYcE9ielE1cGppbXQzb2JzY3YtU0JaYlF6T0NsWk44NHQ3WGxjN202YXVoU25fNTVoU1RZeFJ5RFo?oc=5",
+   "data": "2026-12-01T01:00:43+00:00"
   },
   {
-   "titulo": "Servidores aprovam venda de terreno e novos investimentos no patrimônio do SISEPE-TO",
-   "fonte": "Canal 63",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSnc2TzU1NkRYZzRzNHEtOTEtcURXcHhLclczSk9OcnhRTTRvVF9xSkhpSEhQcEVOeDVXTF95Wl93ZHpBcU0zTW9jZlk5UEtRcGZTZ2RsZnpDV3JNS3FUalRBekUtdkpyOW40dEdPZG5TVE5Ldzg3R1p4Qm1VbHVaaGZsLXc3OEo2czlraWJjMkFLQlNWd1Y5UWRzMFg1NXozeTV1OUlzWDJHNDl0bjdBSUdfZHdZNXQ1SF9MSg?oc=5",
-   "data": "2026-11-30T11:18:00+00:00"
+   "titulo": "Quando o juro passa a alimentar o risco que deveria conter",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUhJamRQYmVEZTdhTFN5Y1B1NlM4UW1OX2gzM1RBWWNXc3JKNURIX08wUGRuZWZ0MEVvSk1WWnBjdzJHWGdqRWttM19Vd0Z1aExiQTBCdFRMaG9yZ29MNVhmWVFrUWRqelJYVjF1MGtnSVo5eTFzaHg0VE03Ry15MXpZeWZGSXdfQlVXYVpydE1uTmZkVUJlN0lhY9IBoAFBVV95cUxPTXRVUXhfbl9HLVlUSFVFNHdtN2FLWjJLb3FOSkhpd1pwNWZ1T3hDYlRrYXQyZHctdU1teFZyVVBCVC1CbHFtanJOeFkwTlBMejVTcXRaX0lPZmI3Y01zSll2S2FvWklaQ0c1X1lhRjlrUWxjWEk0UXd4M19SSHlGUXdzc3VXdGJwRkVwY1F5VDFvdk9NbDBNT1doMDFicG9z?oc=5",
+   "data": "2026-12-01T01:00:00+00:00"
   },
   {
-   "titulo": "O desafio de conter o capital especulativo, por Luís Nassif",
-   "fonte": "Jornal GGN",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0FFUzlFSVVGek5EekhoYW1WeVFvTVNkY3VOTGtocG4zbVdYWGpUWHFCaUtFWHpJM2JDcVQwT1VveDlOc2IxR1JoblQ2LVEtTTJ3emI1dXVLRHk3NWlqaklxNGhwQllYMDNSN3A0OXhMX09CU2g2azc1b2c4MkhlYklvc1FYWkZDbzRwRVUyZ2JTQjBqTU1RbXpEOEFCZGkzU29Z?oc=5",
-   "data": "2026-11-30T11:18:00+00:00"
+   "titulo": "Por que dólar e Ibovespa subiram juntos no fim de novembro",
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHU4UUVLLWItd0hKVzA0OG5keEtrV1FEN0VDczJJNzdlOTMyT1VmTFF4VHJnY0Naek50Mk1PaUpVWmV2WV9qR3BxSEw3b3R1UExJVW1GTEVjaVFRSmJBOU53RnFjYUxOS0tnTnk5R0Q3T0R6ZUY1UzFZaW50NkVlc2xvV3VUSWZ5OFdNOThDZWIxSEl0c2gyNkI4WVlkWlNOQ2hWYUFtUkkweXdT?oc=5",
+   "data": "2026-12-01T00:57:00+00:00"
   },
   {
-   "titulo": "Dólar forte: porque continua a valorizar e o que explica",
-   "fonte": "DECO PROteste",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDBlZ09rWHZIQWxfM1c5WkFFYnVRNXpBVGkxSVNJRlhUa1JWODZMbnZOWlg2WU8yZVRnTngyN19GdWxOZm4tZzQ4bFJxY04yd1NBUXkyeVl4ZkFleE90cjFTTG9xT2dxalE5ZlJxdFB5T1pUemVOaWlEOTBzNS1HVi1qU0RQdGZsVGxkR3hab2NVX0Zoa3dHc045NGR4Z3hEQTAwY19lN3lhYmVOUmwzaDBySnQ?oc=5",
-   "data": "2026-11-30T11:16:57+00:00"
+   "titulo": "Lucas do Rio Verde atrai novos investimentos e fortalece posição como polo agroindustrial e logístico",
+   "fonte": "Prefeitura de Lucas do Rio Verde",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ieHdtSjIyS1RYMmR0S2czVzNjM2dCbDI1bXA1Y19MTzdfc0lFd0pzbHZxdUg1WjF0eXpYdjNIbnFxMTk2VmFmb1BCNUY3eUFqZHh5STBqTk1UZWdKLWJiYUJuaw?oc=5",
+   "data": "2026-12-01T00:46:57+00:00"
   },
   {
-   "titulo": "Inflação abrandou para 3,4% em novembro, quebrando ciclo de subidas de três meses",
-   "fonte": "SÁBADO",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3FqY3JZSWgzRWVjUnhhYjhCSy14eXdLMkJtZXJyMTVyam1fLUY5N0lDMktiTjdpLXhrWWdGcXBsWkJlNk8xTU5SYmh1RXFRSWQzNmtLRnVKalRGREJXZ21Pc1U0YnZQZkZLczFUaGIweHBPTzAtOXpaNkJQWVlYUjIweWZtU2pTcHpxRTg3RVVycklLbDl2bVk5YWlnZDNXQ1p5b3JBa0Faa0FYb3F6SFpmUXc5Z0w1N2fSAbQBQVVfeXFMTjJXNU5YQ0lOcjFCdVZicHFIZGFzWHhKMVBaTUNlVzdLYWFPOXRZSmE4Nk1hd2NQQTJSOEJWUUpuWWdOUl9sREk0STVXeDUwR1NPMjZtQi1fUUZ5eFRiZlZjOU9pMlNrd1JxclAtN0ctRHVzckloZV9hbmt5SGd4Z0VRdFliZm9RRE1DRHRuMkpDbXF6MVhXR1NMdmNRMTNWNmVhbGJGYkl5TVRGaXc0bHg1Ukhi?oc=5",
-   "data": "2026-11-30T11:16:41+00:00"
+   "titulo": "Logo que assinou a venda da CSN Cimentos à chinesa Huaxin, Benjamin Steinbruch começou a negociar com os bancos uma espécie de antecipação dos recebíveis do M&A — uma vez que o cheque só vai cair quando houver as aprovações regulatórias.",
+   "fonte": "Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LR3o2cVpZNVA1WVFZVm5sa1ctNHotT0VlQTR2WmkzTzVSOEhYM2ljT3kyTzJwX1R6eHRPcGdQUzdSMkQtX25SZnBnVHFNU25SWnc?oc=5",
+   "data": "2026-12-01T00:43:51+00:00"
   },
   {
-   "titulo": "Taxa de inflação diminuiu para 3,4%",
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFBzbFdyNG4zejlsWlNaOXlyb2Z2R3d6SGVJZkduR0FzX3ZDNGZ6ZmpRcXdBQmRmaDVPT0s3U3FXd1JqbUYyRTJ1UXJpaTFfRTJZdHlOZFh0N2FuSVlCYjYteUxBWTRKVlZkYjQ0OVZIOWFaSWJENWRlN0hlT2MtQ0V5ZW10TU0?oc=5",
-   "data": "2026-11-30T11:14:28+00:00"
+   "titulo": "Tendências 01/dez/2026 | das principais ações da Bolsa",
+   "fonte": "XP Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWpEdlhuTkVYMFpEaDJsSUNSRFk3THByT0pOZkNlUUVhT0pUWllOTkJ4NGpFN3Ywc1I5dkRpaFA4OXp6TVFTc0ZvWTBad3prSllXdzliOVZ4VXl6QnhNdTdhQTBWMGxjYlhBNHpzZExUVmJncmRVNjJpd2F5SFd4NTE5QXRDMWtUTFpoZFQtM0ltajJqMVVRYXZjc21HUjNodHN4Sk1hY2VqNzZ0Rnc?oc=5",
+   "data": "2026-12-01T00:39:20+00:00"
   },
   {
-   "titulo": "Inflação deverá levar maioria das pensões a aumentar 3,4%",
-   "fonte": "Jornal de Negócios",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVzdHd3daVEhXNXVWWm9KUkphay1JWHJQUzlGMzg3ZXM1akJnQmZ3YVZJck5uSDAzaENVdnRYRTVacU8wbXc1NWpFLWp4NkE4LU1SVmV5dzBiMWUzdlR3SWcxSTZqa1NSd2JvMmpXOUZ3VXlfcnA3Q3VBcDZxSW5lSWtlRVJBREExa3p5RGI5Ml91b0lydV94VF9uRkNBUTlSbG1ERGhwX05mT0MxZHExcUJoUVZQSWV0ckhIMDdQaw?oc=5",
-   "data": "2026-11-30T11:13:16+00:00"
+   "titulo": "Esporte apresenta programas e investimentos na transição no RS",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNEdKR1NjZ25GZDMwUVlFT3RXQlFEVmFSX2V2UXUwVnhKZE1acHc3cTdqbnJnNXIxSE9QREJlem1YbDBVVGdLcTFCcm9leEh6UWRDc1dUUldldWd4UHNQUHh4djJ0dDhqeVpXTnF4Y0JleXF5NDRYZTNtZVJKdnU1aHoxUlJNTGhDMjZDc3M1MGNmc3JybldhQUk0YzlTdXhHSVFMRzFCM245Yk5BcVM3SWpuanY1SjFGQWczXzA4ZjF3ODNLckloTg?oc=5",
+   "data": "2026-12-01T00:38:00+00:00"
   },
   {
-   "titulo": "Estado disciplina investimentos do Fundo de Equalização Federativa em saneamento, habitação e ensino superior",
-   "fonte": "Cleber Toledo",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3JxN1U5X3R4dXhhUjBlX1pWc01jc3UtMUdjWlprellaNC15T195OHRDLUJwQWd6SVRTQ0liT2xHQmU0Rl9yMGgyUTFYc0RhZG5ydHhWUkdidWdldGpZNTNGNVhwNUY3dHBocmVSM19faW55cEppdjVPeTZWclJDSWdwaUtsY3dLeE9GQ29iejQxd25hSFVSSmJnT1JlR2MwT3RTVmhxRmZnai1BUG1DT0hOOW1EY0tldHlsVVpHSE83YjZrOG5xWVhhQ3U4d2pnY3dTOGRfV2JZbDdWRUxFSA?oc=5",
-   "data": "2026-11-30T11:10:00+00:00"
+   "titulo": "IBGE atualiza cesta de produtos e serviços para medir inflação no país",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnFBSnZrODJaU19ydTZNeU96MWlaWUF1RVNQdDNnWXFKbUw0MmZVdmtQQ1B5cFJQLURoaUd5emJoQm9XVWlVUUVhUUVxNllXTldNcG93Nm1raUt2RnVnMTdWSkItX0d6WUpwWXNNeHNJTV9xaTFzbzRUUWI1NDRnYzVtSUdRbkpldlJ0WUZHUFZ4VDdncDVrQlFZOGlhczZUV1ltWXdiZmU5WXloeGVsMS02NkR0NTB2S1BrU0xEcHdIUTU3VklV0gHWAUFVX3lxTE01RWFuOGZfQk53c09SNDlyX0FtejR4U0twR2oyaHRfQjM2elBOdFYwTFQ3Vlh0T3Z1TWhFcXlxNkxmRkxXQzhCWkxwT3JCd09DMVZkZjZJdzB4QjBiODFiRFdYZmlvSmZKUFJIRnhMUmUzR3d6VlJwLThGRldLczRGbzg0amduUjNQYmk2MmxOcXAzZFVyOE9tdFQxdUxyaXJnVzVkOHNrVkVjZW5EQ05sUlRGbFVQTEhuYU1YMWFBVGVqWVF4Mk1jTXhaWGl3TnZfSFdpcWc?oc=5",
+   "data": "2026-12-01T00:23:09+00:00"
   },
   {
-   "titulo": "Fim da escala 6x1 pode somar 0,5 ponto ao IPCA de 2027 e reduzir PIB, calcula Daycoval",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEZ3UmJIbWF6S21lOWc1ZHV4R3BOMFA2SXVUaUU1TWhBSW1MOFZjWkRoMTlKTjhqc2t3amlpTTVMZ2tfYWpJUlRTb01LYkg2LUx6LVE4STdCZnVGN1RtVzhWSGdnWGs4alRTLTZFUERhSzM3WTJsV2VaYnFKOERIbWdMU21vTC0weVpGWUFENzU5THZ6QkxCRnFYenpwREE0MkQ1dmVqS2t3LWpOUkk5T2ZTRXZtbFJPVnRNeWFZbmRuM0Zr0gHYAUFVX3lxTE5MaEJHSVhHZ01ibG9vNDl6S2Zsbk1PelBuT0szTG9UdXl4by1SYjhtNVJ4UGNCRUtQNXdLMDBnYm9ISmpDSFJQVEVFMWRENGVPWVY0dWkyQk8zSV9NLWF2S1owNnB3ZzRGX190Q1pvZDZHVkxBOW1MYVdyS3RjTzVWTmJCRGNqR2hHRVZMdHhNU0dfaWd2LVpESC1rbktIZVhyTUFSdUF5M0dNQm9wNWxSaWR3bnFyRU9ZMjlWYTNwZGItQkt5QzhLby1NVVlGTWd0eVB1UkpQeg?oc=5",
-   "data": "2026-11-30T11:09:10+00:00"
+   "titulo": "Dólar abre em alta de 0,85%, e Ibovespa sobe 0,31% no início do pregão",
+   "fonte": "Acia Araçatuba",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX29JLTdlWUpYa2tlTjdvdXAtZG5rZUd1Njc0RTctNlU4ajFZdGNkUHVORnYwd2l6QnA3UU9rRTFxN0RHRDB6SmRkYTNkamhhY3Fqd1FhLW15OXdfTjdHV29qQ2ZCOVFoaTNTbU1mbUZEaU5DWXlscklvNmhyd2U1bVc2NHM?oc=5",
+   "data": "2026-12-01T00:12:53+00:00"
   },
   {
-   "titulo": "Inflação abrandou para 3,4% em novembro, quebra ciclo de subidas de três meses",
-   "fonte": "Jornal de Negócios",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWZmQU1Gc3BHenRaZXk3VUpUeFJqQ2x5d0JocGpCUURwd2N6UFk3MlJUay1jOUYwSlN6V19ZQ3k2UXliSFRaVEpTdVBtSGtjcHQwWVh4bHZwUWs3dkRXZjA5YzlXRDlRR3Y0MU1CYVU1NVBuY2x5dTJVOVF5MWtRc2pzWXpTaDNyZHNQMlBkOGphekdvbHFIVTJBYUxOOWxnQ09uSWtTSElpbE8ydGlEOXVrcFVTMjBZdGhDTG9ZNGhKWjTSAb4BQVVfeXFMT1ZIRDE5bHk2LTlxZTVvNkxaazluWTVCX0V2MXkydzJFYkpDVUFfUko4VEM4REVGd0ZoaGxEWGhOVDd5SkN3ZUhYS2xYZ2dla0pDN0xHQzlRZGdRQlVwckNkX3cxdENoLVZSaTU5ZFBzMnBQOFhTV2pqTDFLSlFaRThmSGI4UjZ1NnFBZWo1cEMxa0pUSjVwWHhkWlVjN0xraHFlZTBMN1VudDlJS0tpQmozQUFYdFZsdDM5ZHhjdw?oc=5",
-   "data": "2026-11-30T11:06:38+00:00"
+   "titulo": "Ibovespa fecha em alta; dólar sobe 1% com Ptax, leilões do BC e avanço no exterior",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82SjdCSWt4dVdFLU1OejdDbkl6ckJodjhGXzVHS3JBbEV3NUpudy1fUTBZN09DQ2FGSkMteEtWd1V3MzFhUUdZWlphLWdaaWVYM1NQeXVsX2ZQM2FQSGxyOXVndlVPUVI1QkxkMXVqM042Y3JqLXdF?oc=5",
+   "data": "2026-12-01T00:06:00+00:00"
   },
   {
-   "titulo": "Guarda Civil Municipal de Paranaguá receberá 15 motocicletas, 161 tasers e nova viatura",
-   "fonte": "Rádio Ilha do Mel FM",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU0dfWEN6Njl0eERVSUhFRllBNkI3TmZEa21JRTBzSGxzb2d3QUtQQ3RuSkVBQzNLaDFrVnVXQXhtN0pBUnFwS3BKbnY0ZTI5cVNBVXhLRlYtVmtONHFtLVdSQ1dpRlJVQ3N6Wmh0Y1NGbEtFYlZoSUxjaTBTS3FVTW5KM3FXUWszdXQ1Sll1eVVtLVZ3UnFrbXhETFZmZURieE5MeE10TGMtVFFyVjM3MXB4eVc?oc=5",
-   "data": "2026-11-30T11:05:56+00:00"
+   "titulo": "Dólar sobe 1% e fecha a R$ 5,57 em dia de Ptax e dados de emprego",
+   "fonte": "Brasil 61",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjZkYUlNVWJwRkJlVFVNb28zdzY1V0l1RlVTZU40YWlobDdwRC1feHdHWHVPOUZyU2NVbURzXzZIcjI4WVJSNEJaYy0zZGRXOHhtYlZpOUgwOTc1Yy1xS21rM3pCUXJmWjJtZl9BZGRfLXFtOU56WTR2OVp5Wjl0RkRJdmw4elhGWktUMTdOOXZfU2Q1WG4xYjFGUGd6R03SAaQBQVVfeXFMTkd4bkF5VWdRNkNUMHpDVXlGaXpzcnhqUTJMN25OLW9SSEluQ01uNmJPTEYtbEdscmpSMmQxdDNKS2wxdExmT2hxUlU0TFEyM1FObVl4VEQxZkp3N19xUk9HdkZzMlgxOFJoaU1GeWZqd3luVm01WGhjaFFwUG1SZ2hfQ1R5MmE5T29nU1BsRjltTENYZkhmTlNSdG5TRDRpbmNicTc?oc=5",
+   "data": "2026-12-01T00:00:00+00:00"
   },
   {
-   "titulo": "Setorial Petróleo e Distribuição de combustíveis | Nov 2026",
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdS04NjN0OGxuYjJqVkxlbmh0eG5lTVhuWmNYMHBXSVVUTE54WWg5REQ2aEZUanB5djRFVXBGQkpYYXNaTzdBVEZETDBMM0lRVXl5cW5IRGtBY0F4R1p4T296WUpSWUxMM3Q1cnFlUlllUnlneU5xUUN2NmU2bjJ3RnNfMW1XR0x0QVBB?oc=5",
-   "data": "2026-11-30T11:02:08+00:00"
+   "titulo": "FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlV3dXFaeFk0UzlGUEFUSDAwVkFldGZkV1VNQkZmNEtEbXpBWEZYc2hSZGpBa3FQRERjS3pQaDBDX01zWFQ5d19GQU9HeGxtbGJfeEhvQ0lPQjhqTEJKZ0RELTFtLTRkTVo0TzlsV3BWUkxHUTlWTEV3d2hHRzY1M0FSWEtYZDAtYmR1MGhHeGJrSjN2OGlUTzFOdE1GZ0VYZ0dPM3N1N0dKUEUzYU5jdFZJSjRTU3E5ckhnS05QbjVxWkF30gHKAUFVX3lxTE1VREk3NXhIdk90bUZMbVZ3SDkwczVmQzU3NUhhcUFHQkVzQVpYQzk2T3ZEY3pBLW9udm5aMGlaTTd3aFRVV3NuRWtrcnVWVV9pakg5akdLU0p6M0dOWXdOVGpQQkpKaExuaEVRM2ZsNVFIMExDMlJjaE92QUpxZnBUd1ZVSG1mYk9Sd0ttUmVndVRwTU5nSGdwWDhNOWpUR3NsSUEyOEFWTXEwU0V6NDB6dk9RLThiSldXMnNnRHVOQjEtcU9zeWFPS3c?oc=5",
+   "data": "2026-11-30T23:49:53+00:00"
   }
  ]
 }
