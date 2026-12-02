@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T19:06:54+00:00",
+ "atualizado": "2026-12-02T15:36:48+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "30/11/2026"
+   "data": "01/12/2026"
   },
   "ipca12m": {
    "valor": 4.63,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Reforma tributária pode pressionar inflação em 2027 e dificultar cortes da Selic pelo Banco Central",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFRoVVRJR1lLdnpDVjBvNHhkVTF1bERaTlRhbEVKS3d0TmFDU0t4QVR5WFZLZFNkOWNKeTdqX01LYmtNT2ZnaXktQ242bXdtbXJjVk1BekJBMV9NdGdBcGxjUFkxdl9PUi1nbkZycjNqWHktMVVFQU5xc2cxeTRDN2h4Tnd6NHBOYVg3bFZtLXFsTlZmR0NRZ2VyLVVZUTltX256bjJpYU81cTBPUDZuYmtRSkVpeTFxY3VwVTRXRkpPUHhEcTQ2R2VTN3NiU2c5?oc=5",
-   "data": "2026-12-01T18:56:46+00:00"
+   "titulo": "Prefeitura de Barreiras fortalece investimentos na saúde com entrega de ônibus para TFD, Unidade Móvel do Consultório na Rua e novos equipamentos para Atenção Primária à Saúde",
+   "fonte": "Prefeitura de Barreiras – BA",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRXZ2MjUzWWg3SkZKcDhKUWI3RXd2N2FpOWxTSU9UWjFwUE1fQ0ZjMGFnUkNCbDZzczZKUzZxZmh2c2I3dWRxLTh4dExJOGM4NExUeDB6VDhTRDBnaC1iSlQ2QWxkcjM3VnJvby15TzlqQ21qcTJscVl5dGJyRDZlcWRrSTQwd3JVNFNodTNvajFqTzBNYkpJVVdPNmZnVEx6LXNNY3J1a00yRDRFNlVnR2xXeHJxcHg1Uk5PVzZBbFlENjlCcWgyUTlnU19ON1B1SWtKeG1IbXJYeTlWcHNwcXBPX0JyQ1JqSG9xYnIxVnZsRDlEVXBfeDhmVXBMaWlIMUhzRjVVOFJVYzYyR2lyWjhMMmwxMHE0NVJRUEVCSVJzUFNKNEJER1p5Zw?oc=5",
+   "data": "2026-12-02T15:35:19+00:00"
   },
   {
-   "titulo": "Ibovespa cai quase 2% e dólar vai a R$ 5,58; mercado repercute falas de Trabuco na Febraban",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzNvMHAtbGRkWWJVWmg1U0FwT2cyY1p0eHdmSDNqZEVnWFJuWEd1YUlGbGExem5MQ0dSWTRJU2ZhbGEtbEUxOGJlTE5VVW1RWTNxYzVhaDVOZnUzaDA4SHZZS2dfTEFhRmV6TWFyYllFNGQybmpKWDRoLTFPU1ZieW92RjR6ajdOWFFfT2RTRlg4UHhqWXBZblpFdlJmcXotdFdPUVVvSmViZW1vTEJPTmJQTnRXdklrT2ZmeUNjRXl1Qml4VTV0QWgwSjNpTGwtRzM4bVNpY21CVGlZVGfSAeMBQVVfeXFMTWkyVy1DSTJrLUNNdl9lcnNOUXhTNVprQVpacFVVWlVzRmlza094SEVVZUVoeTZEZjJCSjl6QnZEd1lBOG5pa3Yza3FTVWxvc2F0NjJvQWRyWUFiYmJFSmhFMUlKeVRYV2VSUlYxU0VLT19JVUl2eXN0NmJlaXpOdnZvd1NRSURQSkU1TmhCamVlSTlhZVQ5WjNmZEhRU05DRUxRdlVvclNrS085d3RWRUpGOWhKSEt2Sm1zb2dRQ2pIam1xaTI5RVN2VnA3dDJkQnVPSm50MTBlOW12VUxUZ2xKVkU?oc=5",
-   "data": "2026-12-01T18:53:00+00:00"
+   "titulo": "Connex-E 2026 debate investimentos e o futuro da indústria de petróleo e gás em Campos e região",
+   "fonte": "J3News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRWpsbzN3elJNcDBrdXdSODh1bV9HdGVESWZDSjdNTGxjOE0xdTBUVE1JRXRNZ3VZa1RYdGFBb0lqYjFiUXp3ZG03dHNCV0RpYV94cW1MUV9YVUVhcTdxWGwwOEFiaFBtQWE4OVpocUQxYmJSWUM3OUllYk1DSGRCZ3dhTU9LV2l1OElrQUFveHFZUFNTcUNHX0VvQTBFU0lyRjJmVzN6S0wzdE9UOGFZLWRsYTk1SFRKRDNuYWxqUTJYVG9M?oc=5",
+   "data": "2026-12-02T15:29:12+00:00"
   },
   {
-   "titulo": "Custeio caro trava investimentos em máquinas agrícolas, aponta Abimaq",
-   "fonte": "Jornal do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ0pDbC05aFJPRU9TNTdyOUFFNThoZGk1YUNvRllicktTakJEaVRoR1RIazBmUjh1QmhQOVI4RGp0azNaeng2NENYUFRBNDhUVjFOWkJiTENWOXJkZHFsYUVOR21QOXdBUWNsZWs3ak9jaXQtaGJGZ0FHeEJTbHIwWkpwZnBPb05taGFIZmI1aklUcERjcUJULW5tMzVvSUR5dkpveDdiVmpmNkV0YW1oTmQ5U3pISWxCWjBnRE1hNWVrWUIzNGc?oc=5",
-   "data": "2026-12-01T18:52:25+00:00"
-  },
-  {
-   "titulo": "Ouro fecha em queda, pressionado por dólar forte e expectativas de alta de juros pelo Fed",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc3dFeWFLSk5QeUFWYm1kenBUVEVUdFpJSkRiaFBKd2lPb1lHWUdLRlFGZHcwcEo3M2JNWnNuWVUycm1pLUxRR1R1NUhGQjgwNjdIYWJnWTFJVnF2M2VPV0IySHNjcDhfVDhLdXFtVEVfS003cm1kT2RyVU5jdnNMV2N1emdyRGNiZTVtRkczNTVubzFNSXpuQVlDQnZJd0ZOVC1sdmhpWWJsdUttOG02UlE4TXpfY1RHRFBoakhjQTktclBVckFCQ09oY3BRdktBNDZrbzhBSEJ0RWxUNGllNUNjLXdqQjREaGZvU1lB?oc=5",
-   "data": "2026-12-01T18:52:00+00:00"
-  },
-  {
-   "titulo": "Caiado e Daniel Vilela viajam juntos para conhecer investimentos da JBJ nos Estados Unidos",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUdFSGYzVHhJVXVOWVlPdlQ2UXp6TWt0b0hvSjNOZzhnX25UaFJJQlFmb2phNHhZQnJSRjJuY1Z2Y0YtTlY4bDd2OGdVVUhVa2xRS2tSbWM5OUs0SHRGempMTzJudmFPY3BnZmxYRVNzeXRKSUpaREs1LWdoMlRJLXBNS3VhMy1xTmxlMDBrRkdvTmpYVmtLaHp4TDJnT2I2RHQ0NVB6aGk4cnBGNU1FTlBoMXpiUzdSQ0ZybXZmaWFoTFM5OC1BN2hPZzViRUptY2FjWlI2UDlWdVFqeFHSAewBQVVfeXFMUGVMalhGX0Z2X2lwOTlJeGloY3FxcUdYdEhYVE9PVjNpdW9kSjNlSzNhVDluLXNyelBhekpvaU8xWk9Pd05NemlzYTRLYWpIT1EyRVBaSEtmR29ocnVScjBnU1VlVXhqSEZ4Y3NpMjFZSzJyQ2w2TXhVSGRxMnRISkw4TnVQd0gwSlJGd3hkajFpVVU4QUFmQkFZR29zbE5ZZGRDaVNYT0RfX2czejRzeFJCaDlPM1ppd0ZXbGFUeWpqNGZsQUtSR0g2TTBoMGVucEFPb0xud3VSRkkzSVhiY0FmTXd3RmxRT0ZPcnA?oc=5",
-   "data": "2026-12-01T18:46:28+00:00"
-  },
-  {
-   "titulo": "IPCA, PCE e juro, por Maurício Luperi",
-   "fonte": "Jornal GGN",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TRE5BZm1sbDlMSlA2ckRXYTEzbm05MTNwWEhTQUdteG1weUx4MWFDYkdqTUFNSHdIa1l6VWtFWUFZX1lTUFBMZ29UX3h5MnRob0dJWklvcmpvaU1Qei1wYzJTUUxyOUZDYm5TWGp6UGNwRVRKZElPbw?oc=5",
-   "data": "2026-12-01T18:44:00+00:00"
-  },
-  {
-   "titulo": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban",
+   "titulo": "Ibovespa tem leve queda em pregão com PIB e Durigan e Trabuco no radar",
    "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2ZjUzZETi1uYmtsei0zNDZ2VnNaMUJxMl9GWFdfdVFQNkJueXpRczY1ZFJGZ3N3N3Q0YjRHdzVrU2xwWGxPTWVSY2RnazhNeFh0c3gtUUNEVF9neldDSWZ3UG4xZnJRMEUxZVFiSTJramJBYmZ2MVBKWklKOUVHYThQaWx4dUJUdUF1cjRZYTdmZ3JWMER6bmtFbzPSAaIBQVVfeXFMTWwtYmtiYlFNUHFtV1BnMlRQeEstOF9JTk04MFFORVFURktNV051aG82VWxzV2NpNl9XQXJmQnV2ZmZ4OGxQUDdpUEx0Rmg3eXFBNElvbjJvc2JpMnBlamF5Z2otQUtYREY4QmxTME1sLXhvbHoycGlDNk9GTl9NZzRPTzVNZDJsR19qMzBrRFUzbzE0TGxaNGJLM05iWmhYLU5n?oc=5",
-   "data": "2026-12-01T18:42:34+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa2hQZGhLdkJ5eFo3NkpRdm12clJCY3h4QUdybzhyY3IyNks1TEpyel95eDhoc2FlQjMtUjgzSVZSWWNuS3BEUVYzNExfd3pLaWZBMlB5VENvWDd6VVRURXYxZUROM1FvOWpVZzZlNnJSeGJwLTNaQ1ZoUUZoUzhFeVdrR09ieVVqcGQyYzVUTWxyYTdlMUxMNDluVlZmNGNCUmtBcjdKZ3ZGV1HSAbABQVVfeXFMUHA1bUFiT19FSjc5c2Q3ajBkWnpIcWVwekpZdXpmU0x2amJTZzBZWkNXcVFrcEZmWVpOR1E1T3BKOWVfSXBSQXFKQzNRWFloVW96dFFYeURERHdESkczc3pmTUpDU2RfZlFJcWRzNnd3U2pHQXo2WnVhNmh5bC1UWXpvMEp3S2tnT2FFR21RVTgzRl9HaF9PMlBFOWZOZm9pTndoZUFvVzFoZjFwd1h1X08?oc=5",
+   "data": "2026-12-02T15:27:26+00:00"
   },
   {
-   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
-   "fonte": "Canal Rural",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDAzSm84Q2NIeHVEcy1IYzZacVk4UHcwTE5YZl9seDZOaGNCeTZjQXo1TkVBeE0ycmN5NXlCNGI1OFduV2NmaEh3bFV3cnYyQ1RYRWRFbVAyQ0pHaVJRa0dBeUpxSlVTZ3NMRXpsSDFwQXNIV25GVFNqTW04QzZrcmNRNkU4QnJETExqUVNlY0ZXcWJBSVBzUHlTazZRaUNCcVhTbHFybG4?oc=5",
-   "data": "2026-12-01T18:38:57+00:00"
+   "titulo": "Construção civil impulsiona empregos e desenvolvimento em Caruaru",
+   "fonte": "Correio do Povo Penedo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWYxenJQX1NBaUpBSFNYd2Q5LTZvSVhLSlBNbEd1WnNJV0otVjk2ZEdPdlQteHlBams3NXdRRklUTEZuc2E4THJmbVhRMXpFcy1GMVNPQkRiUUUydGEzaWJhcjR4MHNrY094Y2VwN2tSXzJOcmUyUFJmYzVHd0wwT3Q1cXd5VndIempRemZGZlU5MFp2aEFSQnBDLWp6dWVkcHI5VDFJOUtNQ3dLY3I1NU0wLXNidklVUEh4LQ?oc=5",
+   "data": "2026-12-02T15:27:04+00:00"
+  },
+  {
+   "titulo": "Trabuco terá de evitar uma estagflação? BTG prevê economia quase parada, inflação acima de 6% e juros altos em 2027",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVsRXNnN2xCbnRiVGhwTFBsRl9URmhwaGxSMjZYSkR0U1JjbE1yU1hrV1FHaWxKRmMyNS1FY3BIdzBDLVBRR005TTNyMW9DeF9uR1dDa0dmc011d3N1c1l5LW0zRnRkX29SaDdJOWFnMzVPRTNiTGhwZ1Vhbm8xd2tRUzZ2anN3Zm5Nc3pUYlF2TE5SV1NzUktLVW5EWmtJSEFPaTNhYVloX2Y2Z0NPcjcyRVlsSlVfUF9JT0JfRmhNZVdBdnlqZHh5TzBmS3hiWWhPMWl3Tm0xMWZRV3ptTkpB?oc=5",
+   "data": "2026-12-02T15:23:00+00:00"
+  },
+  {
+   "titulo": "Dólar avança mesmo com leilões do BC, enquanto Ibovespa recua após PIB",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzVCa055UVN3WVg4RWR0V3JhdFJkdTJQZzhTVmNWNjFocFJhOUkyR0NDa3h6NDdVWml1Y0VxOEh4UzBLOFZYRlRGX2lUQUZHdnJVZGFNSVdNUGFNUlhiLWRad0Vmd2Z6ekpiaFNvMGV5X1RLV0dwTUlWR0dGQnZYMWNucHRoYUoyTzByMjdmLWxObFk1MVhab1lhal9TVHI4eGtXUUYxY3lQd2ZUMWNZWQ?oc=5",
+   "data": "2026-12-02T15:22:30+00:00"
   },
   {
    "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
    "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNczdIRV83aHpzQ2E3dmxnTHdfTlFIOGdzdmh3UEJPU1JqNWNNU3hrLVlxOG1TMzdSVFhyaVpJcXhvYkJHMXhiX2dlckNzTmlfcms0cXJBS0c4enJvYl80NlB3MG9NYjdHajF6V1RUM3FsMWJudm91ODdIdlRoQzV4ZWRSTzRIcnVZOWRfeG1VaHZyLThPYWtTeVVXMWtzWVhZNTRZR3lLNGFxVzEyVXY3alQ0dWlJelRMaVo0LWNhMmptU2F6VGc?oc=5",
-   "data": "2026-12-01T18:37:46+00:00"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZy1heXNFNkJNc0txR2wyenJSaWdxSWdoT3ZRZFE2blQ3NEhHRFVHdkdERFpQTW5jUzJPM2tyRG4xOUFtOGUycWY2dC1JdWs3eWhjeTB4UThGMUxoWmEyc0EtLVFudTMtSEJod0h5V2VROElPNFZndU1UWkI0djl2OFRHMTlmNnpxSHRkaG9TTTI2Tmc3cHdwTExPWjVHLThZMDVjZ2ZwMm9fRmYxeVJwT05ZcXFrUkEwV3ByU1pFa29mSEdoNXc?oc=5",
+   "data": "2026-12-02T15:22:30+00:00"
   },
   {
-   "titulo": "Uberlândia mira R$ 40 bilhões em investimentos privados até 2028 e negocia com empresa inglesa do agronegócio",
-   "fonte": "Diário do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVndJZUJFSFpVb0lHdkVfbG03TlpHWHVfRnNzVnNWSFNQNDRpNFVmZkxOZ2FOWmN0bThoaGxjczBYaW5JZ2lYZGhPSDFWYXg5aHI5V25pemR5WVVlcldFYjMzVWZ1QmdYMGd2R0tKMDU2dTdIT05zZFZ0a2NpQnpxVg?oc=5",
-   "data": "2026-12-01T18:35:00+00:00"
+   "titulo": "Informações Financeiras",
+   "fonte": "Enfoque - Informações Financeiras",
+   "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNWkpwck9jSDFhSFVCWFE2SzdabFY1d2VfclN6WXp0b1lZQjRTY1FEcnhWdmNmZUhwc28zblVtOUhkMG51NEFMN2YybjJpRHRybEkyX2NTZEF1cnJEcmxZazVEYUE5cjRDNlRKNU83RjQxQ3d1T1lRUHQwRVVWMHpUbXJsQ1NhaXlid01pdXF5WmsyT3lBMmN0VnlUMzFPYXRtdjFGR1hCQ3o0TlpTZGc1aWRYZGsyVkhPZFJyZU1NeDk2ajZ5Q041MFZsbndYZnM3OUhiSjFHQmpIVTNUb2VqaUVoYS1qck50NmZHTE03VkZvMXIwa2VjYXlmbmQ1Y183TWdLeWpqNFY3eXJXaGI5eDVYcWJud0tkZXBuN2h4ZHNKcmJpVk9IblpoeHF0MVFTUVpoUG9HQ1Vrb1MwRXlKSHBwMW4tczlEUmlXMXhqeVI0Q1RNWGIwd3RGNXNuZWNzRWs1REFQTWNFLUlyNTJuTUpFcnozbnNIQ21aYlB2cmdhTkN3VzgxY1pzRkpZRVltRkxJTGpYb1ZBX0pyMnZiTk9hVXlOUHlzUW4yalhzWGpScHcyckx1WE9tamh6RktUcVNFbEFxTjFDZmF5UDV3OWFhOHJ4Y1NaQ21lYTdBWVlzNnNhYnpsWG4waHF2bE9BQzkwdmlvRFlpM181ckNnOXp6NA?oc=5",
+   "data": "2026-12-02T15:13:55+00:00"
   },
   {
-   "titulo": "IPCA muda cesta de produtos e serviços em 2027",
-   "fonte": "Portal Contabeis",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkJyRTBhdmhSZ1c2dlRxNzBPM3B2VEhEZ0V6SzJKc01nbmlUZHcxczlHVlNtY1hENnZROWVUd1poaURXdW5XZkFvX1pYaEExUTJ4WVMtUWtrd2VMUmRrR1VTY2dYRjNVZHNCMVpRQW91c1FoMHNZMzBvOFlSWVBTUXhwTV9qNE9yQnZYSVUzOFo3a1ZsZHc?oc=5",
-   "data": "2026-12-01T18:30:01+00:00"
+   "titulo": "FSFX anuncia investimentos para 2027, cobra emendas parlamentares e aponta atraso em repasses de Ipatinga",
+   "fonte": "radioeducadoramg.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMUZfbkk3WkFQM1dXc3ZyLVdqc2dxVEdyU1NaZ1l3RmdiOEtYcHMxbkIyeFRhaHFnYmU3ZUM1d3h6YmdMOWk2VzF4bnpOR19yb2R2VGduUzExUE9nSXdYZnl0eXFlbTJSZG1WdEctUmdIODM1UGNzczZuVW13UVllc1YyR3dGaFRoNXc1QXlFZXNCYUhaNkJlR3ZpNW9QUkJ5VmJPamRSMnNRbWFLOEZpenpKVnRXVGxiMGJNVGtzdUJnVXVOODZFOVZkeDVEWmNtSkVB?oc=5",
+   "data": "2026-12-02T15:04:05+00:00"
   },
   {
-   "titulo": "CBS de 11,3% pode pressionar fretes e investimentos em 2027",
-   "fonte": "Setcesp",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSF85TU1MSGRrSzF3b1ZwXzkyRHVIVVhkM3pTUUpjU1YtbENBOFpBa3hsZ3AzdGVtLTNFZUxuRU1LTVFVRWROQTdMZGpGc2xMV3EwaTJPUHZOTnJMempCWFk1c1pVQ0gzMFlsZjMzYU1FZGlrTnN5VUo3bl9PZGd5cDBsQ0RjWEdIb295ZnFWdEc5ZDFI?oc=5",
-   "data": "2026-12-01T18:30:00+00:00"
+   "titulo": "ÁUDIO: Jerônimo Rodrigues articula parcerias em Brasília para ampliar investimentos e oportunidades na Bahia",
+   "fonte": "ba.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHJra1NJVDM5X21PMExySll6YVljZmZYSHc2clFYc0VVNEFrSVNZQ1VNTDI4aVE0ZUJmc0EwYlExd2Etc0JQQ3lCN0tJbEZtM2NYVmRPb1RZeG5hQkpwZlprUlYwcDZxcmZiWEtJclBBSUlaZ0xscXZRQW53UDZPQXN4N1UyR3EtT1RTMzhsVUZTdE9mYkNjSVdnTE1HckZVWXhDYlRjOUZHVl9MNWxtTnFDUjVFa2FLbTBTUnE2Vk1wazFi?oc=5",
+   "data": "2026-12-02T14:57:01+00:00"
+  },
+  {
+   "titulo": "Painel S.A.: Brasil bate recorde de investimentos estrangeiros em telecomunicações",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYl94c2NMOW85MzRmOUtZam1DNnhSdGJaSWhOQWVCS1NvdFZzTU5xUy1STVhqT1JXRmhkYzNnWGcySlV6QnNzMkk2TGJZNk1NQmdfd0M1YWxESUJJNGs5SlhMVTk5RDdqU2F1S0R5NndocTBsWDFvNE5oSF82ZjM0bDBIcFlyU0p1emxjWVFlZlBOVDNUMC1fYzlSS1RIZXYxUzFHV3JIU3Z0NThtZkF6VU5FTjA0WTM5NHBqNzhmS25uWTAwWGlPN01n?oc=5",
+   "data": "2026-12-02T14:56:00+00:00"
+  },
+  {
+   "titulo": "Dólar tem leve alta e Ibovespa cai puxada por baixa de bancos",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTi1RSVI1UHBtNWJZUWJMNzl1R19tZmlkaEpPaHJvdmlLT1hBUzNETHY5MnNhdGV1VDFSMzYtOEpkSUxCbFRTdFpVNjczWEp5MGVfWVU3TU9ZeWt2bmRVa1Njd3Nkbkd2cjhrQVk1N1Axc1JsaFJKbXA4LUxFMWhmVGhBRXlaeXlhN0dyMjFCWWg5bnNFUWNPY19yUlBsa0ZyT1R6TE1zQ0FqUkdLNjI3ZkJTSTQ2S0xaZlpqN1dUbUNzRDRBaG5xRzhuQdIB2gFBVV95cUxPM29Pb2ZuTHF2Nm5WeUhzNm9uT1huZ3R2cVVaN0dRM3dpU19VbERIQ0s5N19tZnBDSmgwdU9MajIyV090ODNFc3NKZEk5dVM5TWFrQVVCVE5fSXlIeHBQNkwtS1BzSzFoNHcyZFRHRGRqR2NzcTZrSHRyWGdVYXMyODlJVVc1WTZ6aVhSWlpmeE91TU9TLUdMMEN5ZFJ6Z01ER0V5Q2RuYWo5Q0FIZWZmeld6QjRXdVFyT3JTZUxXUTRRN2ZESVVLNHJXalBzTnFrcWQtbTZLRkREUQ?oc=5",
+   "data": "2026-12-02T14:49:29+00:00"
   }
  ]
 }
