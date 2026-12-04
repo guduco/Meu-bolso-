@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T18:03:18+00:00",
+ "atualizado": "2026-12-04T09:37:10+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "01/12/2026"
+   "data": "02/12/2026"
   },
   "ipca12m": {
    "valor": 4.63,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "A assimetria da Selic e seu impacto na dívida pública",
-   "fonte": "boca.com.br",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PUV9rdEx0NGFfTDYwVkRGajJnSHRtUllXTnVLNFZuY1dDVXphUlc2YzFGSzZoNUZCWG5Ick12N3hCb1NNMU5rOUxjQVQ0Q2NXbmhoMUgySC1EMGhfUzkyY0xEX0lWOENKRHBqdWJWN2J6eW92WXBIWQ?oc=5",
-   "data": "2026-12-03T17:59:24+00:00"
+   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (4)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDNvRHVZMU1QT0hzc3NJUEF5MzIyRmFyem1hRTZ0LXJNeS1kbEx0djR0TXpmUVo1NWFvbU5MMURtUXJQSndXd0h2T2QzLVc4QTlfa2g3OElKT0p3VEE1eTRoMnZrUTZvU1Vtc1RmS3FDUm9yNTB4RHNld2Y3dERSSy16SkFxRXI0UGthWWV0UWZoRDlGNTI2LXhuRVVrcjlUd2hvcHVjamRXSHpVYnNFaA?oc=5",
+   "data": "2026-12-04T09:30:00+00:00"
   },
   {
-   "titulo": "Taxa de condomínio sobe acima da inflação",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDJTYkR1b0dwYmRnaF9lZHdJZmtJWFhidmJvUjJNT1R1YXM1ZzBBeEJib25lemtsQjZ1VGVUWVdGNUJrVUpTV0lSaWdVUXBYT20yY1MtZ0d6MUhvbHlaaU1sYWhkOFJqT2xyVUt0TEJkQlhyWDQ5anBiQjh3cDYwNk5LMTJtSzZSTVJ3OTJvamllVGowRHZ4RTlaWdIBqgFBVV95cUxNSkdGazZfS2hCMm5PYlpoVHVqbUZIYUJZcS1Oc1BKa0ZJdFZBNXZVcVZQUjViRHgzaFBXZDdtVVlmNG42TWVTWFp2bl82VENwUXJIb3ZWVFZleWktTWFEY0Q1b0x1aE1YRWo4ZUg3NWtSYTRiZl8yWThFcFl0TmRyN1BsNW9WSFdGQ19nQkR4TzhxZGlvd2Y3aVZYSF9mR0M5eFQxeWFFZUhUQQ?oc=5",
-   "data": "2026-12-03T17:39:50+00:00"
+   "titulo": "Preço da soja cai em Paranaguá mesmo com alta do dólar",
+   "fonte": "Globo Rural",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmtqUUFEXzZHRVl0Um90YnlGNlJxYW9jSjVUbE9JZFhlRXREZ1U5aVBkbDg4S0NpbWgybHhuczNmQTByOXdISENuYUY4VHBOeS1pS3pMTmFTbW13a3pZYnpVMjA4WkdRZkRmdUZ0UlBVcHFhWEpyX0FXb19kQ0dKX1VfMFNlVmRZVW5VUHc4ZHVmekJGMXJqa2hjS1FWaFFXeDQzcnFtLXY2Q2xrd0hWejF2QXrSAcMBQVVfeXFMT1RpUzJ5dk1EUE1DQU04c2VyUm9ZRE9EaDNYc3BzUUVWcFdoSFJfU3FzZGxneUZZUWl4bnRmWWlRSXRBOVcyWDlGdHlGMTBzUDBfVUIyMW91NFV4bmlVUXRQbnUwOVU0ZmV6RUhHNkR4X1JFbXpVRVowTWNaSG5xQklGaXpzSXpaN2VVcHhhb3JDdWZvM01hb2F0eFU0M2FDR09YalhJUWNwSHQ4MGJic0NIdTZ6NlpwSDFic3VEb0dvS3pz?oc=5",
+   "data": "2026-12-04T09:14:00+00:00"
   },
   {
-   "titulo": "Ceaca fecha 2026 com grandes conquistas, novos investimentos e reconhecimento nacional",
-   "fonte": "Blog do Alberto Alves",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFRIMkktbnhHYkliZ2Z2ZWFoYUxoZHJ0T2plcEdGeWY5RXUyRXp0Y3BmTWNVYlpDSFhxVkxrT3hWdjZiUmFINm5uN3NVeUgyZnIxVFZOS0dTa1Y3aVlYVzBtYlgtNlBBbUl1WE1DSmNZX080Rld2aU5IMlE1TmVHUnJEX2I5andJRTBhZGVTb09XTGJOWG5hNUkwVGxENlhNZF9DMHJwSkpNVWZiaU9mVEg1SUplODVzeUJvZWdnSQ?oc=5",
-   "data": "2026-12-03T17:37:06+00:00"
+   "titulo": "ApexBrasil fecha acordo com banco chinês para atrair investimentos",
+   "fonte": "Vitória News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0xBTWZLVTRjSHVoa0oydkd2RjhRcmxidW93ZEw2NHg0Ym9IVmRCeUtRTnZBXzlhOWJYeVdrWVN4RU0wcmd1RWFfdFBiZk15VEtBT1Via0RvV29mUVRLMEpGdDlUN2t6Rmc1eFljZmNCc2RTRk5NdkYwSVFhajNBQTRwQ2QyMkhHRUV3cFRKUjJjcnU5SjEtTw?oc=5",
+   "data": "2026-12-04T09:13:38+00:00"
   },
   {
-   "titulo": "Ajuste fiscal entra na conta dos investidores: o que muda na renda fixa e na Bolsa?",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzRKT0FsNjVsT1VwNm8wb3BQcWs5bTh5OEJvTGtNTFpjMzZHQjl4UWtfZ2c1bk4tazZBTGk3MmMzMFZ2T3FKNzhEekJzbmhLTEZZUDB1b1kwOEJqamp4OUpuM0d0LUE4S2ZlcWRKM3BuQTBjZ1NNM2pvSGZ2VWJacE9jTnZnNjJ5amhCUGVFNNIBlAFBVV95cUxQeVdKRmxfZ0FQMHpFU1dDNWZYdF9TSWdLVURPQXJMLTAyandjclBiODNSSGk2Vm5tZlJiY3haSl9MOXNyQ2RNNlZnNXk4ZHFPeDI5bXFEMmFlc0djVUtOMVBEUkZHZHczMHJ2anU3c3BDT3UxbGptUVRtQzRsM25FRThQZ3lCNnBLREV6S1JhQ0hEMGxi?oc=5",
-   "data": "2026-12-03T17:35:12+00:00"
+   "titulo": "Alta do dólar pressiona custos do setor pet e veterinário",
+   "fonte": "Portal Cães e Gatos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXZZZFRLbHEwWmVNY0tteXVBNVdUZDVLanJZYllPNWUyck5fUUYwbWE5RlptM3pJbnpnY1duN1BBdG9kRkl6cVNUZThfM3lWX0NEbTFpT3NiVHFvejVVV0NGaWFaSl81bm1kV0luRnhhZG1ESVdNVFdlUjRTS1lLdnUzMWVSNTRHWHVpME9iei1CQWdXRjdaNHg3RWpxWDM0QTBMRGRPbjlCbzA?oc=5",
+   "data": "2026-12-04T09:00:28+00:00"
   },
   {
-   "titulo": "Por que o Ibovespa cai mais de 1%, após dados mais fracos de produção?",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlV5NG9jZ2xiMk9ZLXJZRmZZSU94djlEaXpqVnFZZ2t6S0hPWkxoV0RMNGxjTkhtZDFqMVV1Y2xZckM2aVlxX25DNklkeDBjR1kzaGhjTmtoS013OXdhOXRkVVZJbjIzNmpLYVNSaVBsOExISkZwY2pMODROU2Z6Mkpn0gGHAUFVX3lxTE9EVEh4anV2cXJ5aHlGVHZ4QXhFeGd5NDR4VkVFMUZ0N3Ztb2RYNnVCa3lDcWFqY2kxUXBGOXhST2cxNkx3Z3dJNjg4a3I4aHhIX0dkQzJuVHZmZVNzQlU1R2lnTjVJN2NOS1lOWFdtMzdYYUo3SlFjd3ZVOXNQeHRKdkQ4ajQ4VQ?oc=5",
-   "data": "2026-12-03T17:34:22+00:00"
+   "titulo": "Tempo real: Ibovespa fica à mercê de Wall Street com payroll",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nci0yMmZ1blY5WFdSNlFuQ0JTbmJjeWNtZUZJaVlUOUc1U0J3WV9XcmJBekYyNkxaNHIzM280Yjh6dUdWZWpaQWNWVXh2dTNwbDBvUnExT0hXQ1Vqa2puZzd0eVMyUFQ1QWxmZkpmdTU2QmFtWkpF?oc=5",
+   "data": "2026-12-04T09:00:00+00:00"
   },
   {
-   "titulo": "Ceia de Natal fica 7,3% mais cara em 12 meses; Sincomercio Jundiaí orienta consumidor a pesquisar e planejar as compras – Sincomercio",
-   "fonte": "Sindicato do Comércio Varejista de Jundiaí e Região",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjZyV2Z3YlhVWW9fOU1HRXQwOFo3bm96dVhYcm1zZl85MUxySWc0SDlvUnZfZHRnOWtPZDFPNUtLNTVnRWd6N0I4T0tQSU5jdGhyVU1BM2VJZ3lMTUx0MURxU0tBS2w1UW5rSWNsSTZfcldfUHRMcGd2US1fMUtBSTRBYTY1eHhKdUgwcUpITW14bjZkN211cG1VOVQzVE5rXzhkSXdWVHpKOEhpX0FheDI5ZWY1MVVTc2ZoeTNPTlU1SVBJRG02QnNubHhWMmhwUXB0RlNYMnpqanhJWjJDUkRpdjlIUQ?oc=5",
-   "data": "2026-12-03T17:32:18+00:00"
+   "titulo": "Vinícius Costa | O dólar recua, mas o preço da carne continua a subir",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQW8wWVQtam9ndlBhNDRfdy02dnNiblBWajRfU2d0NnBfSWdJQUl5NUc2ZnJoTnJ0R3hVdGYtVWNPLUxNYm1DSFJjdmtkZXdwTFNHWURmc0NfWVIzeDcyYUxoVVhZMmFKNEhQNlctN1EzZw?oc=5",
+   "data": "2026-12-04T08:54:36+00:00"
   },
   {
-   "titulo": "Balanço 2023-2026: Governo de Minas conecta parceiros para fortalecer serviços públicos e abrir oportunidades de investimentos",
-   "fonte": "Agência Minas",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLTZSV2VmdzNxRzVWUzVWZHdXTWE3X18zSG5MYVBrS0NPSW1QdEZKX0djcExfU3Y5T3IzWXNtR3JhaDFtMEpGNzJtd0hXWDRieFJ2VUtpSGQ4LWQwY1dqenZ4OWhsVERNa25VQ2dHYk5xbzYtaHJxNldfam9VV1ZBMS00STdQZ2hDT0t0R0VTOW9zSXVMTWNvMi1CQmhTN1RsbHI0MXVBc3RTUDVyZHBtaWNId3BTZkI2Rk1rd1JPZEtFWDBhLWdDcFNXbVZrUXBLS3U3MG9zaDFSVU9yWnh1c19nSUFsSF9FdHdiY19LNjJWM081X2xQWXRWbk8?oc=5",
-   "data": "2026-12-03T17:30:00+00:00"
+   "titulo": "Dólar sobe 1,77% e fecha a R$ 5,68 com dúvidas sobre o pacote fiscal; Bolsa cai pelo terceiro dia",
+   "fonte": "diariodenoticias.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnNYbl9JTHlyclB3WjdGLV9iSjQwa3NxUjBocjNYd2xOa01MYWVDb1djV2Z2d0F0eTZvMlNYdWhpOFRFTXl1MnVSTi1Ob0VtY0tVRElfWjFTVnZtZ0pJOUVzYXhLNHRiSTFUV0xFRmdOXzlOMjFhVElmS3V6NDN6OEs0LTFzUF8yaklldm9reXJLMHM5Z1hnUkZfWVhzajBhRjZNZkZja0pJSklQUi1nWG82YmlCbzVpRFhJMGtMUU4?oc=5",
+   "data": "2026-12-04T08:32:11+00:00"
   },
   {
-   "titulo": "Carteira de potenciais investimentos no RS triplica e chega a R$ 92,2 bilhões",
-   "fonte": "Jornal do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObThldE9mYXVzMzR2WVZpSy1ueUdHODVzRkNwbTZXMGhwN3VrcVhmYXdsOXF5T21oU1V4NFd0UVdMWVdfN0NWbldPRlNWMGktM2ExNXJ6X2FaS3YyeURXeHdlRkFPcTgxV3JJV0hibEZIZkstQlZYSXRuSEliUGVwenlnMUVXSUJMOERTSTR5d2U4bnRJQWZEVEYzaUJwLTFlb1RIRUxLTG16R0FTNmhIY3JxSmZvaTh3cEdPcGtHMU95RWZ1eUlSRE1YQ0tnQmJpVG1hLVpn?oc=5",
-   "data": "2026-12-03T17:29:47+00:00"
+   "titulo": "Dólar global vai ao maior nível em dois anos com Fed e IA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUV3eXBNVkVnX3loT0stVGpuSm9RVkI3S04wTkFmR3VTSkNBbHYzS1hxSWk5T0cwYlpMZVdWa0VpZ3Q0ZVZYdDd1ZkRqWFUwek5UUEFYbnVCdzZicDZvZENpMmNVUTNQdHRpaU5fQnJac2JfeFNnVDZxNDRsZlRnR2RVc1FiV2RZS0FYeldya0h3RzFGVFJDMlNxR3FDOGJMSjJXRmxEWnVEVnRFZHJEWEdKV3VUd9IBxAFBVV95cUxQTjlLeDF3MnNncUozVjdOcGRFQTlyVlNlNmI1V09Ec0twMzdZeHc2MVBqaUx5eUxIOW9zMUp2WWM3MnE4RGp6bUc1eEF3NC1MaHdXdHRfMGttMWdmcFFSd3BETHE2NGE2M2ZlclhXYTVES3ZfT3U3UjM4Y3ZoMkwxNHRLODNES1pPZ0gxVVJOUmY2aGVYU1MwQ2JfR3pNNVpGeEtIOUxzcVZwOG12Rnp2Vkc2Q2hIMUd6NllaRjFFclNMNHBs?oc=5",
+   "data": "2026-12-04T08:13:45+00:00"
   },
   {
-   "titulo": "Nova matriz",
-   "fonte": "CartaCapital",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2TlRvZnRpTC1HR19CRVk3NzliakVvZVc3SkVReGJ2TVNOb21paUQ2UklSRGRlMmVmRkYwWmpsTnBBd25wSXFBSWJNemFJLW1KeUxmdzYzNmNzWlB1aTBnRVI2RQ?oc=5",
-   "data": "2026-12-03T17:27:00+00:00"
+   "titulo": "Sabesp eleva classificação climática para A- no ranking internacional do CDP e estrutura investimentos bilionários em segurança hídrica",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSkoxSUpPcHlaT2Z3bnBIb3d1MjNYQ2YxYjc2NjhhR0xYSy1IcGNfdXhwU05KdGdScGpFV3Y1bXJCQ2ZFYTRMVlpyTnlmZklwQzlWdjNXNXVlM1p4WmhHdkhIaGtKS2dvbnUzd1NMRy1NOVFzRFY2U080U3A3d0dUR0hGdGt4SWh4M1JOWnBIVXFPTVdkVEU1cV8tUG1MdW9odEVublBENG5hd0FnTnhBUkNqQV9BdlpZQmN1LTVQWDZYZi1rS3dELTNraFFkUU5HRGhkVTBqa0N3R2c4cF9WM2VkdGJSZEw2Unp1SzlpNGFxbnUwR1cybA?oc=5",
+   "data": "2026-12-04T08:05:07+00:00"
   },
   {
-   "titulo": "Seis perguntas importantes para o investidor global em 2027",
+   "titulo": "Biotrop planeja investimentos para alcançar receita de US$ 1 bi em 2034",
+   "fonte": "Globo Rural",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVhRMUhCMk0yRDAxQXB4RDBPRko5aDlqNU9pVDdubXVvRDd6bmpoWGhfS19wbTM1VENXYmlNSm1wMTI5OE1wWUJvYmgycnNwY2s4WVlVVG5rcDV0Vmxia2RNaVJubVRVSmdzeXJxYnlaSGlQczlEUE90TnpLb1JzWHVqTGtRTzhtcU9wNDRsLUlvUlBWdTRycF9CSVBBSGlHSEhTZTJNMEhJODNNdFdrOHJOdWc2YjNiRWRLVmFJSjFaR2JSRU1GWg?oc=5",
+   "data": "2026-12-04T08:04:46+00:00"
+  },
+  {
+   "titulo": "Por que a remessa de dividendos ao exterior não deve pressionar o dólar neste fim de ano",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmhNN2JPc0l4ZVBfNktFTjZ5b2czdlRVbXFpZ1M0X1lsREloSElqV0hnQm9DcHlWZC1zbHM2U0diNnBiR1plS0s2ejZjcE9EV2NueTFWZl9iMEhadncxbG1mbHM0TjRCQVBKSmo4dkdRQ0FlVTEwSWlFbWNOVlF5VGpHUjdPM1ZrTDA0M3dSd3BiVEdwWFlHUGd3YndDQmgtTnlsVlc0VXVSVWM3N1dEcw?oc=5",
+   "data": "2026-12-04T08:02:00+00:00"
+  },
+  {
+   "titulo": "Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros",
    "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUxZUUhfMkM1d2FuSnpIeFVidGtvNUhEWEFrVUNXN3ZlUlNhaDNISEpwX1hwUlM5cWpONUdRMWJYR1RkNGxmeUdYWGdjQ0EwYmlhYm1hZHpTWUJJQlJpT0ViVkNUOUJvV0JESUhhUTNidy1sSE43RWprVGlkWTU1ejZqemZKbFlNU2FpMmR0c1pHWjh5VTVqVmxwQm45c1FVNng5SjFwRFlPNm5ESXpoZGNHMkXSAboBQVVfeXFMTTdaYlg0SU1CTFI5aGVLTk1jbDdUQWMtNEhFZWdJM1hDZ2drMG5td0IwYTFYcWlLNlRTUUV1MXY5WVUwMlkxXzFXVkcyVDQ5TXUzeGhjc2pGaGZfNm1RQTNqd1NINGNMTGVpbzAzRnc1ZFJXQWFJOHlTNzFlc1pFRGxNNVFPLVdCb1pGM3JTZXZvM1ZYTXduTEs5T2VlTlJrZ283ZnZaTTRUb2tRYnVianY3bmVqVzM4amNn?oc=5",
-   "data": "2026-12-03T17:00:00+00:00"
-  },
-  {
-   "titulo": "Brasil e Europa discutem investimentos e oportunidades para fortalecer a infraestrutura digital",
-   "fonte": "DPL News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc25GSmpYQlhtUmFfNE1LMmxVbzZDTWNhR3lBMFhwLTJ2aUExVVF1OVNXdUdGbXdObjBwbVdWRW4zR09sU1ZSRkxNVEE5NlEtV0FEbTlrWU55OVBQek14anRWQ0EzNkwzUlAzVzN1TV9nb09lZTBKWlpOLXVMNUdMMFZPZFc0OE40QzgyeHAxQmtoakV5Z250aHljZzhWZHZ3RGdSa3Mxd3JwWjYyMGF5elc4R2xaQzg?oc=5",
-   "data": "2026-12-03T16:58:30+00:00"
-  },
-  {
-   "titulo": "[CTAs] Modelos de CTAs embedados",
-   "fonte": "Safra",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xdnVQNFJ5SHgzVEJLVTNlTE9Vd1Q5ckxzRHpsczZzS3VTZXZIOHVZb0dCZGNJZzkzVmpEeFNvZG9wQnJCRTFFNTFWeFp1bkxUTWZxVHYwZjdBN1UxekxpbnhCWFBpUlg0VnVFVDNxMUlxYmpp?oc=5",
-   "data": "2026-12-03T16:57:16+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ0NOa0tYcXZsay1LeHN0OXJSVzBNZERncko0SHl3OUtLZnlucjFmMGtsdGdWd2RjNTRHUDBBUWtMNUk4REU2ZlNUTVFDaDVSZi1LeTRiQW5zeDFtSHlSQmxYaXkwOVlaNlVhMU9NOUpJZTh1ZW1JSU55VzNfelpRS1RTNHFJdXJpaGNDTy1xYUdCSHJONHdzSVVONFRIcktMMjc1TVdncXdfQW4xM1BDMFpZa21BS2RiZklZMWRRdHhFQzN6NzFvbHhSRmVWbVgtMW1SSHFNYmt4UndqeV8weGJqZE8zQlRQ?oc=5",
+   "data": "2026-12-04T07:32:57+00:00"
   }
  ]
 }
