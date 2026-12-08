@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:51:52+00:00",
+ "atualizado": "2026-12-08T13:05:48+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "04/12/2026"
+   "data": "07/12/2026"
   },
   "ipca12m": {
    "valor": 4.63,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Projeção de inflação para 2026 sobe a 5,18% no Boletim Focus, e Selic segue em 13,75%",
-   "fonte": "WebTV Paracatu",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGFEWVYxa3Y5Q1JEVmlHWF9WT1IxVlBia3FXdGhEaWNPejhoTWxyUUxQNzFwRkxUWkhEdU1RajNCNnFpSVVKM2J0VUhOYlJGRGNPTWpCMXhhT1VoSjFRbjNnV0dnSjNXeGxSNnlveW1nZ0p6UkNfbnBYSVV5bjFyYVBIRmJ4S21qdEVlUWlyVEEyS1NGaFdxNms3ZVdvQW9QTzhpM09Ldy1LU25IM3ByRHczSTdleEU2OWRlMF9ncTR5QQ?oc=5",
-   "data": "2026-12-08T01:27:00+00:00"
+   "titulo": "Balanço 2026: Prefeitura de Caruaru destaca avanços e investimentos na rede municipal de saúde",
+   "fonte": "Blog do Alberto Alves",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDAtX3BuRTJpRnhKc2o2WktfOUlOMVdJQ0d5YlZVVDczMWQ0RHNPSWkxb0V3QVlpWjZfd0s0M25PbTBORHpMM21sYV9Fb2dwVF9tVkRDTEdiRG5HVTlFNnMybTlzNjdMNjdWQ1M2eFRNdndVUDRleFhPUzgwRzhQTmJKTDB6eUhDNWZTRnllN1UzRGN4YVFaRU5kbklMWjN2WjB2NTA3VThaeUYxU09xQURZRmdiUjdTMGtWTy1iY0J0eVdEQmdoR1h3?oc=5",
+   "data": "2026-12-08T12:58:18+00:00"
   },
   {
-   "titulo": "Moretti espera que ajuste fiscal abra espaço para queda da Selic",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDdsMUNCOTRNakp6cTdpQzBPTm9uNkJrVl9zRWRJb2RkUjd2dHZzNE9ndy1wcUlTNzJPLXRrWG1FX1ViS0hyb0NoN0J4NFlUbjFvbm5TN21KVTViQnBCVHJUaGc4WFdGMkpQZk01S3ZYSFF0Q2p5YkxYaGVGa2x6YS1VU0UyMEJfOFJ3WHZaci1jV3EzRDFIR1NVY1FkSW1O?oc=5",
-   "data": "2026-12-08T01:15:00+00:00"
+   "titulo": "PRÉVIA COPOM: Selic deve ser mantida em 13,75% ao ano; aposta é de comunicado cauteloso",
+   "fonte": "SAFRAS & Mercado",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFNBaDdaaUFqdk8wOUhIRHBlSTRmdlN5WE1BYUZTOERTby1MUWQ2SVM5QWdTUGJPNGIzTk9uNUw1SDRrU1V1RTU1X1VMUHhGLXE0c2tYcEJMNnVlRklFUmtkbDJIeXRGQXZDUnBjQklXeWpiYzZHR2IzcGM2bGVYODBraHRTbWtNS0hEbEpEb19pRGlUY184UlFVdjBfZnVQQXl2aUtLT0JrUQ?oc=5",
+   "data": "2026-12-08T12:56:12+00:00"
   },
   {
-   "titulo": "Inflação ameaça disparar e atingir maior nível em quatro anos",
-   "fonte": "Diário do Poder",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlFUNk9mYTFoZHdDZllyRlBzUFAyd0dXWUxFbnE4Sk16SW0xc0tfazROazRvU1A5VUw1cE5qN3RYODh0bmwtYUZ0YUFFZzR2RGE5U1ZWWC1GMHhJQkt5RGY4YWgtOTUzR0lJMU02WkVRaEJWWHlxeDBDcmFqRlVvcVAxR0ZKMGFyWGhIdnd2WlZBLXpvQ3pqZ1dmRmpRVGVuZ3JheUVQanRwUXBtcGRmTW5nX2FQSGpYdlHSAb8BQVVfeXFMUHI5WjlCTm9nS3JqN3o0UVZMMmNsd1dtUmdRUVpSaWJ0V2std1VUbS1qcHI5cnF3UXlnWU5KVkJhbjBkOHpGOVBhei1oRFJGLWwwNTF4TVJUZkdPRHF5T2tLbmRSdHNGaDI4YWlVaFVOcUQyN1RVbTdsaXI0dU03bEhnUmNUQVVWRHViVkNSWmtkZks5N0tyT09oVzg1bWtyME5rQk52NFA3Y0JPM2h5STlGNGhfUnRKU21ua1oxY0U?oc=5",
-   "data": "2026-12-08T01:01:00+00:00"
+   "titulo": "Londrina e Toledo ampliam diálogo para atrair investimentos e fortalecer a inovação",
+   "fonte": "jornaluniao.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObmxxbEVwUXlucTNUSEVUcUhHQXBtcFB4QWNuNWtQU2MyRnUwWmR3ZGJYanlqRnMwSWZmUTZrZGZYbVgwX3RxQ09GQi15Tll4eVVncS1PSXJlYlRtTWx5Uk51aWVla2pWNExkTnFORkc4WFJoeWdwa3c5VURvX2Z6SHZod1RlWmZqU3l3S01UNi1qMXZ0RFotNHo0dWEzNmc5RUJmWFVMRWtQLTZSa0ExdG1xQXctck85YWFrMFV5UGxCMEFKRlVRZw?oc=5",
+   "data": "2026-12-08T12:55:38+00:00"
   },
   {
-   "titulo": "Ibovespa fecha em queda e dólar quase zera perdas ante real de olho em pacote fiscal",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lZng1V1QyWExXNllrUVBYd2N4Q3dLcUNnT2xjaDNKUHVRaldxaFA4bmdIeDNxZGlzbmN0WUk4RDBwQUNiUWpoT1pnOFpGSTJUM0JPWTJBeFJsSW5MdGt1ZThOYmFhNlhEZzJvbmFkUHVnVzAwOHBB?oc=5",
-   "data": "2026-12-08T00:08:00+00:00"
+   "titulo": "Pacote é “dieta sem comer menos” e 2027 corre risco de estagflação, alertam XP e ASA",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPclMzdU9RbzFoYWgyd2NjQmszM2dYa0JNZS1DMVczQkxNY1BqcWxKWTZRZXRSMVZHYTVRUzlWYnd3WmRXSnhEa1lwTlRTMWxyV3ZjX3FSaFhvUGgyM0Ric1VjaV9HWG96TUx5eHhNeEpWSWJRNkVTWUowd1Zabl9OX3I2Vmt1aHRNdTVUU1N4YW9zZ01JNVNJaXVzZTdMNHJWMmNRUWpqX0phVTNn0gGyAUFVX3lxTE5adjlxMmNJQkJMV29UakVna1JRZ1E1LWlGaC1FZGpDa3lNbEViWlczenJWV3hEX3VqRHlnSklaeEFPZHVsenJyRU5SOHN5alg2cE1NTTFIQUNaRllkazVwMDZwY2tlRno2OUs0MWxWc0hnTzVUZjBwNUMwd3YxaDE0LWhDRnpxbEEydUF6aG9hSnU4MnFWbGxud0JjYkk5dG5TUWVtVl9sUGJXMGJSTHoyNEE?oc=5",
+   "data": "2026-12-08T12:54:29+00:00"
   },
   {
-   "titulo": "Na contramão do país, bancos querem manter Selic nas alturas afundando o país",
-   "fonte": "Hora do Povo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTljWGhUSl9qcXQtaTZ0X0xENVJ0QWctNzFKQU9GSXlqWlN2ZHVqMXBUc0YwbTljZGtveG03MVRzdVpFZjdZSlZuSkI1UkdpQk1YZU50djh4SV9QeHVzTFVraDNkOWlXdlBUdTlkbEFVdGpsekk4U20wX2Rjcm5DMjRhajV2dHQ0b0ZjLU10QlE2cEVTa1dJM3JGdWI5Z3J0SnZVTjJR?oc=5",
-   "data": "2026-12-08T00:04:43+00:00"
+   "titulo": "Dólar sobe com pacote fiscal, Treasuries e expectativa para a Selic",
+   "fonte": "Canal Rural",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS3hkN29PcVNuWEIzOHE4ekpmUzdZdW5CaWVwTnkzWEhQbjVneUM2YUloakZ5YUw0MDBJdEVYZWdYZWtLYVBnLXAyWkRhYWRaWE53LUxESTlBWHhtOUhzY0hnSzVqMEdCbUYwbTJsa2kzSERKa1Vsc2RCZHpqZFhPejBSNlI5SlBFRDRSNG8tWkhuOVFYYy0teThwTU5yUUViNzZUSE1XN0cxQQ?oc=5",
+   "data": "2026-12-08T12:53:34+00:00"
   },
   {
-   "titulo": "Projeto altera governança de programa de incentivo a investimentos",
-   "fonte": "ES1",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZE4zemhoay03OWpGUkJXNWxRZTQwM2tQellET0NKT25LSWd6M3ZBcGNBdDBBRDdWc3dQSzFxTkFUMFBKRThLVHJ1a0dxb2VBYUMwMkI4dnVWMGhNOE1UWnhHTWtYSHp0dkhwNkc3N1VrM0EtWm44c0t1N0JKbGR3NG1FU3RSYUdkdWlWdG5JQQ?oc=5",
-   "data": "2026-12-07T23:57:36+00:00"
+   "titulo": "Focus eleva previsão de inflação de 2027 e reduz estimativa de crescimento",
+   "fonte": "Jornal Gazeta de Varginha",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFJoenR6Vmp4MU5mVDRvejBFdHZuQ2FaR3BRZ2dEdHpQQ2NKanREWi1zbTRCdGNPak83SDB6VDI0MEx6eXhtM3lZZkRwMXJrMDdZM2tTSnZfNU91SENiYzJySGpfeUZja2FmZVQxWGV1WHFnWkZ3a21aei1OZGl6cnBRSVpIbUtkVmlNbWhNYURNdHNPSFZlZU1qUEFfaGtiZ2kySDdWR2VxNTdZdEstM1g5WHNMMHZEOTRPYXFYdVFwaHhoOUZZOTdn?oc=5",
+   "data": "2026-12-08T12:49:23+00:00"
   },
   {
-   "titulo": "Políticos e economistas se manifestam sobre pacote de ajuste fiscal do governo que prevê corte de R$ 78 bilhões em despesas",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdFZwbW1tQlFkSzdpM0FjUzdFUFo3UUo0cWoxVDFLWjc3UkNnaHUtSjZUUWtCeVRZNXg2dXdtV2MxQ29VeFBTbl8tN0Yzd0JsaU1wd2Y2ajVaU3U4SXM3bTBHUTN1Vl8wYXJGLTlGekY4Wnpxb2YxcjlyREpqSUtnQTFkeEY3LVgxaDFJd3BicEdIVzdZZzBYOUNXTGZseDJ2WHpKV0Z5Q1FvUEwyd3o2RGdkcDFlWHFVUE9PM01JLS1yZkpnejdfUUpITW9hdUw5OUN6QlNjNFYxUl93ams2TDBqbnBwMmRBMHFuOVVaODVLQWxXbHkwTmdiTkZjLUZQLUFQbGNZMXR1ZjBLUEowdFR30gGgAkFVX3lxTE5BZ2FsSHNDQ3llcDNxSnJ2S0M5NGtReUdlSW5ram5XUFJmTjBTQXRDRE5BWlVNLUo0N1U0emhTdG1HaWJid3JXUVQ3Zk10bjBTSDJ6MllaaGU0ZU1FQ0RsRmNwU284SVVSU2t3bGFSVjJuUFdqekpvWjltTU1fYkpKV3NNbl9udEdGa3J1TUtIdmVIb3dhcERDUGhoNDBxWWFLT1RjU1NtSFVFbXR4cXU5WHozLVRCU0trQ0RPMmo4NXlLbTNSQUVjbkJ5RjJ3XzJXUS0wT1hsRkZnVktJdXdwUmtjbE03c25MZExMamJXRWtNdXNMOHE2RzJpOGQ3eTFWSjZEcFBrUmVJOGdqZVpUd3poZXdydjZhRDE0U25aeA?oc=5",
-   "data": "2026-12-07T23:56:46+00:00"
+   "titulo": "Dólar sobe com pacote fiscal e exterior no radar",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanMtVHdpVzFnNS1Jc253YUdjVm4zWER0Q2hKZXRybkV2cGdQTkxTQ2JuVjhGMlJqZi1mUS1DX0cyNFZkV28tWVNGamozSVJ1dnkteUhaTDJPdXRJbXBSbGRsaUdhSTFqREtabWZETU1QbVZtSG9PWTVqenhJVHd4UVFLWVhIMW8zS1psVGxtZkRUT1psOVU5RFJzTUhSa2RPQ2FVS3E1TV91NjZKWlB0aTB2dW12TTZy?oc=5",
+   "data": "2026-12-08T12:46:00+00:00"
   },
   {
-   "titulo": "MS reforça articulação por investimentos e desenvolvimento regional",
-   "fonte": "Dourados News",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSV9MMS1WdTBaOXBmNHBnRkZMbDljVzFwWDFJWDdxLXdZNFB6VFlRV3RTYkVUcjViS2lkRnpNV1FaVmxlaGFGTHc0LW9KN19CcWlQYW5JNzAwVDZGUFZBM19BZDRnbnl1by1LSkVPS3F5aW1iVGZoTkNVSENfRW5jbDZOX0dYRDJVYUQxMUcyNWxRUjdKSjVDU1ZscDA4SGRHelFXdVQ1YVktbktxRHdrcXNHV19yV3FtYVk2OGtvdkpqeHpGVUNWNzQ3WEJydw?oc=5",
-   "data": "2026-12-07T23:50:00+00:00"
-  },
-  {
-   "titulo": "Santa Catarina busca novos investimentos no Catar",
-   "fonte": "www.correiodamanha.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDZyUjg5c0JEc29EdzlqMzNIbE5LQ2RORTl5Nk1GdDYzWmQtMVFhUjQ3bWJyZVowdFowb1p5NU5ONm4tMHNiZDcxYlJJSHVVVW9FSHB3UXBVUU1rR216Ym1mXzlDdHB0MHdsUkd4V0tKRkdZRFBBbDlHY01IZTNONTdLR3hWQlI1Ny1jU05OanRhd2VDRTkzRFJCSzBVdldLT3U2dXhpVU9mZVd1VEFrcG12YzlCSGM?oc=5",
-   "data": "2026-12-07T23:45:00+00:00"
-  },
-  {
-   "titulo": "Prefeitura assina contrato de concessão do Joia da Princesa por 35 anos e prevê investimentos de R$ 250 milhões",
+   "titulo": "Comitiva chinesa vê potencial de Sinop para produção de cânhamo e avalia investimentos na região",
    "fonte": "REDE BRASIL DE TELEVISÃO",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRmZEVFROUUJ1QjdObkdkbHNFQWZ6Y1UtUm9OSkh4anY1anJNU0VKVDM1UWQyOENfSHVlNHpSNVluNHVERldTSThxNEx0MGVWZm5JQlZFczlEZUUwOW5BSFRNYmpDdHkwTTY5RzB2ZDUzdHY0VlktVDVGODZDTnVPZTUxakpBZ3Q4WE95OUFGVlFnMEc3WEdvLUZWTVc5d1R1MXUyM0dtMDBqaVBTUWJ0ejRXMjlieDMwNFlQRzlGX2tkMld5XzhGbXpEcGF1WkVuUDF3RkdTbi1KUDJh?oc=5",
-   "data": "2026-12-07T23:32:13+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHNUdXR2UGlJMUU0WTBpUXhjSGd1MTFXZDZyQnNOWnQ2a0VNdkJ6dVp6R0xTY1NBdVgtbEVBNEd5d1RRR3NINllTdlZzRUZQdXJybENPaTFCRVJwdU9JTVB5ZEdodldDMDdEWmVrcU0zVUEwMV9YQW9CaDAxZG1GRmRrekZ1UFF0NkZ4NDFwOHY4S0lsMF9Qbkh2blVLbUdLZ2hJQzMwMWVoRnBvUm16T3IxVXFtOHF2Z2hWX0J2YzVLaThxdlYyZEpB?oc=5",
+   "data": "2026-12-08T12:44:13+00:00"
   },
   {
-   "titulo": "IBGE atualiza cesta de produtos usada no cálculo de inflação",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd0NDT1NMNGx6WDQ0RE4wSEpfckhldFg4TkdkVTJRQ1RzSkM5dDdxVEpnZVpJRDQ0YnNsSW1rZ3V5NXNkZHBuZm1oYjZQSVlzY1BpN2pLZWMyS1ZDRWQ3TmpaZzVxNW5HUnVCOWROWFBoNElDNHhtaUNlbnI4eFYtRGowWUNFNEZPdUVaQUNOUTZRTm1GUXFSam4xdU93Znk3UjJ2UkxET1pPemxDclZSRWlZeTFpQU5SRFgyZngxVk92ZFhqUTJ1cXhPZ2VCVExGa056dzh6UGh5dl9GNXpOdl82bmIxeVFGNVAxM1FiR0FPWXM3ZkHSAfYBQVVfeXFMT3dDQ09TTDRselg0NEROMEhKX3JIZXRYOE5HZFUyUUNUc0pDOXQ3cVRKZ2VaSUQ0NGJzbElta2d1eTVzZGRwbmZtaGI2UElZc2NQaTdqS2VjMktWQ0VkN05qWmc1cTVuR1J1QjlkTlhQaDRJQzR4bWlDZW5yOHhWLURqMFlDRTRGT3VFWkFDTlE2UU5tRlFxUmpuMXVPd2Z5N1IydlJMRE9aT3psQ3JWUkVpWXkxaUFOUkRYMmZ4MVZPdmRYalEydXF4T2dlQlRMRmtOenc4elBoeXZfRjV6TnZfNm5iMXlRRjVQMTNRYkdBT1lzN2ZB?oc=5",
-   "data": "2026-12-07T23:18:21+00:00"
+   "titulo": "Dólar abre em alta com reação negativa ao pacote fiscal do governo",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVRSWWd6dUkzVDI5NmR4YTV0TkV0b1pWNlJSR1FjeV96TFRjRzBjYTZheDJmNjBSdm9uTXA4UTcwamp3aXp6ekxhQ01YMWd6OW5qYW9MWnpyOXpiUWNWR3ZDMWU5eWlKb0dUdkc2RHI1dHkwUXFNeE4zRTljYnNZS0pUckVmaTRTcW5RXzNqNlZUY1FoUkxqLXowRGtNcGRWdFB5ag?oc=5",
+   "data": "2026-12-08T12:43:58+00:00"
   },
   {
-   "titulo": "Tesouro Direto suspende negociações e juros sobem após pacote fiscal de Lula",
-   "fonte": "Claudio Dantas",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSUpMcjk5UTBIMWhwRG41Z052dzdVNGRqMENWWHZ4LWpHRWgtc25LMjZvNFdVN3BQSVhUWjJoY2RhLW1IRlN1M2dvV3NUZG0tUFVDNXhWOUFUb0Q2NHg0OGdXWEpybHIwdTBVNV91VGFRT08xY2JteDZQSnFYclkxQQ?oc=5",
-   "data": "2026-12-07T23:16:51+00:00"
+   "titulo": "Taxas de juros avançam com dólar em meio à preocupação fiscal",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblFmTmFEaDgzZURWYmhWZFp5S0o3YlZSclJPVmNvUldua3lHLXNqam9ETnVhQzNlbkdxOGNzOExpMlpaQjlvbTlIRmxtbVRuMk9hTEtXcF9ySXBkcThEWGIzbFAzUGFqZnFicTF4VGhqRjhNaW91NjFNVjY0bmd1a1p2UGpDME9rWjBHWHNjZGwxazRIMmZWRFJ1Xy03ME1rQWt2eEFWTEhVTHoteDFCZ2xuWWxjTHE1MlBxWXV4cjRqMzBwRVlvWXRn?oc=5",
+   "data": "2026-12-08T12:43:00+00:00"
+  },
+  {
+   "titulo": "Dólar abre em alta com frustração com pacote fiscal e avanço da moeda no exterior",
+   "fonte": "Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjdsZUFqN1NRQmJpY0l6dFd0S0pzLW1jNUJmVWZ2dUk0QlB4cG9sUEtRekpKVENnVHRqSThOZGxiX2JRWlRwYXlnYVR2TmdqenRYdGFLSWs1TXAzb2hVWFdoUU9BRVpnSGdtRzJSNVlFcEl4dGVwZjgyNFhzMm52Nm5kYlFnU3pzODlHamVUX3RhV3d4bU9JN2pQZ2lDTTFtTkdhU0lKVXJoOV85ajQ0WGFEOUd4UXozUVgxeEhFWjhMYzRPcmlXZlpRYzgzQQ?oc=5",
+   "data": "2026-12-08T12:42:00+00:00"
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,72 com mercado repercutindo pacote de ajuste fiscal do governo",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWF81Z0ZveUotR19lOWFEejBCVGNBcjBaa3F1SDZWR3BlZmxoZzZCMGh6Y2FMcXBCeXAxRGQyaXVQU3Mxc1dnb2RsaXBHVUNHdmlPT252OFVXMHpoWmg0eEdzQVZvWjI2M0FqeVMtUzhZUVJLSWhReVgyeThXV1VCNFl5ZExpRzZNRk1QWTRHV0tCN1pTNWhXQmYxX0VwT3lIcUZPVU1OcG1EeFFtV3NxbVNESQ?oc=5",
+   "data": "2026-12-08T12:40:00+00:00"
   }
  ]
 }
