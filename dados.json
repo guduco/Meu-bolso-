@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-09T11:08:38+00:00",
+ "atualizado": "2026-12-10T02:54:11+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
-   "data": "09/12/2026"
+   "data": "27/01/2027"
   },
   "cdi": {
    "valor": 13.65,
-   "data": "07/12/2026"
+   "data": "08/12/2026"
   },
   "ipca12m": {
    "valor": 4.63,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Fiscal na Câmara, Super Quarta, dólar, Ibovespa, mais agenda e pílulas da economia 09.12",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOb3VlWHVVa3kxcE9GNU1BeGJJdmdodmlZeE83UU9LM0N6NDhXQUpXODdDaUNOaGVJSlkwZTdTMWhiWlNiUGIwSGdEQXdBQlpVWG9aTk9ZUlVkbVlUVUJmQ3lwYVJOVkFjM1hUTFBUSXVUbS1fZ1FtSGJnUUs2ZGhqVEZrT1dxNTlsaTZPNHQ2Um5LVGoyWmJGOWFZSXdPNDVPdkYtOHpVbkZZbE9DS0tKVW5JcG1lU2xsWXhLT2YybFdrcWNDcmt3bEd5ZEdXQ1E4VDBlTHdxcTlaWGZoRmF2MFdhSEdmWnRGS1dWMzd2UlJ5bUFVSjZRQVlEMS1iZ2w4U3BYNlJPTVlCVXdNVEE4NHZWa0YxUQ?oc=5",
-   "data": "2026-12-09T11:06:24+00:00"
+   "titulo": "Dólar cai 0,70% e Ibovespa sobe 0,23% com foco nos juros no Brasil e nos EUA",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmxFWTMyc2ZJR3RFLXgxOTVmMnJoRlNHRjJPXzFWdnJvNDNoTHh5LXlobHNYVUxrbTEtMWlSXzdydVV2MnJGa3hxOEE2SDFZOEFOWDZ4Znc1dDN3ZG8yaWtSdEY4U3ZGZHNhTWFvUWJTRm9YZDZXQ2M3UTdYZXNHVTUwVFBMa2RYcHg4UnhSVWd1bDdGZTJHVk53T2M?oc=5",
+   "data": "2026-12-10T02:30:00+00:00"
   },
   {
-   "titulo": "News XPress: 09/12/2026",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2VVhRRG5qSklMMG5ndnZRQjBCNHBmNnliS0ZjTTJ5dGRyc1ZDTE9oX0xvM1pmbWZYdUdocUc3VkFPbGNLcXczOXlJUFc1cGV3VjVzTEpDeUdueXkxMkZicTVBeDVQdWZad2p3MTZn?oc=5",
-   "data": "2026-12-09T11:03:43+00:00"
+   "titulo": "Selic a 13,75% divide economistas sobre quando juros devem cair",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnNfTGFzbTZ3UkJBSGRld3VNNXlGa0Q2NENObWRjeGxfeEh5OVBnWF8ybXU3TVBLM0VXSnBCUGpXMEY4aUhrZmNRajNXcmVLODVHSmU3Q1cxOElsZkJwSzkwamlRcXdXc01RbVpvRVRhaVNpaG9Nekt5cmZRNjlzUEdYc2Z1LVVSYUZWOEJBLTN3bHJmTktQNjJR?oc=5",
+   "data": "2026-12-10T02:21:00+00:00"
   },
   {
-   "titulo": "Café com BPM: Super Quarta domina radar do Ibovespa",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRllKeVNFYzhoSnFKeHhNMmxXcUROVUtac0RxeGNUZjA3NUVYdnRsd1hmbFdUQ2NsYlp0SWhPWW1Ndk1ucVYzbHBqUm5Xb2d0czlSMVl6SDFnQ29sdFBNT205Q3VXMnZnb3ZiRnBUX2stSkR0Zy1XZ0t6QVBzWC1HQXRnNmpJWnpkTXc?oc=5",
-   "data": "2026-12-09T11:00:00+00:00"
+   "titulo": "Copom mantém Selic em 13,75% e decisão é criticada por indústria, construção e sindicatos",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOME9MTVFVSVY5eEZrXzRubFRhUXBUMXJZS1RaTEpIMnpRdkwycUo0MUpieFJIbkxQUXM0SnhBLUgxWHI1WGtBVlZDS0VQa1NUMlJScjdvaExLLUsycHBKS1RKaHZfX1VoUFI2ZjhfTmtyWERHXzl3QmMxQk54emhwZHRtZnRNWFVUOXJqMHNmNEp4b2ctSWJtWF9rZm1zVERi?oc=5",
+   "data": "2026-12-10T02:15:00+00:00"
   },
   {
-   "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-   "data": "2026-12-09T10:59:57+00:00"
-  },
-  {
-   "titulo": "Brava Energia (BRAV3) propõe troca integral do conselho após aquisição pela Ecopetrol",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlB1SDNsZTBFeVZQaEtFdjQ5cVd3OXBpaFRfUlJtMVBHZ1ZqeUVTb2JkZW05dXhQWWx5eVRqOFNxTHFFWDZ5c0hCX0dQcl9zdS1WaTJnWDhhU0FnMFNtdXJDQXk3c0dIQXpYNjE1cWx4NWZtc1ROcXotRE5fYUhISksxd2w1dy0wWV9oVnhZLVRSdHBDRVdIcERNMVA0WDZpWVVCUGtGWGQ2SFlnQkUtRldtdG10N3hYbmdmZDA4Z9IBxAFBVV95cUxNRF9jcTBMaDhGOXBBbEk2Zm8xTElzVWt1cW9vQXp0VXRBQVdMT0RyWmVUZjJiVGRSVUVGQzJXNXdoUU9YZkduVm9sbDA2c2JxbmxudXBfSlREYVEwOHc4dm5BdjBvTVFhWElCN3pXaFlLR25BS09YTTZFbi1FR2x4Rm0yOUNjbm81QmhGTEF2SEd6VEllSVRXSUx0Z0RyRExLdTFiX3FVNHlKUFVaaGdzakhZak44dGJvSm4ySk0wMjA0c004?oc=5",
-   "data": "2026-12-09T10:56:53+00:00"
-  },
-  {
-   "titulo": "Copom define juros nesta quarta (9); expectativa é de manutenção da taxa",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGJkNTQwb2ttN0dCSzhRWm1EQ1QwSmJTM0VScHNsb09KTV9kMGk5a25qOWNhQzU5d0c2VEMtVzZHN21lLTFWdUJyMF9sR2llOWMySEVCX1hQNXloc3Z0YWlfRzRiU0tPNUZTWUc4NkoxWkdrV2FDbkRscUZsYS01YWpkY3NiUTJWNUdiRUgzNzRuNmMzblZIRl9BZjZwby0zY2kwa2dyZDk4d1AzZkE0MVNzaw?oc=5",
-   "data": "2026-12-09T10:55:40+00:00"
-  },
-  {
-   "titulo": "Mercados aguardam Fed e Copom de olho em tramitação do pacote fiscal no Congresso",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HLTljTGtrMVJOX1J1ck5yZ0hmbVRISTdsUlZzYW9OMWE2WWE2dFp5VDAzTXdRVEJzWFl0bG5nMVpQanBhWWFveVRSeHQ3aGFKdF9IZGFRei12LUJYSTV0SDdpeGoxQzNwWDloNWZOTXhDSk94cE84?oc=5",
-   "data": "2026-12-09T10:55:34+00:00"
-  },
-  {
-   "titulo": "Fed deve aumentar juros três vezes, e ainda assim não levará inflação à meta, diz BNP Paribas",
+   "titulo": "Relator da PEC fiscal prevê repasse direto de leilões do pré-sal a fundo privado de investimentos",
    "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWThDTGVSRGFVdE5hZ0VqN3BrUENRSGVVMnItZkxEWWlINV80eHNscGQ0eEhzRG1jaFZnZjZCaHpDcUFIUDBOdTVPSEc2TVgyY3c3LW55RFppU1BjV0x1ZGxyVkRXSnlRM0FoZkdKMEYxcEdhRlk4dThtQ203UWRSUXQ5TjE2UDRlVGRia3hZSFQ4TEZfS0tkWms5dmRhaXd5c0FLQXpEaHAtNWR2MlBwbmNHeVJOb2F1Y081bXp1cEdzQ0dWWUl5eFFrbHRRQ3NPemJVbWc0LS03cHU1dlc3Q09MRHNvVXPSAfYBQVVfeXFMTUFBNHJpOWZOS1NVQUw1RmpOMUNlMFZMaDk4bmNJYUtRSm1ZTHlITXVrZXNFRmtOeEJiTzd0MVVENy1BZl9JOEhBOWZmcDk1YjdpNVlyWVhRWWZrQjFXcTk1QVpFbHpoWGtwLU9RRFhpR0lYa0J6R3NiTjllVHlKYl80V2xNcm8ya3ZrQ3lDX3loTUlONUotdnV5VDVGcnRQcFN5b2QtQ1NKaHBjSHpyeHVRSWtpUVFnWGRIdmZtTmlQMEZ1RmEyS0ZCNTBwX3lUUE1uQms0UVJYQ0paa3VYMmlrREJhUEwtU0ZtU2U3R0pFQ3JIRUZn?oc=5",
-   "data": "2026-12-09T10:54:41+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2hUakJSbFFiNzZ2Y2FLRTBoWlY2UWdRNEZwYnVTMm80Q2F3Uk4yaDhDazFIRzhZeG83THZNQ0JkT0JsWXBpaXU5dVdjNVY3bFNuYUg5c18xZ2VRM3dOLVJPM09SeDZrTV82MVZZckhQOTVKYzMtdTlyX0ltMW9xbmh2MHhEWXpZZ2lLNE9QNFNOZmFRRlB3QWVhQkkyTkNyX0dvMnRQVkFQUWJhd1Joa1FXTzVBYWVqVnVjNU5aZUkxa2I1Q0tJeDdCczNKSDVla0JGZEgzREhqRTVKYUhhMkhxSjRZZ3PSAfYBQVVfeXFMUHJZdlpnYW9Ddk53dXR5cEExeGZrZkE3LVN0QWNWMFdlZG9hT1BLSVhqTUJUZ201bmRCY0RkM3ZxVEp1Uk55c0VHYXY2cGxzNXE2Q2g5aDk1QjVQeTEtbzBLMUJoYWlwNndUN2R6dEgyZkNMZHhyQ0ZFRXppbTM1eEY3eFpTWHBNVjZaNVZZaS1seFE1WmVPMnlub3FIUFZLYVFGRzBmMDFyTEtJRU4wVDFCbGtMMzkwN0luaDBDc2FnQzJUTU9hY2hsZWRCZVdNVU5QWVhsLVhCQ3dHRVdjTWJ3STVOSWNDZkVZZGRUbXNZdk9WR2ZB?oc=5",
+   "data": "2026-12-10T01:56:31+00:00"
   },
   {
-   "titulo": "WEG adquire 51% da distribuidora canadense V.J. Pamensky por R$ 481 milhões",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSktMQU9JVjl3NTFsRU9rWW5UcFRVUnZ2VFJDSVJ1SVBqUkc0cTV0UUxiclZXejdtMXlpRTYzWEhRT01pckdUaGpDV1p6UFExdWIzVnFNQ01rUVNqSjFOYzJkMlAtZGtwUGFjTU53eDhLR0xCWXIxM3lma2FMakkwZmpmcmg2ODBwT3k2bWpNRVhoZ2h3UjhqS0xRaFhpaG43S2ZDME1mQWJ0OERsdXV4M9IBtgFBVV95cUxNYzB3cGRoUl9zQlpRelpPTFZwdlg4MGZmWGMzU3lNM1JEaVloX3lYSnFBb254NHdTV2VUcjhrTFhoOWNqdjVLdHZ1ZERfT3lNaDJWRWNwYkRCZVFWbmI4OW1Ea1hLUHpSaXVyeVBDX2tlektVNlVtT25tZ2t2UHNDZHQyZU8xR29YYlVVUkYtRndrdTBpZDZYLUluZWFyM205ZVdySGlER1ZKWER3Nk1QdnlTVVZhdw?oc=5",
-   "data": "2026-12-09T10:48:02+00:00"
+   "titulo": "Tendências 10/dez/2026 | das principais ações da Bolsa",
+   "fonte": "XP Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaS1MTVNoQ3RodUxlZU5zUDh2QlJGLTY1UUdWRkE1Nnh0bzhMbWhrUnVHc1VfWEI4a1BsZTduYUZWQWZULVRnZTBFLURGVTFwU3ItcmstZmhQZ0QxbjZRY1FRQzRjMFlyVmY4X251QTJRbzl5TkpQNDBaem9YOHMtNF9jVjRrTnA0UUd0Sm5SRGZGLWFkOV9VYWZmVm9QejNtN0M5c3o0VTlIaGl3Mmc?oc=5",
+   "data": "2026-12-10T01:56:20+00:00"
   },
   {
-   "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzM4cUltel9BdTZJLWlkRWo1RGFrRDhZVUxTdmo1b2dRRkVlaVVrT0NWT0NUU18zdE43LU1vMjl0VmRKand5ZnplTlNxQ19oVF9KYmNmUm43Vk1UOWtiLUZ6dVoyaFFpQkd5VVZndTE5MXgyVFMxX0pqenRIOVBKOFg2bzRJazdRQ1FVM0t4VUZ4YmtjVDhrQ1E3UlNuRmZ1aHZiVzRfMnBrZnh5M25wSDBsWkc?oc=5",
-   "data": "2026-12-09T10:48:00+00:00"
+   "titulo": "Copom mantém Selic em 13,75% e vê risco maior para a inflação",
+   "fonte": "Revista Investidor Institucional",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHlyN21hOHBHZGRiNkp1MnJ0TDhjU3VTMlhHRXNtdnNqOGdUSE1vS1FoMmJSb0pyRF9MTWttNHo3eWM5d25maW1CWm9BUkg0YXFjUEMyM3N4WTd2ZTRtdThaQ0tZWFZCczA2NWxYNFpOMFUycFl0RmYtUTR1UVdfcmNRRDNOaGRXVU15dFhST0dRUDdXRlVsV0Y4bFpxc1UzTjZPNkZwdHgwTU8yWmxhcS1ERXZlTzg3aVM4LU92UERpOFp3MGhreg?oc=5",
+   "data": "2026-12-10T01:29:19+00:00"
   },
   {
-   "titulo": "Copom decide Selic em meio ao ajuste fiscal",
-   "fonte": "www.n3news.com.br",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2h1M1B3b200UnQtbUk4Z08wNlVxVHJMbGtaaHp2anIxamJDR1FLOXFlb2llV01kRjFaRlJnd09mRmU2NUZfU3VRU3ZCZXJDSjNBc1VWSjBaZDkyY1FSZldWUGRBWDFac2thY1ZUMDlfSDdHQzRoNUl3R2FTQzBDWHh4SQ?oc=5",
-   "data": "2026-12-09T10:45:00+00:00"
+   "titulo": "Novo ajuste fiscal pode limitar reajustes, concursos e investimentos nos serviços públicos",
+   "fonte": "Condsef",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWtWdkRSMU5DcndtazFZWFhla29wRmZ2cGpnYnRTUWI5ZmJpMWNUTUFpQTNZelBDakJtbnFmMVhwUE90bjhTZ2RsU0sxcDJWSVpxd3BwSFdxb0NTenh6b1UxYmFpRFJzNjl0bTZkbVFJNFpabjlFLUlhTmxxVVl6a1BXX3RDczRTS3gwcjQ4SDFydHNUSFZoZkZnQ25Ya1hRaEJIZ1MzMUxVN3RQdDU2Rlg3Y0twWFdEUC1Ic18wUms?oc=5",
+   "data": "2026-12-10T01:23:45+00:00"
   },
   {
-   "titulo": "Com investimentos de R$ 140 milhões, Porto de Natal deve concluir dragagem até junho de 2027",
-   "fonte": "O Potiguar",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXc1cmR1TXU1YUtBVW9QMHQweUdTemg5cklHWUtQMU1XbmZDeEFvbVNPRGNHWElLZmtsQjhfaXctdWRyTnB6eXRmMGlQdDhnMzdtRTQ0dm9scmNZX3BHRWFCdjZmTmF3Z0RWQUlOejhhNmJ0XzVaS3BlQzd6d2YtTFdVaVgwXzdneWVKb0FkbkNKcE5ZYVpORWRoRDJjSWdGTnN4dG5peDBjanhMWml0WGFHZjRZZnhyeTYw?oc=5",
-   "data": "2026-12-09T10:44:44+00:00"
+   "titulo": "Dólar cai a R$ 5,68 apesar de aumento dos juros americanos",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMm11VXlXNUs5Z0JBOEZuSmVFVHZYUTR2OGRud3VOUXNRVUlmZU5ma0ZWbFIwOUVNRTZmbWRLcFd6RnBidGZkNERDWTV3WHFsVVozNFhHUzd1WDdmUUFVLWtudlpGdTZJMlM3Z055RlNaX1JqUVZqM2ZMWDZYM3QzYXZDeGdhUWM5c3JPMXU5bVFMMlIxeFE?oc=5",
+   "data": "2026-12-10T01:15:00+00:00"
+  },
+  {
+   "titulo": "Banco Central mantém Selic em 13,75% e Brasil deve entrar em 2027 com crédito caro",
+   "fonte": "brazileconomy.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2ZucXl5N29zdy13NlhQQXRzRkhOWUlWbnd3VUZINENkNGF5TDRSM2JKenVFQ3dxTmhyNjl0V3JDLWgzdEp6VnlXbHFQNjRyX1ZxR21zWk9XYjdKc0tBREpVVGVLQ2RWdFRYdmZTNjZZNUtKRFlGR1hDa1VwaXVlM0pUdTEzWDI1cE94X0tOM05IREVPdFNwaHdCSjlwc1p2UHZTV20wMnZNSEJiYUd6aUoxMmpVcXJrTFpvaS1CWm9YbVJiVWc?oc=5",
+   "data": "2026-12-10T00:58:34+00:00"
+  },
+  {
+   "titulo": "Copom mantém a taxa Selic em 13,75%, reforçando a postura de ‘esperar para ver’",
+   "fonte": "Riconnect",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mMENzVG1obEhDRnk3RmRTQVFYelpjWDEzZkFEWk0xRkU4Yk9hOGJQYVlQeV9Gc1B0a1RpRFlrV1VUeTVqUjl0MEMzWmJ5MExjVWhzZVh0Q0RjZ2lJaXcycmNaalUtN3FVLXl1d3Bibw?oc=5",
+   "data": "2026-12-10T00:56:43+00:00"
+  },
+  {
+   "titulo": "Conferência da ONU aponta necessidade de triplicar investimentos em água, cobra professor da USP",
+   "fonte": "Brasil de Fato",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd0gwOVU1RTlfbnlVYVdYRWQ2eWwyNTJVN0tuZE5QSjVaWVZQaGxzNnd0czMzWFF4azA1NmlyMmk2SEJxTndlREQyZEhJUmJIeEF0M0xGS0hQdUp5cmhPcUFwQU1hMFJBVXEzM1dhU0RmTGJIa251Nm5EMzFSbFNVd09RZVhXQlJyLTNIekM3ZzNmYlNlMmJqSmhlV1RTYzFZbXh0UEdSYno1OVg3MXRDXzYzR2phc2kyS0loSk1hSkxpNjdCeUdUZTFSZ1VhV21ZSTctdHFn?oc=5",
+   "data": "2026-12-10T00:50:00+00:00"
+  },
+  {
+   "titulo": "Klabin reduz previsão de investimentos para 2026",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTMtTktOc1JoTkVOZzRBd2FVcU5RSlNvZkYwNlhDcG5EelJXeGwzYWFzZWVTeFRGaDlEcXJvaF9fUzdzQ3UyXzVjb0V2eDk0ZTVpZ1VnaXpxSWQxdTNkYnB3d2V2OHJ4dkpwYnRGLUE3LUU1X1FsOHpxYVpZT3R1VW5YTU9Cdy10bVh3?oc=5",
+   "data": "2026-12-10T00:37:34+00:00"
   }
  ]
 }
