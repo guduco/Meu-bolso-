@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:58:20+00:00",
+ "atualizado": "2026-12-11T09:08:26+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Indústria critica manutenção da Selic em 13,75% ao ano",
-   "fonte": "TrendsCE",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aVFJfMG9zVGc5MTN3dW1XbjVfc3RJZ1JGNHh1S2NJMkxUblR1RTlsNGpMR2hJczF0cHZ1dGtrSzZicEtnVXJ6dnA2ZVNWOTZ2OFNtQUlDUVBkUmY4WVVUVE1YRHpHdWhZeS1DNmlrZWlFS1RYS3FXOEdxRTRwQQ?oc=5",
-   "data": "2026-12-10T17:45:47+00:00"
+   "titulo": "Inflação anual da França cai para 2,8% em novembro",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbi11eVYwUEloNk13cHp5Y21vMFZSeno3N0RuMF9reFBBUHF1VmwyN2Zac2NNZUgxcmZUQXJwWm9kWHJ1U2hBaWtaMzg2SVBuU2k1Y1FkRWR3N0JWQl9QWVk1SWR5TXJoVlhreDRLbG15Tk0tY1lYTFEwSDl0c2VjZzZUWldEMTF3UXFyNHlnMkNwT3Uxb3RoMy1mUU1Edw?oc=5",
+   "data": "2026-12-11T09:05:26+00:00"
   },
   {
-   "titulo": "Leilão da Rota do Pequi prevê R$ 7,85 bilhões em investimentos",
-   "fonte": "Portal BE News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMk93UUNrTEViZVoxdk1lVVlwTE9vaVA1T1hHWjVjT1BVaVI0dkZZMmVlLXJEYzZzekotS0FmdEJuTk45ZU5ZSUh6STFhZ1I4cXdDUEJsaXN0bmhDQ0dTbjVnYTY1bVFXOVIxRjg4ZjRDYmJPWHVsd0hiXzRKRlRsb01yNk85bGJoQlVfVTlPREJUR2M?oc=5",
-   "data": "2026-12-10T17:45:00+00:00"
-  },
-  {
-   "titulo": "Dólar se fortalece com suporte de juros mais altos nos EUA",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45N2NRNG5hSVpHcU1xT29zbkdGSjVFX00zM2k4TmQ5YjJaa2VGbzU2NEdIT21TWnNnOFlNczVMTTR5Tjl2aFVIS0FCanNwS3BSb1lLZXJXc2xrcXdENGszMEtVX095enIwX1JfWFVPUElOeWxnS2dR?oc=5",
-   "data": "2026-12-10T17:40:45+00:00"
-  },
-  {
-   "titulo": "Gabinete Cláudia de Jesus recebe vereadores de Alvorada do Oeste para tratar de investimentos",
-   "fonte": "Assembleia Legislativa do Estado de Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVQYjhIZEYyc0loWnM2bnp2ZTM1ZHRHMVBCa3JKREJiZVFPbWJUc296elNINlYyT1RnMFBKS0x2MzJ5SDNSZHZ5eGxIRmpNYVk2SmN5dzdSYmMyZ1RoanUycTQ1U3dkcTBjNGFaNE5lTHJlTEZnSE04OURrQzVXUFgzS09vNDI4WkF2YjM3eDdkNnJOSHJrb2F6MU40aTJPbDZMTHEtTkZoRmIxSEdhT3BVV2RNSnBGd0p3b1B3NXBOUQ?oc=5",
-   "data": "2026-12-10T17:33:19+00:00"
-  },
-  {
-   "titulo": "Ações caem e dólar sobe com perspectiva de alta de juros em foco",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zdURLbEdlSDFrQW5XMjZYWkJQd2pMNm16WTZXOFpaMkY0b2RNVFV4VWVLUWZ3VU55Ri1idzJVcHFxeS1RaUpJcDVSNnlhVlM4VUVuYWd4dUVkZk5zMTM4S1p3czV6WnFJZGRucXA1SFVXaGh2aWMw?oc=5",
-   "data": "2026-12-10T17:31:26+00:00"
-  },
-  {
-   "titulo": "Crédito caro por mais tempo: o recado do Copom para o agro em 2027",
-   "fonte": "Canal Rural",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORGliQTE3a1kzRGp0ZFFIODZ0Q2tlMjdDSzlfWHFtemNYdXA1cEdMQlpGX0k3bk9zSDlIaVBsTFVyUXRiTnp4RXhjZndPcjNLWjVwS1NJSzhWQjZNZDlOc2h5SUM5cUpuUWcxUlJxa1g4Zm1OZC10LWhYWjFCMzc3ZGRtaW1KcE5lNlFFSkVOOXNlcDEzSlEzMU1ZaFZvc25CRlZjNHBwbGY?oc=5",
-   "data": "2026-12-10T17:31:25+00:00"
-  },
-  {
-   "titulo": "Internet e televisão concentram mais de 80% dos investimentos publicitários no Brasil",
-   "fonte": "Acontecendo Aqui",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2tCakxIZ0phZEdKV0RRT1NKTF9udGh5d01Mb2xYMnZtVTdHUzRfck9vOW5XaUZWZkd1Z1M4TDZJSDVtU3pRYjg0TlUzWjhLVzJ0bEZaT25NSDlIMmZNYTVCYmZnVExoVFBydnJzelkwa3c2Rm9FNzZWeUl6Wk1Gc1lpYkxDNkVpY3A1Zm45Zm13TFJ0aUNZTDJIZnhfa1hGQXNrYzIzc08tOTBqZ3F3RzF5ck1UVWx5TUtOc2RPRnRXYWNuZGc?oc=5",
-   "data": "2026-12-10T17:31:09+00:00"
-  },
-  {
-   "titulo": "Papo das 10 debate taxa Selic e os impactos dos juros altos nesta sexta (11)",
-   "fonte": "CTB - Central dos Trabalhadores e Trabalhadoras do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSlloVWtVUkhvVTYzNlVickNLNFVoM2ZubzdXWDA1QkpPalE5LTdJS0xSelkwakgybDBENGNJUldGSmhyUldleVFrU1VOMGRRTGRBSUR5NWFfMWw0WmR6ZFFxUFlTNUdtVWNSSWJwTW5McGtVdkNad2h4SWxuSHRDT0E1aE1lNjBSZE5rMDE5S2E2NUx5RkJhRGFOMl9XNi1pMjQ4QnZGQ3ljdXRsVlE?oc=5",
-   "data": "2026-12-10T17:18:00+00:00"
-  },
-  {
-   "titulo": "Cobrança de IR pode afetar atratividade de títulos isentos frente aos CDBs",
+   "titulo": "Após onda de investimentos, Ultracargo foca em ganho de eficiência, diz CEO",
    "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWFZxeFdFUGNrMDNXQTBoUXJEa01CZU5HLVlISHQ3aklSZFlKbmt6UldubFRjbl9aQTB2LWxSbk11T1ktaXNWM2p6TlJYTHBOX3ZJNkR2NzBFbEVfN2NHaXNDWWhXcnRyM1IzYnNhWlNDSkxzMDMzSE41b1Q1NEphNmhCVEtvV0pvcVUwTWFiakNmOUl5VnpZTUZucUdVZTViRlhyYWp0b1dBQ0VVVGVyZlVOeFFYb0JuTzhwOUd0dTdrdkxZVG1V?oc=5",
-   "data": "2026-12-10T17:13:52+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHdnaW5HdDBDTW1WMEtkZXJTbEk1NG5GX3RPS1FOVGFWY0J5NGI1Y044ZDEyLUxBLWRZT3FVcXl6bjVxbmQ0Tk5DRWFWQXRLdXlFc2ZXb18wVUVsSVpFZTJzOFpjMUhDQ0FJNGo3bUk2c1M3Ry1yYThSLUVqNHdRal8yRXR2NlYxdmNjQzJVdmFhU1QzaHdTaGpLaUhwUGtHQmtLQXkwalVpTVVwQUE?oc=5",
+   "data": "2026-12-11T09:00:16+00:00"
   },
   {
-   "titulo": "Ações caem e dólar sobe, com perspectivas de alta das taxas de juros em destaque",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tbHJ6Z0pvcE16RnlHZ21mNG9GY2NwVUZkQzNsOEstNEtrc0tDaFlpazlKVEsybE1ZMDdlNjUzckY1a1BPQm5BRGpWbnVkRTVEb2dtUzZ1VzdTcXhZNnBvV3hGc0xvOHNheWZhbXBHRGV5Rk1fVlRB?oc=5",
-   "data": "2026-12-10T17:12:47+00:00"
+   "titulo": "Tempo real: Ibovespa reage a novos dados de inflação e prévia do PIB, enquanto fiscal segue no radar",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQm9LQTltWnhZdW12LTBqSU1LcDFwbGotRW9kWERCREJwVXVFYTJRazUwZGV0bFJ4MU5lVUF5a3IyQk9YcFJVYzNRaVZSOU1mbTZQSVNCa2tFaUVUN3NyYVNjOFlOOHk1bk5WdnFyQjZ6RUtCZ0t6Sw?oc=5",
+   "data": "2026-12-11T09:00:00+00:00"
   },
   {
-   "titulo": "Copom mantém a Selic e encerra 2026 em 13,75% a.a.",
-   "fonte": "Fecomércio RS",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWW9EVzVTZS1Ya1JmdzlJYUo1eVlnbGFuRTd3dmxmTlRoQWljbDkxbFhBZ3lPQmplN09QaTZvVWgtU0dGcGtvOUF5V0FnQnE1VzV4NTY0TnVoNlNqVXg1cHpkdTNNX1NsQ3h2UU5nTlZSOU5iTHMyNE40dE9uYlBpSFBnZHNOMTFPamhkejJrNXdIYnNjTTVhYTQzRm9zSU9GV3BSNVB6cW1LVHBqSTctZmxZLTl5d1hVQW8zczZtSU1NcE94UFd1bG0xQ3ZDV09XbG9acHRkUE9TVHAxbkE?oc=5",
-   "data": "2026-12-10T17:05:35+00:00"
+   "titulo": "Bolsas da Ásia despencam após dados de inflação derrubarem Wall Street",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemg4Z2ZMY1pCSG9OUTRmTVR6Y3RRc1NhV3lIc1lfdlpncnkwcFpDTWFpU25JVGNBTUI2Q2pBSGZKdE9XN0YtbjZGZjNseldBN1hsWG9MSGFpOHI0bVZQWjVabW5Yb0xZQ0hoTUlVbGF0cXlrVHpNc2kyWXZhTmk4ejVvb2thRk1HNkRQSW53VWViMm4taFROMXB6T0pSc2lVXzZpMWRKOXRpaDlHYkhIRlJyUVlaRXN1RkdoejFZZ25YMHBodElV0gHWAUFVX3lxTE95WWxSbXFqV21vRVRMMmVhbjVyT2h3Z2VBTkhFWEl6THBWbFFVZjhqMl9SRXJzREZuY3NrMDNkQ1FCMEpLUkRHTFh4NW9EYWV4TmFGVngzQ1FVamF0bUIzNV9lN1BXelNuU1hnZVo0VWpjbFdJLS1JeDJIc3c5b2JHdmgwcE5jZFFveFlCMzFvRGlZb1BCY0VMenNqRmxkaXRiZ3hUZWJhSWczaTBMZXRHM1B6YWhuRE9wMjJadjVyZ3Axa1BJYXhhS2hWaFFCWkVKMGtwWkE?oc=5",
+   "data": "2026-12-11T08:57:14+00:00"
   },
   {
-   "titulo": "Brasil encerra 2026 com terceiro maior juro real do mundo e Selic em 13,75%",
-   "fonte": "MT Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdHBzOUNVSUdKWUNUYXZfMTMybkx3MVF5X0FiUFV6OGdOU3prUjdQQ0FKbDFmR2ZfbVlrYUowTmMwb1BCRDJBLTlsMzZ0cG4ySXlkemZaOE5sSTV4dUJESEh5ampuc216S3dxVnJTMTNpQnJwaVItR09RSXJaVDVCTjhhbTBwRmVlV3p4QVJ3TzN1NzJFVmFBcm53RHFMZ25sSDRxQXdpQXFib1NjSjlHeEZlanowXzVKbnc?oc=5",
-   "data": "2026-12-10T17:04:47+00:00"
+   "titulo": "ETF - Dólar Perto De R$ 5,78 E Bitcoin De Volta A Us$ 46,6 Mil: O Peso Do Câmbio Na Conta De Quem Investe No Brasil Página 1 de 0",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HbWtoT2F2Yl81bi1iekcxclR1Qi1WVUZfN2NiTlhIbkZ4SHl2TXhxUF81RUFSMVFTQ2xJTHMtdkRRQ1g5bHY1bHUwY1NBZ1MwXzV5Rg?oc=5",
+   "data": "2026-12-11T08:40:11+00:00"
+  },
+  {
+   "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaEZld2FVVjhnUmlBM2lySTRSQ3JBLUNzWXhpd3lrb1pCaTZjVDJoMDlvUDdvTHpCSk5nOUVqNi1Wcy1scWpORE9OcmpLeThleHpxMXFRemFoLUlJNTVpaFdmc1padkpyREZn?oc=5",
+   "data": "2026-12-11T08:06:06+00:00"
+  },
+  {
+   "titulo": "Selic Parada e Fed em Alta: o Dólar Já Olha para Brasília",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzMxZ045Y2FkSGdpekNRNTROdm1LMVIteGdhVmVzYllaVDBZQkQtVjhrY1F6X2o1NVFTVjFMNUM4ZUdNMHpLVjROTkxBdG83RzZUekRQNXVESjRObW03RVN0WHlOd1ZOa0YxekJON1M3aXlnRnN0WkxUZ25tVkVneWt5TFJWU0lSRHJEX09vd0Nlbzg?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Exterior pesa sobre câmbio e bolsa, mas juros recuam após Copom",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnBHczNJWUF3WWNReV94Z19NSFRMSDJLYzY3ZHZ4S1FuTXlUeF96UkY1bFhSOEVXMDVKbWlEU2liV3BFNm5wOFIxazRibGZ3WE9vN1ZDS21HNkFoNnd3Y3d6VUdGNXR6R1VKOXhZV0hBMkV0NDlEN0dobjBzcXQ4SlJUSnoybnFnLWdHUTEwUnBEa1NSa0FKLWFvNzRvRUtFUXZCRlEyTXhJbjY3YVp0LVZiZzFUUW9HVzdtONIBywFBVV95cUxPdFctbERqam45dUNualJybElFSU00VEN0dW5aRzE2SHk3TlViYkNTWHJGVk92cU9LRFozWkNwd2dmckxfTmVIZkk4YWQtc3phQm5uZ1pXZkJpSUtJV3hqZ24yRlJhRFlKRDdGWUVvX0JONlBoRU43ZE5odFQ3VnNFT2JaNDZQYUdfUzRxSDVWUUh2TjI1c1cwUUFLUXNLeEhzUFUtNWtkdXFUbmpzRDNzNnZJWVRrM09mSW1CS3VHdFY4N3Q4YnVhT0gzQQ?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Nasdaq cai 3% com dúvidas sobre IA e inflação nos EUA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVhqMVVWVzA2ZjFBQkdwSVFYdVV2OTZJcTlzT2g5cU9lV1Y3Q1hGSFNQNUFHWlhJZk5DREI4WldQME9nOW1pMWc3M01rMGt2UHlQeTJpMEpWYnZ4UUpfQ3NHdFVQMTh6Q0xoWUxvc0l1MVBQbDJhcGFGdVQ4RHRHQ2xYTExKWXRpYV9YQ3N6VE5nOEU0LS00b0dPc3ZKNzA1eUZidVoxYjVFVkdzNVRNVXhyOWo5NkxEb2tDRUJB0gG-AUFVX3lxTE1BWGoxVVZXMDZmMUFCR3BJUVh1VXY5NklxOXNPaDlxT2VXVjdDWEZIU1A1QUdaWElmTkNEQjhaV1AwT2c5bWkxZzczTWswa3ZQeVB5MmkwSlZidnhRSl9Dc0d0VVAxOHpDTGhZTG9zSXUxUFBsMmFwYUZ1VDhEdEdDbFhMTEpZdGlhX1hDc3pUTmc4RTQtLTRvR09zdko3MDV5RmJ1WjFiNUVWR3M1VE1VeHI5ajk2TERva0NFQkE?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Bolsa cai e dólar vai a R$ 5,78 com pacote e exterior",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnFpZV9sOFozRF9UcDNOUm5YODBGTHJKZEMzSW5jSHdzR1ZxNlZpdXVMMmdfWVBzdTY5b2JnYUxTY3I3ZUhleUVmX01ZLVRQYlBZVy1qb3p3Z2dMc2QxekZFZHZyOEpzTU82TEFnVGJaYVVtb0o2ei10UGxaQ191UzN1RVViV1R0NHBHT1Znb3g1UXJjakpOUXFkTnNCbnJqN095ZDgyMUlKU0o2WXfSAbwBQVVfeXFMT1pQTHNJN2FyeWotS3VaMndzSjRqWkhMbHMxcGFuaFQ3YnFUX1Etclkxd19QdFMtb3pYRTZkMnhSOURXdXF2eUpMMVRiVEJmTjZRdFBtN2J3MElwN245RjYwRU9FRGl4ZG1zbjRhRU9JMmhBc1RGS01iU1A0RGxTdS16Y0pKSWVzdE5xRFF5SVRCZHhZZ2d5T3lqQzlodWVQX0JpNkhiSENELTRUanBZb3V0bHYzQTR3d0ZxelE?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Dólar sobe e fecha a R$ 5,78; Ibovespa cai 1,51%",
+   "fonte": "brasilagro.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEdoaFRsWUEtdGRNdVkwVWlJRnpRcXhfZGcxNWdfdUZNTnpaMWpJeFp0ckt5MlVrd1R2YjJWVVBENFllYzk3RVdRMTZObG9XZkkwbjd6LXVtd3hoa2tEdlVRU1JTOUxFOUt2QTZrY0dHZ1dCdkxQOEUtZUVkaFpiUzM3bzZPV1N2OWxjWFBlcGg?oc=5",
+   "data": "2026-12-11T07:49:23+00:00"
+  },
+  {
+   "titulo": "Preços ao consumidor caem nos EUA em novembro, mas inflação persiste",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXhEbWJ2S04xOFZQRXMtVjJ6YWJ5VTd5ZG8tMjBwWjFCZmxyWkFNNXFPcDZaS3l1emxWYXFoYXNrNmZXQVlvNGZmRTFDQ3pFODRrRFpadlZRQ1FqZzFHR1QwOU9adEFVMEdSRXk5VFl0ZEFBMHdRem1pSTUyc3V6OVpyWHZ0VFRPRzNVMnBCQkUxajRWYmxoTnRTTjVnWHdkYUI4dmlRX09sZ2cxSmlDazl2SlZ1a3JPNFdYdWo4YnFMMFc0?oc=5",
+   "data": "2026-12-11T07:40:24+00:00"
   }
  ]
 }
