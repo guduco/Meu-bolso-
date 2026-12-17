@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:57:49+00:00",
+ "atualizado": "2026-12-17T05:40:59+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
+   "titulo": "RPM testa timing de corte da Selic",
+   "fonte": "Bom Dia Mercado",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFBfZXBQblMxQ3hlYjh4YnpQQzdiU3RGR0pQby1zWk5JNkhlclZNOWc0YU1VYzZWQ2lxdVgzcER4Y3FCTk1qUFNNbTFUTnpxdFA0QzFSUUs3U0EzZFNDTTFGN3Bkd3duQXd0b1VHalNkMlRJLV8yaVNSVUtTaEROZk5tTEo5Y0V5?oc=5",
+   "data": "2026-12-17T05:23:31+00:00"
+  },
+  {
+   "titulo": "China supera Europa na corrida por investimentos em IA",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEhHUC1TUklfUk54MU1PUXJIS2RkQjZjQjRIUzhEaDZRNE95bTlfOTBGS0NSOXByaF9IQXdCbjZCY2dNY1Q4bUszcHhZQ2dmZHFaWHNhcnZfd2VWQ0licEZ1WEMzdExMRlhRdkhGX2x0OWZNY2FOMjVPeGR1MmFWNzRtQ1g1b0pob1lJNTA3WG1LZHZZOWMtQkNReDVUSExtcXU0M01oLTJ4VGc0NjZxSlYtLVo?oc=5",
+   "data": "2026-12-17T04:02:42+00:00"
+  },
+  {
+   "titulo": "Diplomado para novo mandato, Rafael Fonteles projeta R$ 100 bilhões em investimentos e ampliação de renda dos piauienses",
+   "fonte": "vamos adiante",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRHNjT2Q0WjJ0amZPb0xZcGI3ZHJnVHlyVkV2QngtVFpQRnpWakpaN3N1TWVNanNXQXlYN2ZIZG5XeTB3U21Ea0dKdGpzbTQ4RmRoZm9meUhnY085MkxPQ0JTOGpWaWpieWpIQXNRX2ZpOGNJeUt5eF82Q3F2TnFiY25OcU9UWU5rd1ZVQm9RXzJ2dEFaMkNjbVFsNU01cGpOTEtXZFQ0Sk1uSkw3clZ0aHJMYjZNV3pmUGNKZWNnRDhLZkt5TVNtTFZSVVZoVzhSRXNYUzNYNkxlR1ViU193Tm94VEZwYko5SHpHNzVLSjlhSXc?oc=5",
+   "data": "2026-12-17T03:44:20+00:00"
+  },
+  {
+   "titulo": "Ibovespa sobe 0,70% com exterior; dólar fecha o dia em R$ 5,77",
+   "fonte": "Revista Investidor Institucional",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRURVRUFDQkx0eU1Ca0M3elJqeUxlcV96ZC05VDlfS2psYk8taVNGV0YwNnlwUW03d2V3VkF5M1I0ckIyME9EOWI2dlBJOU9PV3A0WUZFcVlWbmxKOTZHdkZlZ1BhMnlnNHdnWXBuTnhNcl9oeVFoTUNoMVc5OVlPWUVOQlU5VWQ4ZEZPaVlWdlR2eDZwa2NNZHBQZUpwbnJVY0FnZjNiX1p4TDgtYzhNVnViY1JLdWJSd2owYVhuNUkyaEdR?oc=5",
+   "data": "2026-12-17T02:32:45+00:00"
+  },
+  {
+   "titulo": "ABVCAP abre curso prático de valuation voltado ao mercado de investimentos em São Paulo",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWptaENSZjIxSnBkUnczMURaX2FJRFluRHlpQzMxc1Z1ZDA5MXNKTVNLNjVRbkhDc2x5U0ZOZ2wtTXQtUVI3Z0VZMHZQMjZlZnN5QXRNNzk3Xzd0LTM1bVR0NHhyeW1aNmljSUo3QjhVRmtxSnZhcWU1RDNQTUpHbVU0Smh2MTRUMlJkd2JLS0lSelF3UC1WdlB2aEFoUnRUaUhWWFM4YVMzMkZaSWJpd29IV2NRWGc1emc?oc=5",
+   "data": "2026-12-17T02:20:07+00:00"
+  },
+  {
+   "titulo": "Ibovespa sobe 0,70%, aos 163.610 pontos, e interrompe quatro quedas seguidas",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSlJrMGg5Wjc0bXA2VTZJcXVObzZPb2RpbWV3aTdWd2NfUS1yYk9IUHZfWjNzWGt0NHNaSXZYdVhReFZqTFpfdlY2cmNXbktnV09zTVpuLXJEX29MQ0ZqOEJWcGwycGUtRFBnak1wZWk2TTRINU9oY0Rwa3hWTUhWUnlGSl92U2JON1FpX2I0QmVIT1VRVFVXY0Q3cFVSclhoVGJsNDlfT0d5ZlgweXUzVllhbHo?oc=5",
+   "data": "2026-12-17T02:15:00+00:00"
+  },
+  {
+   "titulo": "Valia rende 1,16% em novembro e acumula retorno de 10,23% no ano",
+   "fonte": "Revista Investidor Institucional",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFU2UkdLUkhuOElUanp4Q1F3V2xFT0hDS1hyZkEwSXVuV1F0aGJtbGJNcWRfejhJTVZ2Q3YtRG5PRURnT2d1NUV6YUFjVjY1TEh0d1hCVVgtakxyTm8zTTRTV0dWM2VyY0dCb1BIVzV6OEo0YTNsM1NsZU5HSWt3OF9YM01iclVweGRUb204R3N2b3JTRlMzTm93bl9TVl9FT0Raa3ZKWXBDUURZb1o3YnRfRVJpbG1ua2pFQWhLd1VaWGx2djVWeXBB?oc=5",
+   "data": "2026-12-17T01:57:38+00:00"
+  },
+  {
+   "titulo": "Ibovespa sobe com bancos; dólar fecha perto da estabilidade ante o real",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zWkdCemp5SWhXbW5LRnZsbkJxV1VDNTBYU3hzWktraVJFLXJ5M0QxQjRIV0VsLXNXX1pLX1B1WUk5dHVHd25zSkcxU2RsMG5zRjJuczlCSnJ4SXZVZWlOZ09VZVMzQ2o0N3BfMzVfQy1UWEp0bEIw?oc=5",
+   "data": "2026-12-17T00:18:00+00:00"
+  },
+  {
+   "titulo": "Câmara aprova reposição da inflação de 4,89% para servidores de Gravataí a partir de janeiro",
+   "fonte": "Seguinte",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm9MXzZLT1NlUjBIOFBaYWx3cmpXMkdxVG0wNEtNZnZiRmVzZGRvWXhvaWp4SmZJeDJ4NWdsYXF2bmZIY1hVTUp5LWFkRnN2TXAwei1IU3Vwc3FQcGJKV2pwZEtTMjFTVVk4d2xScjNhNXNOOXNrdXAyOFA2dWpaemdweVZNb3JMZnRIYXM5dURfbkQ3bkVEYjBsZElUWUJMbnV3b2o3M3UwNTFXX3B5aXBmWVJnUQ?oc=5",
+   "data": "2026-12-17T00:01:36+00:00"
+  },
+  {
    "titulo": "Banco Mundial vê potencial para EFPCs ampliarem investimentos em infraestrutura",
    "fonte": "Abrapp",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0s1ZDB4UnJQMjI4dzVPSmlJMFczdVVnSXJfMTJMUjVIakJDa3ZUWUZNZWREbndDT2V3UnpGZDdyOGF3WEwxeG5fQlRiaHBMZFZkWk9saDM3REd2TGxXV2tnYTR3ZjlrZjloU1oyWFdyZWJCbnpHcm5oT3I4b2VYeTE5OFVKQnF3Rk80WmFYZ2I5WUlxUDF1NmItUkljWVVZcm53M3Z6Y2xsSnR6TWVsVEZ3?oc=5",
    "data": "2026-12-16T23:52:00+00:00"
   },
   {
+   "titulo": "Queda da soja em Chicago pressiona cotações e dólar sustenta preços no mercado brasileiro",
+   "fonte": "O Presente Rural",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMk1LMUVtYmpmdlh5NjJlWWJCSmptNzltNEM2TnlZdEhadE9kWTFiaHM5dDNnV3NqT1JFOENqRWc1bTlVU0V6X3htQ19FdmZZOXJjV0YzQ0JEWXRmdlVHbXNvZlluN0c5OGlRNVpwcE5JclB6SjF1dW5QNXZpYWpSQXlhdnY3TGQ4d3pUUTFVQUFuRWR2Uk5XZXJnelB3ZUxuSkdRQU9feUp6TkZlS2laa1NSdm05WW9OLXROVQ?oc=5",
+   "data": "2026-12-16T23:29:49+00:00"
+  },
+  {
    "titulo": "Investimentos de mais de R$ 8,5 milhões fortalecem a estratégia de segurança nas fronteiras acreanas",
    "fonte": "edestaquebrasilia.com.br",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS2RQWW1KVTBDNUstQ2VESXh0NzN3SVZmZUp2UTEzWEEzbzUxVDNIOFhBZDVSY1J4YkcwZHFaMDdNMHpvdmR3Y0pGd0tZZGJKOXlKSlNscEJ1djNNc1BIYUc1OEpFSXdSYXRFZnFmajEyQmJ4RzJqb2hpOGNaLWNITE9XZjFFSklVQzlHbTNWNTR3WWJJRjhjVFI3UktGcUJDNW00MURnM1V5ekpMTUVDdFhQOFlYVGc4SzlkTWJNcUpfNmF3SE1XVXBfMXVCVmdmT1ZMcFBiVGtVU0RhTHA4SA?oc=5",
    "data": "2026-12-16T23:29:28+00:00"
-  },
-  {
-   "titulo": "DAY TRADE 17/12/2026 | Abertura de mercado e minicontratos",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVhhZ2Uwb1ZXZkFtNWJLZlJ4bkU1S2E5aGJFaUdxZVRuZF9EdGVXLWxxVmlQeFBseWRPTzAwVndsS0tmcW4tZmhFc185MFAtUGhOUTZfYjhsMU9sOEd2Q1h6aDhORE4zOXdrN0N6M3ZsZG1yX0U4UjlsVjJ4YnlmNlBjTlh1T1BSZ3o1b01rbWFZNTA0SmdQLTZlczNBNzRRR0Nxc0JrNWJCS0dlVjluZncyWQ?oc=5",
-   "data": "2026-12-16T23:28:34+00:00"
-  },
-  {
-   "titulo": "Ibovespa quebra sequência de baixas e sobe com impulso de bancos e petróleo; dólar vai a R$ 5,77",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
-   "data": "2026-12-16T23:00:55+00:00"
-  },
-  {
-   "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
-   "data": "2026-12-16T22:52:00+00:00"
-  },
-  {
-   "titulo": "JPMorgan alerta para riscos do El Niño sobre inflação e ações brasileiras",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3dNQXIwZ19TVGtFSTloeThHdWxZazFMNjN6T05VS0NydWdrUkF5NmxTMjEyNXV5aWZuYUV6dllzZm9UVGxGdC1HWS1aYUM4bFp4aFhQQmZ3c2tWQXMySnJoVmRLRTdMa3FsRWxEcXRmeDJ4TlVzRHlPVV9TN2NEZmo3OUZpdTA2UTJyeG5Kb1g4bFFWZzNyWGtHTkdFQ0ZsME5lQWdyNExNcm1w?oc=5",
-   "data": "2026-12-16T22:30:27+00:00"
-  },
-  {
-   "titulo": "Preço do dólar fecha em R$ 5,77 e euro encerra a R$ 6,15",
-   "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3d3MXo1OGoxeGVrS1BTeUV2Mjg2NFgtb1JMS0xPNUtfMzg4ZXVOeFNIc09ZNGpEN016cWFyUHNaMTJnN0RCNnVoT3ZuZjhLODJpY3V2NHZIUWhDR2wxTVNkbG1TWmhWMkRlTmt6U3RSQkM0WlhIYVVtTUxlSFhhTnRFS19WRzduUTlkMEVNREpqa1XSAZgBQVVfeXFMUE85S3hVa3I3dmtBVkRDbU5TcWxWNmdNSndrcmJnRkRaVkRCX19VVEFjSFBXb0FfSDgxY3hNOFhEVnBrZ29Fd1cxWDJMaFU1c2hscjBDeTRNQ0tZX21FNG9LV1R2M0ZRaXAwemNDSVRLQ28tdERCTzZrTzNmeXd2X2lQZGxreVM1cWlJamIwMElqb3JFR21mZmk?oc=5",
-   "data": "2026-12-16T22:30:00+00:00"
-  },
-  {
-   "titulo": "Exercício de opções sobre o Ibovespa movimenta R$ 16,35 bilhões",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYU1xOWh4dFVxWEhQdDdaY0NDTzdYcXNuSnI2ZjJOb2xXdENHelVqaVhFdlEwVGR4ZUdsdmlncVR6MnhvT2FNTktYdFlDWE1xVU1jSTl1ZWVtMVFYRldSM2djaDBUUFdfWkdfRnY0ODBVU1ZtM2ViS1gzVWpFNm56UEhSQUhqWkZBa2RCX1V2NFd1VUVOV1ZRczZjaGUtQXd6RndaMEM2RUJJanJOMTR2Ul9abm5wMERONThLS0ZoMGtiZ3ozV0xfTV9n?oc=5",
-   "data": "2026-12-16T22:24:00+00:00"
-  },
-  {
-   "titulo": "Argentina confirma recessão técnica com queda de exportações e investimentos no 3º tri",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblNOQUJUQ0FNUHp6S1NXLWtvZHNwVFgwLVlPVWJIaVp1VjQyOUpFNVJmVkR3RVJ5cTl3NzBNRWVwNTRJNXVjT3BJSHpFTWVvMk5wbG0wdk11dGt6aHpLbHRoTTZEM1NMQ1lEWjB5VnlqWVBqQ2hrdVFGaXpoMXZQRGhfNUVKQWgtd3FHcDc3XzIxWnk1NnNKa1F6TTZURlV1TjVWUnZVakppNHh0QWZGdGRFYWVqN2ozUEY4bnFWc0llMGZmSUVDOHYzSzJ0Qlkxc3R0Z2Z6TFlNYlM0NFJnYVF6OEZfQmJIaUE?oc=5",
-   "data": "2026-12-16T22:22:00+00:00"
-  },
-  {
-   "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12%",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQWJrT1U3QU54SXp6NXNxOGpqUkNkQUMzckNHLVEtS1RiUktiQ1FGUUFDbmkzX1l0cUtkd1JqQmo4QXg1dnBNdldDRU51N1FQSUdZc0V5X2NnWFN3SHJrTWlTTGI1N0JZWU1OUjZhdS1pMFYyd05KRkFaONIBgAFBVV95cUxPTGw3T3g2UDhHYVZpa3lxTjJMc25GMkxORndtVTBBSDViMFVQSlpmcUQyVVljU2J0eThDNEJyMjRVNUZDdjRiV0xGNXo2eFlPVTVmQU01TmdkU1VBdDlZbXZ5TUd4MGdnbUlpcmZMRk90eDkyS3NDLWRrXzlmMzIzbA?oc=5",
-   "data": "2026-12-16T22:16:43+00:00"
-  },
-  {
-   "titulo": "Dólar fecha a R$ 5,77 e Ibovespa sobe 0,70% nesta quarta-feira",
-   "fonte": "Agrolink",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmUzdDlwdExvN1JWSVJMSDV0Uzl0Q3dfRFlwWjBWdzdfR3NPbGp2VmYwZzFTNE1namVyaEptaW5UTi16VnJMaHlqbFZXTDFvSHhZeGt1bm4zbHljTk82LXJaVmsyR2VzT1NyOE4wTGZTOEdRSVN1RDdlSC1LWVdocEhoT0tBNmltMjRzVnNvMHlWYXEzTEVUYnhHT19GcWw3eUduakFfMFFYQk1pbjIzcg?oc=5",
-   "data": "2026-12-16T22:13:00+00:00"
-  },
-  {
-   "titulo": "Bolsa sobe após quatro quedas, com apoio de bancos; dólar fecha a R$ 5,77",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFduSzd5U09nZVY1V3V4NWppa0xKdzZGeVBYdElsYlMyU0RQVXBneEZMUTBPb2hfRGY1NUF5QXRoUW5qN2pKMkR6WHYydDh6ZmtyMGFQUF9hSXZzNlBpZWEyTFpoYUlob1R0QlVwZUcxUVhYYld1WXFRckEwMkJicTR3SlAyMEh1aFVwOG03SGRmN0FwX2ZRWnA2ZE1la2dPSFY3UXRR?oc=5",
-   "data": "2026-12-16T22:09:17+00:00"
   }
  ]
 }
