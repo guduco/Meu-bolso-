@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T16:11:42+00:00",
+ "atualizado": "2026-12-18T21:05:21+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "16/12/2026"
+   "data": "17/12/2026"
   },
   "ipca12m": {
    "valor": 4.82,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Rehau destaca superfícies, investimentos e transformações do setor",
-   "fonte": "eMóbile",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVZHVjZlM0FZdnBMVHNZYVRMZnNqdHlhM2JKT1MwNS1rRU8wS0xTZUZlYktWelFIQ3JJczhwVFpPTDRYUmtzT3l3cFN0WVFCX0xUZWMyLWZ0S0Y2VVJzdEdBUWNZbHkxdTNtWF9QbktRMmkwZ3RPdUVHNU9KekFreEFINTNBbmFTc0JRdm9ROVNrMXlGcEZINlBFT3ZNWHkxaUcwVmRGRQ?oc=5",
-   "data": "2026-12-18T16:00:00+00:00"
+   "titulo": "Passagem de ônibus não terá aumento e coleta de lixo terá reajuste abaixo da inflação",
+   "fonte": "Prefeitura de Joinville",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWVmZWNLOXNRbTE0bGV3c1JrT1VMZHMtY29aZTFyV1ROV3pKQ195enJlVXVHMDZtcW92dktYREdLZVNOa051a3VmM0RzdjVaeUNLVmI2VHdJNk42dldDQ0xEYk5mRkdxYjdCUTB0OGp0RXZJOG1wSjVBMjk4c1hWX04xYURNMWpkUDZxVzlZM1dBcFFZUGNyaldlZjVNclZ1ZXZXMTJRZEozWXFGSFlxRm1aNUxCYUEyQndaM0tUVDRyRjdpQlE?oc=5",
+   "data": "2026-12-18T21:00:00+00:00"
   },
   {
-   "titulo": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
+   "titulo": "ÁUDIO: Bahia aprova projetos com previsão de mais de R$ 4,4 bilhões em investimentos",
+   "fonte": "ba.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPai1WM3lkbk82V3RlM25tcXYzeElXM3ZWaW8yWDFPRTZ1b3V6R2h5YXFDRGo5WlRYNWNDRDdkaFlNNGtnbV9aX05ROU41UFE0TUo2MFU5NzRibnJfelNRNEY0ZllsNXpQRGNsd0pGc0ZoXzVkUm1ZQldUTjNsY3RMV0lCOUE3SWZkMURHekxoLWhKXy1DNlJoenItbmM0WnNZajRsN25yd01JZ3RRNDNUaUk0aFV1NWFKM3otZGVhS2YxbjQ?oc=5",
+   "data": "2026-12-18T20:55:40+00:00"
+  },
+  {
+   "titulo": "CDB é o investimento que mais interessa os brasileiros, aponta estudo",
+   "fonte": "Mirian Gasparin",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamNCdnozbGgyNGNXVDJIZkN1Zjh6X010aHZjd2pmTU0wNFRMT2djNXlsTW5HbVp2bGFwQ0hSTmxqcGRDd3dXUDV1QTBpejA3X0pLZ0dQa1M4MDVCNU53MFV4Nzkxd2tyVWxheFlsc0JOVkVFN1doREZBek9jT1FNNVNEb1h4QzNySzgxQy1OZmh5U21fbUdVbXpGSDdGT0ZULUNTWnFubVVkcjg?oc=5",
+   "data": "2026-12-18T20:54:56+00:00"
+  },
+  {
+   "titulo": "Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1JkOWRucWh0U2NYVUUzYXlUWV9zN3dyTWkyUmpEV0VkMkxuN2NUTy0zZExqN05lWWY1R1dPTllTYkM1S2RaVXVSb0lWc0lkUUdxYXJMemZRbFFVc2I5MTMxamdqZVEyc1NiOXdsTG90YmluVWhhRUtYdnk4Z0h5V1N2bmpnX3ZhZDQ2enp6dlA1eXhUUWdxT1UzZzcyUGZhNGRIZWhR?oc=5",
+   "data": "2026-12-18T20:54:00+00:00"
+  },
+  {
+   "titulo": "MRVE3 cai 7,2% e PMAM3 sobe 9,1% na B3; Ibovespa fica estável",
+   "fonte": "Visno Invest",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmZiR25zNXVyTE5VWlhmYUJDZjFxYmhWeDBURW43VE5RX2kzemlGak02TEZEVFRRLWlBdkg5N1JaVFdKT0RNUVFoTXE4VUFBTTBfbWUxaXdYamlraFdpSWltRW1tUGJncVpzSVpxVW9jUk1ESWhNS3hGdjVHVVo2NFp1MXNPdVRkUEVGZjJ0VjlpdDNfclEzZTR3?oc=5",
+   "data": "2026-12-18T20:50:45+00:00"
+  },
+  {
+   "titulo": "Investimentos de R$ 41,2 milhões modernizam estrutura e qualificam atendimento no HC-UFMG",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOekNxdXBuMFFLNDFlRnVrVE9wRXdqSVNjZElqYUFaYkVlOWN3amp2T2lfRGp3MVBkLU4tMmtXY1huQmhGVTV2VUFOSXdpbnBaVjhRX0VkblVKR01RcUQzNzRDLTMtek4wR1l4a3RFTW12akhnMnpSc1JfQmotekplNkY1RzdabC1heFpHZWdCWDN1S0c3MGNFZ001czRRVmNsMDN5WkJoU2Z0U2prQXhmaERjd0ZVMndCbnhBcWRheEMyNWFqRmtLSUNuS3B5MnI4OGhHOENKenBIMWc?oc=5",
+   "data": "2026-12-18T20:39:03+00:00"
+  },
+  {
+   "titulo": "Dólar fecha a R$ 5,659 com queda de 0,32% e Bolsa tem leve alta",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXdtcFJsckdyakhyVVBkZFlHZ3dNSENYdHZxck9qZEMyUGoyNmI1QW9FWDJRZnlhcjk4Y1RHYWZabVVMSHpXQjhnNDJSQ05jaFBnMDFYempWWTR6MkMxVXRHemF1VkVxRXJjdzlMcm5oUjZwNWRGX3hvTGZVLU0zZl9Fd0VaQjJmV29VQVU1eHVjN3l5VmVrRUgtSFFpbEdkbVdVQW53?oc=5",
+   "data": "2026-12-18T20:37:06+00:00"
+  },
+  {
+   "titulo": "Dólar recua a R$ 5,66 e acumula queda de 1,59% na semana",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnllamZlaVBlNGlPWXdlcV9Qa1RKSzF1Y01pTWZwOGVaaUFhazVERFN3WlROcFNDM0N0Y2ZyU2diR1ZwbDVyVkpmMFp5X20wbzNFdVhPNlBWcnVpSDBqTHVtaUNibEtBR2tpR21WWnRUTFpEWExsbDc2aUNOeEY5d3U3RE5FTU1YdlpJRFlFdU0wYTU5cXZYM3NIcWZFNWZYSXFoX1lWdmMwMzQ?oc=5",
+   "data": "2026-12-18T20:37:00+00:00"
+  },
+  {
+   "titulo": "Soja recua até R$ 5 por saca no Brasil, dólar cai e Conab projeta safra de 181,6 milhões de toneladas",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN2FDVUhnYWlsazk2NkNzT2JPN3N6eGJfeHpaN09MdTZwc19JM1REV25xSG1vcjVSMllfYjkwcUNPTTFqS2lleElBM2dlZFNoMWRBVGlYMzBMSU53WlV3NHpsdnIzQUFNME9ZYVgyNmlZbXJsR0hXSDhEWlptNnp3UEN3aklQUll1c05QcmJ0VGgzcFBzQTdkQi1PZllBNFVMR1llOTFPM1FrU1BsLWZ0RWQ5b0JnSUZyaXlkMzZuU3BtZnFlYkczc3pZTXd0bTIzZlBnRm9zOWpJWGFhZ2Z4bVJJX1dfdlZlLS1kQm9HbC1yZnF4bVln?oc=5",
+   "data": "2026-12-18T20:30:00+00:00"
+  },
+  {
+   "titulo": "Dólar tem leve baixa ante o real em dia de avanço no exterior",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmlPWEpTXzdoNl9YUGxkN2ozb0hTTVQwTmdFWjVWTXJ5aFdLaVhSS2lReXYyVnV4OGo4Q2FTWVJDLXRaOG1VOXVaTXZiY0QxWE5lTWFHcllCZXYybWRoeFNfY3NFRmVWWHdJUkZ1ZE5LRmFYckZoV0tJVk5rZWNiWmN6Z21yUlJsSUdpSTJraWNidzU4WDkyR0gyd1hxMWMtNlpTdURRYXNxQ1I1WjBZM3lzLVhVeUVXRFdOX1NR?oc=5",
+   "data": "2026-12-18T20:29:03+00:00"
+  },
+  {
+   "titulo": "Inflação no Brasil e nos EUA pauta a semana de Natal",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0dGc3RweVlMMWJNSFdGS1huS290UW5PdUh6TkFXX3NzS1RmbmxMTzloaURjdFFSYWxHbjBwSTlJSVN2bElFUnlxMEVrRzFfMHprRGNWaWl6UnU0Nk1DLVN2MEk3QXlfM1RvNHJjeTZJVUhlUGFFYmI0TUtyVW5HREhNQXVaNExqanpaVDBPb1lOVm02X3dOWjd0MWVFVVJuU3JTRFI5Qlg?oc=5",
+   "data": "2026-12-18T20:28:48+00:00"
+  },
+  {
+   "titulo": "Dólar à vista cai 1,6% na semana com ajustes de fim de ano e ajuda do petróleo",
    "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQODVwcUZRbW5QS1A4VWRGRGFyOFZoS3l2THBsUmpDZl90UmhLb01ySlN1QllIc0JwMGxRdkxyX1FBVEhZTGFaYk1DTnhuZEFqc2RaQ3VaMFlrY2MxZ0czOVk0b3pLTFZ3WHBtTE5yV0ZkOGNwUU9TQllUYXFSM0RXQi0wdVhxbXlyS2Fnb09UZkxVdW5ZU1JlMlJ1U0JOWUl4Zl9EQU44aElnSk9yYnctMVRQWTBDTUs1ZDdxZnh6MlhpVW_SAdIBQVVfeXFMTmV0aFFoT0NaV19haEdzUWJXeTVYZ0dZMmxUUS05Nm90VVhLTnZIbmdHU0JCMkJJcmVxQlpaSTVINGJ6T3J6aXhMdGJLTHk5RXlIbVlWU2VHcVRwcVB2RFk2MUN6aHVOQ0ZCSDl5UjlGWnlHSFhNVHExUWhsa1NLWDlsN0V5VkgwWFB5MWI5elMwN2UyWGNqa3VGRXJxSG5iTHVkMEtkRDQ0YUcyVEdiOVBkWUQxWXp6MThTd3NkUXJJdThPeDZIb0tibGtHNGlfTEJR?oc=5",
-   "data": "2026-12-18T15:58:13+00:00"
-  },
-  {
-   "titulo": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNalhHckR3SGt1WFpBYWlZcm05UHNUSmhfRWdtWFBjcHVEZk8zYXkydVpJY21rQ3FmMy1SLWFCdzN5RlRVY0F3VVhqMU0wTzZNbFFUMVp5V3F1TTRGTDFCck5mM091T0g3cUtXbXdWQl8wTGJHN3dHM0hET0pMeFM2MERYLU5QMG5scE9vMUdlZm9HSGlNT2NCUmJMOGh1MmQ4bXU5VFRZWWZzQ0NmVHduczR5VEZtWE1EUU1jbGdHaTB2Q1R1X1lnRk5iZi1QTlY5MVBiT25WWjZQaFdlUlZF0gHkAUFVX3lxTFBMYnVRTVZJbUZLTndKZ19CYmtpcGhPZXFUMUVxMkVQZDVjVjAxYUZuYUZoSkRLc3pzc2FGTkVtQkVVSEhCb21vYUlCdjFyNkFBNGw3X3ljWThTbXdzXzdlQnpRNWtrb2NGcE5iZUVBR2VaSXB5ajVuZ01hanZoM2NNWkVFOG1ucWI5SmJ5c0hWZ2VIUWNwVzRqRl9VUzZNanBXNWlYTkRRaTJ6WmhJcjl4UkNQQWU5a3dkVWZNeUZCUThCSkh5TjBvUHFUMjFsSlUwODlWUkU4R25YS1c1SG5SZzZkbQ?oc=5",
-   "data": "2026-12-18T15:51:53+00:00"
-  },
-  {
-   "titulo": "IBGE incorpora nova pesquisa de gastos ao IPCA a partir de janeiro de 2027",
-   "fonte": "Safra",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETk9naHo2a1g1Z1pkLTFJaFNhdjYzbmhWZ0lJZUF4YVd0cUdRdE9ZRDVEdlFxdWJ2NUt4bGtURzdrQzh1LV9kZXUwdm9wN2NDRnV4bTZJVUdUUWlCcVN1SFQyelFscmNXb3pKTw?oc=5",
-   "data": "2026-12-18T15:51:21+00:00"
-  },
-  {
-   "titulo": "Soluções financeiras: CDB é o investimento que mais interessa os brasileiros, estudo aponta",
-   "fonte": "Correio dos Municípios",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWU40OWNZVmpEamhCSzJNdUFHNW16Z3o2M1NGWkhnYkl1RzBteHk3SkNjRnBJalFMRFB4UVVHdS1ENkYzUU04dXJTdHRIdnlUc3o2SnFiREhfUEpsLTJZYlR5eW5LRlJ1cFR4NzRqeGF6UWgwQUxLdC1BRUFFeWpGQW5zLWN1Y3VRR09YaWx2RmNUVnJvNWYyUFpOM2cwcU1yeldkSDRxQXVZZ3RSZ2pEU2hCQ0lNTUlTYkxsV3ZMb0ZPMnBZUWQtYnJYaUUtTlJvMktueS1FdEsyd3dPQUVCQWFDNjdTVzQ?oc=5",
-   "data": "2026-12-18T15:42:28+00:00"
-  },
-  {
-   "titulo": "LOA 2027 destina R$ 311 milhões em emendas impositivas para ações nos municípios",
-   "fonte": "Assembleia Legislativa do Estado do Tocantins",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVRpZTlPa2NPdTVhLUdsYlJRNVcyYzFBZ3ZRaDFGWm9hODlTWW9PU3dQczZpbHEwWk9UbktPVGgyalJNNkFNZkxmczhlb1dZOHZ4ZHhXOVhpdWRMb19GZXREZE8zbHlxbEJMckc0Tkd0bG81Nng0b3NiX1hFN1puQ1lVX1NjX2VUa0MtSHh4M1ZsOHk1MExfZ3dHMHNJdzlJQ3lhaXJUdDBKSXNhenQ0N3JTMzBuSEQ1T3c?oc=5",
-   "data": "2026-12-18T15:40:00+00:00"
-  },
-  {
-   "titulo": "Iene oscila após Banco do Japão subir juros; dólar tem melhor sequência desde 2023",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SLU02TnVjNU1XN19XN2kycFJHY09BRXVRczF2OGVmb0Vic0pZZzVBY1p6LWc0c21ibnM3VV9HLWNZNTAweEo4ZTNNNWFMMjcycDIyZXZWd0pqcEJfc2N0MVJMSEJPNldHdGFaamtQWUpxaEdITXV3?oc=5",
-   "data": "2026-12-18T15:36:40+00:00"
-  },
-  {
-   "titulo": "Na RMR, Estado anuncia reajuste na tarifa de ônibus abaixo da inflação",
-   "fonte": "Blog Cenário",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVmdBdnd2QXBYRnJlVkt5N1Z4M0E0OERmWjRWUXdFeEphVmdOYXR5TmJYX0hpdFNUNUNJSG82Y3N1czIxOUdpa29fX0xBejlJdm1PdWZINnBjS0YwdEVhRFBRc0pnN2ZXa3lWbDhjM0wxRzNGUHRCcXBaeDkzaklMdjhkcTJOb1NSVy0tWWhGWUtNNzU2bXEwbng1eEx2bGFmZU1NQjNteG5rbkk?oc=5",
-   "data": "2026-12-18T15:30:00+00:00"
-  },
-  {
-   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ0VNRFVBMTVDZHE4cG1wWkdRLXVDMlozdTNaU2M0cmRub3M5Q05BT0syaC0zQjBHMzRkWC1HSFRhT3hzZXMwR2lQOTRXX3hOMGxVelNiZlVRQ1IyTWJIanExYnk3cG9FOG9qUkhTUWNYejc1OThXNGtVSkVEWG5zYWo1R1RDZnlrbXVPUkxwUEQwamZ1SDRKTlNVZHdwMTlHU21JOHJ6UnVDc2xDNHdwdlpiaGphYjFmYW81TWM5X1NUMTZOZ0E?oc=5",
-   "data": "2026-12-18T15:22:30+00:00"
-  },
-  {
-   "titulo": "Tarifas de energia sobem 9,3% em 2026 e superam a inflação",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2R4TTYzTTJxYlV0M3BEaDM1R2RacGpSb3NUQVd2Vm5ZYUFScG01a3dWWWJ5YmF4Mjltakt1WXdoVF9VTFktOWZGckh6andsR2F6NFBJOFl4eXBDenBRWjdnRzk3aWxCMkRQWUtUX3ZodGlGSjk0bHR4cktXMElCSjhCcTJ1eWc0TDhodkdVOFBlRW1nZHJhbnhsODlUUXNfcVZr?oc=5",
-   "data": "2026-12-18T15:22:05+00:00"
-  },
-  {
-   "titulo": "Williams, do Fed, afirma que a inflação impulsionada pela demanda exige uma política monetária mais restritiva - CNBC",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1haFg4UHVjRy1xQ1B1bG1IRHppMk1UMl9uMFhRXzJVeElQOFpzRFVoUVRnY2pZMXQxWG84bmxjWXExY0VUZVBjTUc2Y3hQdWxtZjYxSDI5dC1rMGVfZTlVZTcxUXlXSno5b014b1NxZVVSTkRLN013?oc=5",
-   "data": "2026-12-18T15:16:09+00:00"
-  },
-  {
-   "titulo": "Tarifa de energia supera inflação prevista e sobe 9,3% em 2026",
-   "fonte": "MegaWhat",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSE9paFRUWkZYUFBsZ0Z2eGh3MWhreUhtVGpKN25fS2xRRm4zdmZ4aU9FMHlaMk81SFNObUkyQ0dMeTZIMmowdW1mNVE5dkZkSlRIT2JQQV9yWGltN2ZmTDF5elRxVkUzM1AyOXFYSXpHajVQWi1XbFBCNHVDay1iWU5YV20zTGVnT090UUdBbVZyZnIzU0hLY0p0dnZ2My13?oc=5",
-   "data": "2026-12-18T15:15:58+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUJ1R0hZN3JEMmc4cDZRdTAtMEVaZjdoaDdSVzFMQXNtUnNlakJrRmNjNTF6M1U1NGlSZkVkbHNsWHZadjBkUkN6U3VPR1dhaUI3QWVBWW51Y0IwVTlMOXVWLVpoNmpaTmNEX2NKYXpUdEs0eFM3N2liRVV4cVhqOC1PTmk3QkJIUXYyZGc4NkQxNHZCZHdJZFIzY3Q5dXdteklRa1pXRS1aYWxOS3BLWmptLWcyY3BuWjBUS1I4ZVRUeGF0NEVST04xYm5ER2pQTkRsLXg5LUrSAecBQVVfeXFMUG80Z0VuWUdickYtLVkwZHBOcnQ1TDJmM3BpbERCV3g5S1c0SlEwdGZyVC1aak5GMDZZdl9qT2xDUzI3akZOb0VHSUdPS0lCZERRLS1QNUVXSmJQXzBZSml5V0xKbEVXM3dtMVVmSXpBQTJrNF9veHA3aURsUFpQN2RDSHVnejdwampxdExvamlubXR4N2NfQTZocFExSk9zbk9jcmNxS25NYkViYWJ3eGktaWp2ZVVCcmx4aTVsREJENTJpY0Y4TWJlUWFHNjBVaWZrWVpxcERBTGd0ZVphSURlQzVXN1dR?oc=5",
+   "data": "2026-12-18T20:24:19+00:00"
   }
  ]
 }
