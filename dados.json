@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T00:25:54+00:00",
+ "atualizado": "2026-12-19T06:06:34+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,9 +17,45 @@
  "cotacoes": {},
  "noticias": [
   {
+   "titulo": "O pior dos cenários para Lula",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mUDR1X20zeEctcGlzeEdzWUptYzJLVEhRbVFJMnQxbUZycjVJbl96ZXZlekxJMjVGcnBMS19XUGV3UUNFVmJVdFFXa1lMQlNOWTZNNlZ6VXF2Qk00RWJad3Z5bU1uS2RxTmtqaXgxMEhubUE?oc=5",
+   "data": "2026-12-19T06:00:00+00:00"
+  },
+  {
+   "titulo": "Nomad analisa volatilidade do Ibovespa e impacto de juros e jornada de trabalho no Brasil",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObTBxT3lXNXhvcDJQcWFITTEzVEJLYUt5a1YwSnFKMG1FcThlSmduXzd2NmR5aWhhdkp6ZkI3YXktTjBESHlHTUQyYkkyRXVFREhtS05qME9PcEFicm5jWExaM1ZHb0o5QjZ4b3Y4eFNUQ1FWbWhwVFUwV0g5QnNkd1NfLTBqMFRYVXRCZ3dDRDQyazdBWDhZdWNxbjFCR21JQnp6ZHFmX093VG5KU0hwZzVPZUVBU0xpZzFSOQ?oc=5",
+   "data": "2026-12-19T04:25:05+00:00"
+  },
+  {
+   "titulo": "Dólar cai a R$ 5,677 e Ibovespa fecha acima dos 165 mil pontos",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRHFyWXh4MFBuR1F2S2FEUGZJT1E5S3AtbDQwbFlDNzRSb1UtcGRoVUZWQ2gwdnkzbVVFVFFCdmpaM3dZa1VRS1VJM0t6azVVelJfOWktYVJzdTRVdTRVZmdhUFRQWkM1aEtFWGtPYWltM3R5Wks3Njl3c21pYU1zS0FDd1JmVXMwQmFrQ0htX202aVh1OUFiQkE2cw?oc=5",
+   "data": "2026-12-19T02:45:00+00:00"
+  },
+  {
+   "titulo": "Dólar fecha a R$ 5,659 e acumula queda de 1,58% na semana",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFlPNjNjSU16aTFHYi1ZMGFEWVo1cmZ5YXV2dUgxci1VZTZSQkt5M1hmSkp3em9fR0s4bDlqSzFJMzJxQzRGLU5CcDk4ckxqd0VxcWVMTGtsUG1UY1hYZ3kwRHc0dUlucFhXa1dmU3lRRnFuN1l5UXhkdFNPVXd1bjQ3RXJDakY5a3Jjek81cVdUQQ?oc=5",
+   "data": "2026-12-19T02:00:00+00:00"
+  },
+  {
+   "titulo": "Dólar cai a R$ 5,659 e acumula baixa de 1,58% na semana; Ibovespa sobe 0,02%",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1pDSUh3dFNoZC00N3dGWVQxbUtuVnhNd2hlRnFPUGZ4OGRjQmhzQTF5c1Itc19uYmxMLXhodGlObElIUlcydmJ4dHFGMklpcWdDU1pFYl9pVllKV2poWVVORHd6bzM3eTVIZmJzUXRoQUQxRVBQTTBpX09RaWVib0k2T3I5Z1pZOXMzR2tOSEdJc2ppTmxSOEpxY1pMV1RsaHpsQQ?oc=5",
+   "data": "2026-12-19T02:00:00+00:00"
+  },
+  {
+   "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWk02TW5zT050Q2k3S1M3NVRWYjJreDNqRXBOTXktWFlfOUVVLTZqTWw5RnhSbW84VW1WM0p0c2pWc2NRZ0ctNFBTQ0djR0xnclViZjVzcVdxRWRxb2hBWExraW1hcDJWaE1UUFhuOTRjNWFjSUYtVm5wbEJxQ1k2Uk82SG0ydXd0TW83RHdPcEE1T3JkMV9rOHh6UENpMWJCdXgzc3NLUk5wYlQtS2E1dVZaczdwbjBPNEE0UFhYV0hXTndfb19uZ28wM1NfcDBVbmfSAdcBQVVfeXFMTlB3Vk1TclVoLWpHMTZydUozb3Q5MEVjckZib0FyenJZMUVIYUhMSHhVZlVRZzUwZk1SUHZFUUdBcVptRTlzc0tDYWFmVEF3U2cyRXBlLXBUbUw3Rk1obW93MUJGbHhKVC1EejBXTG92WWJTOTVnU21JakJScGN0UUNhNzNSNEVDT19uYkdNV0ItUENSZEdZbjB4VjBGNVhaazBJdWJTMlRPMUJ1MGo4bXVrdW0zUFlkRDdFRE84ajU5clBqUkxicjJwX2trcENQemVETkt0UXc?oc=5",
+   "data": "2026-12-19T01:00:00+00:00"
+  },
+  {
    "titulo": "Preço do dólar fecha a R$ 5,66 e euro recua para R$ 6,05",
    "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWU4MDdPcXNzQ0dzbWlXd2l0Q1k2bGlSSlkyZ04tZllUZm9xSWZjeVk4Nkp6WC1DeVhCcG83X2RJQ3pXc1NRMEp3X0hQZVZ0QnNQWDRfMXZ6cGJUYl9Qd0tKQkQ5dlZZQnVjcXpvbmlBZThrc3J1blQySzBlUEc5eFo0LVVJaEk0SC1DVncwZ0syVGPSAZgBQVVfeXFMTkZfVV9ZRWU5TmpYLWlSZUt2aFBvNGZJbDNwUXNLMlNzMWs0THBiOXM3eGxpVVVxRlg5TFprQUs3ZkpzX2p3a2pDN2hWR3dZWTlfMTc5dG5pRGRQZ19JdC13b0ZVWlV1UmV3RkZuLUdTZElWMV90Q3phYkxvb2Y3aTJUTE9XdmVUQ1BTSnowd2xFeFd0THh4cF8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWU4MDdPcXNzQ0dzbWlXd2l0Q1k2bGlSSlkyZ04tZllUZm9xSWZjeVk4Nkp6WC1DeVhCcG83X2RJQ3pXc1NRMEp3X0hQZVZ0QnNQWDRfMXZ6cGJUYl9Qd0tKQkQ5dlZZQnVjcXpvbmlBZThrc3J1blQySzBlUEc5eFo0LVVJaEk0SC1DVncwZ0syVGM?oc=5",
    "data": "2026-12-19T00:10:00+00:00"
   },
   {
@@ -47,46 +83,10 @@
    "data": "2026-12-18T23:29:06+00:00"
   },
   {
-   "titulo": "WK Leilões e Investimentos conecta investidores brasileiros às oportunidades do mercado imobiliário nos Estados Unidos",
-   "fonte": "Brazilian Times",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOTNCZ1FuOHpRZlphWndyVGNrSXBqS3kxNnFKMkh0bVp5R2UtcFBqRFdSYTh2X0ItcXRiQXR3ZnpMdmUwWl9uczRSRU9ObjZMWGphX2ZLUW1HelJrNVRkT3NXVHJnZ2djVnFJOUQxclBMWFduRGVPcEhXa19WcUMtU1lDVkhVT3pubGxLRk9XMUpaZk5LZFpVbzFhMHl5RG5QUHVxRHBsbFJuMVFVMGlwcFJkMjRySWZtQXc4ZXJVWWtlalc2a2o5dGdUS1Riemw1SXVuZm41X0FtMFRNWlVqUXlsSFhFdWlEY2c?oc=5",
-   "data": "2026-12-18T23:17:11+00:00"
-  },
-  {
-   "titulo": "Energisa anuncia R$ 5,1 bilhões em investimentos na rede elétrica até 2029",
-   "fonte": "Capital News",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3c0M1B5UHFEdk05cE1tRzRsdE5oMm0zTmJvZWY2LWpKN1FJT195Y2dDS2loNnl1U1llWVJJb2g1NjI0aVpKMzQzMHhRQ3JnMW9YblpYRm9QQlFjNjJtZ1Z1WHZzWmViN2dQUHBfZndfWi1hM2tvTndwU19wQ25XN0YwVUIyTVBQS251YWpUR2xFQnU3NU9iOElLQmViWlY5MUVLVU5BWmlCdldDeE5TRmc1aFY4akNBTUt0Z2c5OXJ1THhFZG1WNmo2VXBpQmNZTmc?oc=5",
-   "data": "2026-12-18T23:15:00+00:00"
-  },
-  {
-   "titulo": "Dólar cai para R$ 5,66 e acumula queda de 1,58% na semana",
-   "fonte": "Tribuna do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHRpd1puTlRCbnJ3UmFlWUxEazNqS1JqaE5oR0RDWGtKTHhSaWZsbWZwNUc4RWEzSmlLMlNpUXpNVkwyX1dkNUktM09aa25ubWozTUpGOEpoNU5Ia19XLU1HbjhhS192OHlsQU90RkUxM2txYWwwUjBNVDB6S3B1b2ZOeU9QTU9Fb205ZGpPTVVXQjBIRkhPUnA5ZDRNem5CUHpr0gGoAUFVX3lxTE1FMGVMRnFwUHlOVDRFdnlwY3I4SWxlUUlEQV82RmpFeTRRVjF1Z1lkSkRnQUttR0U2anR4bVotRUNmVU1GbUNVZE1uQm5WM1RZWjhVNkQ5OFB5YWUyZWhjZlk3QnR1dGNnOHlJM1VvT2pxUzN2QXR2SExfU0VuWi1KRGdLTTE0UExyOFVvTTkzVV9uWVRfV01ybmZMeVNjYjdiVU9wNzJNZQ?oc=5",
-   "data": "2026-12-18T23:07:00+00:00"
-  },
-  {
-   "titulo": "Ibovespa fecha em leve alta de 0,02% apoiado por Petrobras",
-   "fonte": "SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1FLYTlOX0dNMUcwdkJuaEYySGRja3VWc3JRYVJhNXN1Z2RxTGZnQWpXbGo2MmNHMW9HckNLZjR3UnpucGJZcU53VFZ6Vzk5LUNmaFJzZUVVNHByMm9ZUzk1a3dtLTZ4dWpkOFJXRXJNVlVUYU51b2pxWjhVWEZKOFlwS1hwcHJsLWpoUTdqYW1RT2wweG5nTHc1RG5jOS1BLWFr?oc=5",
-   "data": "2026-12-18T23:00:24+00:00"
-  },
-  {
-   "titulo": "Onde investir em 2027",
-   "fonte": "Banco Inter",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemdXbUtoTFVFbmVkd09PSExPMWpEaWNhQkk2YWNNcWpiRzRyUVBsdzRTcEVWa09yeVFhcTRyMlBSSThacDVCeVJhNHVhRndGRnlmQ2pUaUdGVTVrQklGOHZjV0FKVWhuVWp1MlhVMi0xbkw3TjFoSV9OQm4teHpxZDRkYVRkVExfbXZBMS1KMm8?oc=5",
-   "data": "2026-12-18T22:54:33+00:00"
-  },
-  {
-   "titulo": "Maiores altas e baixas na Ibovespa na semana",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14LUt2blN1UVpXRTJqRUtrOXI1R3FtaHpCZ0c3T3BwNkc5a0tQSXRKRktFVzdQUngwNXVlUUJmLWx4c2pWWHE5SURlSFY4Q2NENVJnN0RuTmk?oc=5",
-   "data": "2026-12-18T22:53:00+00:00"
-  },
-  {
-   "titulo": "Serviço Autônomo de Água e Esgoto de Caxias celebra 65 anos com avanços no abastecimento de água e investimentos no saneamento da cidade",
-   "fonte": "Prefeitura Municipal de Caxias",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVjNNd3lZcWFhVFNpcUJuM0Fqbk45a0pGdVllQUVkTk95YVZRdml0cEdaYnpwMDlraV83bHV3TTNpRXd6cHNlQzF6cFV4bWQxRTZEZ3g2d1V1cGlUd1FDbnNtaFM2RDk1b2FFYTV0RXlGaC1RU1pfSWVNNUVQdmJveTZXU3dfR3lSRDB5RGlqbkwwR2YtdlRIUWtYT1pxbGlxb21POG5XcEtCeVJaZ01VZWx2REE1RTJEbFp3ZjJycGpCWHAybWpNYjFUR0FaeXdfZ1Z6WjZHQWMyMlVhNjQ4bTQ4U2NoRmh0d213SUxpZVlCQ0lhZHpRUGIxUHNya09NS3Vz?oc=5",
-   "data": "2026-12-18T22:52:29+00:00"
+   "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
+   "fonte": "Jornal do Comércio",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2NyQnZ5eDNmNFlWR1kxV3lCcDBRYnNvQlp3dkFIbFI2QUZjT0Q4TnJtY3ZSM29ZZklxSHpIT3NBS3FZVWxtVWo3bGt5dUZrVGtma3pIQzdnOWxJX2JsSTZuOEhCSUVzckhGWmFXbEJHMXFuNHNwUTRSMGg1eHQ1Y1I1cGliTUJzV0dOeWJiZFd5dU14cTZxRWVfYVFfYldJUzVkelphQkRfRDBtd2hFVmhSSVpmRUxsSTlxeGxFYVhoZGVTaTJfZWVZRFVWcGUwall2TWdlRkRHb2lI?oc=5",
+   "data": "2026-12-18T23:17:24+00:00"
   }
  ]
 }
