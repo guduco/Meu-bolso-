@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T20:13:04+00:00",
+ "atualizado": "2026-12-19T23:50:23+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "A elevação das expectativas de inflação desafia a política monetária",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmNOdmhlREJzckNZRUZDdzNvZkJEc1hQd0FyZmR6NGJ3amtBazNIMnFjTWxodW1BUTJIbzJBQUlUMW1udkJPMGVvZ1FnY1BiVHJqbEZwb1ZsbU94QTdZSTMtQVhGU3lIYXhfbjRodjEwX0R3TURLSy00OVJvNWFUYVNCVHVNcGRrSS04cm81bWZyNUdCVzdtWHFDTWlCSl9pdUh4MEF5cm9kWG5BQ1k4R0c5QkE5MlJrR3VZcUxKSHZmRDd1cXfSAcsBQVVfeXFMTU5ybFkwb2htRUJjYk02c3FQYzBleS1YSjh3OXYyREwzLUVkNXdibVFmTGQ5ZWctbjZlRzZtcVdnNFh5R2dYNUNDLXRKRFczWDZ2VXdOSU53RjJrR09Eb2pzcHhBTDBMbVVjMzI1UmFQTk52dkYwWXBjcUw5amk1WjdLdFJHZEJhZjVzY21HcjNDR1g4bFYxVWJvRmlJTnRYNkV4UkwtQWFpMUdUNHZOTUNSWXpza3hkdmIydnk0VTFYVFhKV3U3c0VOSGs?oc=5",
-   "data": "2026-12-19T20:00:00+00:00"
+   "titulo": "Banco Central reduz pela metade a previsão de crescimento do PIB em 2027",
+   "fonte": "Jornal SERRANOSSA",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iSXBrcThfaVNneHdVeU1xNXZnRUVCeWpEbVRrelV5azB1QTBpeUVwWktqUTY0NkhUc0U3SEhmaDJyZkZ0Y05aRWVpWDFvVHF4MmpTYlVsU21xWWh6X2VqTGJGVQ?oc=5",
+   "data": "2026-12-19T22:44:21+00:00"
   },
   {
-   "titulo": "Dólar entre R$ 5,30 e R$ 6 em 2027 depende de fiscal e juros dos EUA",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFRYQXF6RV9MdHJCal80WUdhMWlOelZUMHNvZnd4WU1FdlV6S3NCb3FOaGhTWVFJR3VhMFQ0Qno0dmhBX0diSWw3QkR5d2dPNlh5ZUZrYXlON0lNX3pucEttS2g1dVlKcFBucmY4c3pOQjBhelJvQnhXbFBUS1ZENW5jdjd2QlZoRk42bU16a1ZhT3ZaU2JwOXhMVDR4QzFteE92OVA5Y9IBrAFBVV95cUxOcHRmRUdocXdSVTBZOG9YM3JEQkJLSktRcWZETjB3YkRVcGd2MjdoUXcyUEpFdUYxSlIyTC12bHNCNWxveXNfemQ3WHljLVQxQ0w4NmZRVndjaTJHblhLQVJXamU3endEWDlvWmxmMW5tVDduY1NDWnFlNmZmMGV2NnphTnk3djB1dnZocl96akRXTjMyZjhtQ252V2FaNnZOVGNrNnhjWEV4bXM5?oc=5",
-   "data": "2026-12-19T19:55:00+00:00"
+   "titulo": "Região Metropolitana lidera atração de investimentos privados em infraestrutura no estado; Betim é um dos destaques",
+   "fonte": "Portal Agita",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUV3TXV1N01kRi0zSnpFTmRpRXFTSmgtN3lJRXVXRzJUb0ctck1oREFqWGRKc1ZqUHBWZGtCNzNYWXVmQmloZjltVXFSM05IVXhHeWVQVUtRS0ZGQXBvTEZVTGFkVDE0S0RRTHpyQjVyTWlxVERBTXFhdmhZZUlqSzF1YmkwZ2RTN3VXYXkxaWhiUGVzUEtqR0RMTkVCTlhLNENhZDZsdmpGN0ZhWWhSbUt1NFY5cTBjWWRjaVBacFRDZlJmRi1CX0FkMDAtWjBuTEVLMzd1Njcydw?oc=5",
+   "data": "2026-12-19T22:26:00+00:00"
   },
   {
-   "titulo": "Vereador destaca preservação ambiental, agricultura familiar e obras na zona rural de Feira de Santana",
-   "fonte": "Jornal Grande Bahia",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRG96bE9UNVdXNEZfV0YtSU4xSTJsQmhJRnpFQXNPbmFvX2ZFLTNHOVZmXzhjanZPR2lqS01uTUhBalB1WkRtanBsbC0yOS1meS00eU9QNVBTUTVqQmtXRHRQMVVNUGp2a1FkNkFVZHFDTFpuQkozcjVBMXh6a2dIbTZxMndrOHNSUWIyVjY3Nlg1TWdNOXNkaE90NjFycVVlN0FRLVA1U1dDR192a3VBWjNlWHBLR2FIMmNfaEt2X0Z3VTdFZ2MxYnpsN0tIZmdnWklza0swaTdPb3M?oc=5",
-   "data": "2026-12-19T19:00:55+00:00"
+   "titulo": "Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos do Paraná",
+   "fonte": "Brasil de Fato",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXFjZV9Ia1FnMVFOUHJCMkFRUldLSE4yaFd1Q0RDekN0dy03cEdyUEZCZUNkVmk3dmQxR2t3Ylh6VGVxWHMyekxhWUZlRlBobkpibWpZZGZJRnc4Tld3NWktSGgzRWJQM0Q5YWRLX0laVEd0d3V3bnZrSzd4ZWM3OXpaNTlyRTR4SFpKUkprNkk5Q0ZHUk1KS090Z05xSVV5ZkY0YUE4MDB2ZEh4SFJ5Qnc4U1lSMnFKYWtKWDFScEtVQi1CVmtqNm9sem9wQWs?oc=5",
+   "data": "2026-12-19T22:19:00+00:00"
   },
   {
-   "titulo": "Joinville recebe conferência sobre oportunidades de negócios e investimentos nos Estados Unidos em janeiro",
-   "fonte": "Santa Catarina em Pauta",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbTNuQWk3bFRQaExqMjZsMXFYMC1PQzFBYzJwdUdHeHhGM01UcWl1MzhqLWlNNnJ5ajJwdzNHQzE1ZWpVMnRVQnYtWTh6cjdGb3EwSFZKckd0VGszVGEweEgyQWdBMVU5b0FXb3AzQnRUUXJiNG5CRGt2blpSS29NbDROUllZT2wxMnREajJDaGU1bVFDbWUwUjhjX1MyUzZta2VGSDBqcVhsR2RCT1ctbDdEUFN6Q1RYVTI5eExMWFpFOGFJanRrUi1WZ2hPQ0M1eVNvbEtweGpob2E4Rm8yeFBUbmVGTTNGUzl6Mkpwaw?oc=5",
-   "data": "2026-12-19T19:00:00+00:00"
+   "titulo": "Comércio de MS chega ao Natal com alta nas vendas, mas inflação preocupa",
+   "fonte": "JD1 Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0FrclNTS0h1VmdjenJxM2RQYTRLcXZhSDFlbEQzLXVUVGJtbnRta1VMcE9mU1BVMXFCcTVjUjRpejV4d3FFMFlZR2FxM2d1cDlaMk1yalhzQlpwaVBXRjM4bVRYMWthZC1SLVpHVWVQWDZJdXlCNXkzTXVDVFY4ZlNwWnNWWWFKN0VsYlFWdWk1TldXYlN4SWVvdWFWTldOWjRkczBRWmpuVVI1dWJ5U3Y3YUJkbnREWUU1SjdUMnRYQQ?oc=5",
+   "data": "2026-12-19T21:49:00+00:00"
   },
   {
-   "titulo": "BC corta pela metade previsão do PIB de 2027 e vê inflação acima do teto até o fim do ano que vem",
-   "fonte": "O Chefão da Notícia",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQURRYjhSbkFKQUotZ2E0WHFZLThkdlVYREpSdzE0ZjJnUlY3dDFZNW5DWTY1dlRBRGhzTnppeVRVbnVoYndmci11MUNXM0dnNFFQYXRsbm1wT0RlRjhaRVlJSHdSeWlKcFNkR1ZUWE10ekQ0RktlQVMzMTd2ZWRjWUF4R2h5LW9PVUxHUg?oc=5",
-   "data": "2026-12-19T18:54:23+00:00"
+   "titulo": "ECONOMIA 2027: Brasil pode enfrentar ano de crescimento fraco, inflação persistente, juros elevados e pressão sobre empresas e empregos",
+   "fonte": "Portal Flagrante",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHdYZUR0SHdhOUVDRWl0NW5GWTB0U3dhZ1RkS2YwZ09oRlM2OW50Z2ZmQ3M1eDhabzFzOHFwbk5KSGRvM3Vtek45dTZ6U3ZpYUwzLTY2eVFPLXdGdFZlSllfQlZCcDRpVWRkWXdNUEUzbzBiRU90UGJLVFpyalBNNzFhYjEyRGZ5ZnB1clBlamtYd3Bub2ozcU9XVEhXRGxFOEhVVG1UUElPS0V2Q2dMV2hyUHFYMnF5OUg2ZTNGOElyRVZzTm92cVpIbWxLNnBJb1hnTUtSMEx6blg3dFNtbnBpWE01ZGdZWFFFVGZrNFc5X3U1bmxpWlpTVlJWcWdN?oc=5",
+   "data": "2026-12-19T21:48:49+00:00"
   },
   {
-   "titulo": "Fim da escala 6×1 pode pressionar inflação em 2027",
-   "fonte": "Real News",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yMk9ycEZsOFFNcEpXWGRQVV9QMWlDUDNxRmx0bkVHckxkcTBqVmtHR2lRVjFRQk9ibFh4NGNkbGwtQWxHeFVOV2RwbnBPem00TGZVM2h5aWhmQ3lUQ2k3YmJQdnhUSG5f?oc=5",
-   "data": "2026-12-19T18:51:42+00:00"
+   "titulo": "Tarcísio afirma que barragem da Penha não é culpada por enchentes e detalha investimentos na região",
+   "fonte": "Click Guarulhos",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblRMZ212cERiNFFOdGoyU21sZlZ5M1A3emJpQ0FnaW9SbXQzRTJIU1lzenNfSk95QVNVWFItQ1dBNDhNYmhudGFRa0cyNkUteXhRc2dacXptWEhPQUlKa2hOMkhYd0hvMVVjWlBsTVVYa0lTTEMyck9LNHI0Zm0wLWtFWFdVb2JyaVd6d2pSZ0IxMzVueTBBVlY4T1pGbnRTYms3X3NLdnVPR0FrTGpFMWFheHc4bk5qV3VjN094WDdQMTZYZEJpVGw2MGNMNlVoVldBR2RXM1NjQ3JsVnc?oc=5",
+   "data": "2026-12-19T21:43:34+00:00"
   },
   {
-   "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-   "fonte": "Expressão Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEtUenNMTkQ1MXhSRlBIb1FUUHNkYjdKaEJWcTlGRm9EU0UyM25WeDJFOGJqWVFJcUVsSVFYNm5HRGJQSUZ0ak8yd0tVak9DMVBDZzlsVzdsVzc4U1I2Tkl1aWNuMFFFS3dhVHM0a0VhOWNmU1AxMzB2Y3VxNUdtclJEYWxNVE1XcEVTaEdIRDhzOFZCcmNjUkxMQXJSbjZydU9KTGR6YS1USElicHJ5NXItTVhuLUJPZXpPTw?oc=5",
-   "data": "2026-12-19T18:17:06+00:00"
+   "titulo": "Brasil apoia iniciativa mundial pela transparência de dados",
+   "fonte": "correiodobrasil.com.br",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJXQ3liNXNBQnowcXZBTWViTUpXa1VTUFBUd2FidTRnR1RBcHRyNmJZVkJDS1Rzc1B0YUwzQmR1ZWItTThjNHlyLXZRY1JzV0VPeGxSWHJaMG15RFA3QUxQeFJfQXFSM1Z3enBGZHBFU2pOa2JEZHFhMjFDRU4zMVZER3AxSlllWVBObQ?oc=5",
+   "data": "2026-12-19T21:13:51+00:00"
   },
   {
-   "titulo": "Funarte institui sete programas e abre painel de investimentos nas artes",
-   "fonte": "O Fluminense",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUZTWjNNT3FHbGg3NWVlQ1JzM0d2ZnJUZFB6TXlvc2JtWW1mNmdaUHhCaDNlU1dzOG1lT0V0WjV2ckZjTUlzUU5OakFLMHBBQ0RNRVpXRnJ1SWNrLXE1emZxa1lGU0FQX3RPUUE1dlFDWUN4eC1NZzRjd09PNnpJNFJ5QzVsUUFHWEE?oc=5",
-   "data": "2026-12-19T18:11:00+00:00"
+   "titulo": "Turistas internacionais aumentam gastos nas viagens pelo Brasil",
+   "fonte": "Jornal Correio do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHIyNFZzMFpXVEtXY1MxSlJERzFPT1dxSTZseG84RzNjbFpBd3JRb3BaM2NMdVFuUW9ZdmNXNWlTTkN4SGVkOXNmNjlhYnp0bUlBbmRMMmZ0anB0NzNoNDhNNGZHdVdPSnowSld4dFBGM2pJSDdwaE1RaGlZOENlbUtJQ0oxR1JDakd2WmxlVTY?oc=5",
+   "data": "2026-12-19T20:58:32+00:00"
   },
   {
-   "titulo": "1 USD para KYM - Dólar americano para KYM Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WMWUyZmlBSDFkZ1JZMkh6RWJyd21vd3ZudUJMdmpwRmxRYmFFdFJiNWkxUFdTYlpSRHFNOWRldlRJVmkwNmdRMEdaV2Jfc3VNalpzZkp4Y1R1RmZEVWpSdWNBOXRBYVRoR2c?oc=5",
-   "data": "2026-12-19T18:10:05+00:00"
+   "titulo": "Conta de luz subiu 9,3% em 2026, quase o dobro da inflação, aponta Aneel",
+   "fonte": "Blog Edmar Lyra",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG5QM0Q0cl9UcjlHcXo4X2ZuQUx5em9xVmVzNzFvQ3dZekpXTVViM3NtbHhGbS1sWWhxREwyOUQtQ3lpT2tVbVV5MFdRVVNPalpESDhHNHpBTUotUldNRHRIRjBwbEFuSF9CMFRRQVJBQkd3UlA3bU45bE4tbDZlMGZ4WE1jNW8xSWYwRko5U0x4M3dYb2xieXlJNA?oc=5",
+   "data": "2026-12-19T20:54:07+00:00"
   },
   {
-   "titulo": "1 BOB para USD - bob para Dólar americano Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTM2RqVE05Q09KWDdFMVVCeDZKVkxOYVllS2FQMTMtVm9IUFBGenlnQU5xWFN5a1lYYks5aDNicEs1NHN3V1NnQVVObDY1aENpSmdmYkJrXzhtOHFTREY0di1IdzBaQzBSQmdvellOalRCRmFxYnpHb1lQZmk?oc=5",
-   "data": "2026-12-19T18:10:05+00:00"
+   "titulo": "Ibovespa recua 0,66%, puxada por baixa no mercado global, e dólar fica em R$ 5,77",
+   "fonte": "Rádio Guaíba",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX24zSW03eWtwVkZLTC0zMFRrVVdtekRUcWc4NmpqbkF4Y3V0SXpPcXc3Smszb3BnODVGNXc1NlBFU1NXVzZEODVvNTlEbmFVMjJpWnJ0ejZnV2VwZFh0OS1JTVBHSlNRVFRQNGNGSndwREJOdzZBejVuZldqQmJBekV0MUFicGxHS2swY3lsMUNab2xycVJ2YlRsZGhEZ2c?oc=5",
+   "data": "2026-12-19T20:45:51+00:00"
   },
   {
-   "titulo": "1 USD para 1B - Dólar americano para Project 1B Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XUmxBMzF3R25DWnhBaTV1NnhGY3ltM0x5Sl9vbHhQMFhrcEVJcUk4ZzlFSFZQd3J2RlJsTnZpV0o4OTZpbUItcmhKeG10aDFUM3VsOFFuZVAzZkN1WXgtOGI5UU5ITXNlaXBORlJnX0VmTHc?oc=5",
-   "data": "2026-12-19T18:10:04+00:00"
+   "titulo": "Prazo maior pode evitar ‘impacto desnecessário’ da reforma tributária na inflação, diz Eduardo Fleury",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd1phU1Z1cTVOSm1EQmJhcG5HOFV4b3RsdnA2TDVoOGU5UjRDUlVwWGlSQnNoUVJIZ1FOQUNCcjFEZVdYU09pNzEtWWcxWXdMUXlhMGd5U3E0dlAyOXU4c2xtVjRGSHNsaHR4NVJTX2dsd19sdmYxWWktcTllOHB4SlN0dDcwRHhBLVNZQXpZRENnZ29sTndwbk00VEdpcU1MRGpxSWZERlFuTmZZY2MyZy1idHBNUUxIa2Q5Q0RVbzFkOUlocUczcGV3M0dXYW03ZElIUDM0SkstV08tdFpRXzZTM1jSAfMBQVVfeXFMTTlLMTh5cC1RR3ptSE92NDVueXVXS2NhTFZBNzl6UFdMOVgxX2xGenNVZlA2SUd3aGQ1a04tZFU1TUZqZUhpRlM2TzdJMFlRWWs3dXB3X0hHVGVKSzQxd3VvRjFPZXpNVGZ5c2hybWVEcHllY3pPdzVaYXltU2NvdUQtOXZfWmUzbmNwRjBaMEtWQ0V2Z1hUNW93Nzg4QjVRTk9fTDZzamNoUGlFeTRqaDN0VUJHV3J4YXhEaHVTclp1UkRER0VQbU9sNVlsa3c0VnUtR0JqMjZOZDQ5dkhndkJSQ1lCQ2k0cVFfSUU3UElYY1NJ?oc=5",
+   "data": "2026-12-19T20:37:32+00:00"
   },
   {
-   "titulo": "1 READER para USD - Reader Time para Dólar americano Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YnZhQWJzUE9iQUtPVHFzb0U5UXNvNktmbXNEZVdIVXpST2tlaXN0ODZpNmVYVlFNTmFjYkZCOFV4N1lRcEJEZDhlNmFDajNKbXVMQVFGX1NVX0pWODkwNngyUERNR2ZjTDhFZ3Zn?oc=5",
-   "data": "2026-12-19T18:10:04+00:00"
+   "titulo": "\"Pior do que não fazer uma subida de juros agora é deixar que a inflação contagie toda a economia\"",
+   "fonte": "CNN Portugal",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWDE4QjA5dEs0dVZXdnl1NXExVnV1WGQxWWtBd0syQVpwQkRHRlhzOU1Vc2ZpbDNFZDRNNEZBb19KQkwyT0QzVXZfZHBhaFQwRnNQWkFxT3Y2a1lnQUF0QUJaUEh5T0ZnblRBVDBMOFhSbW1NVzFFbGRzcXNjMklCaUN1Y3hhcEhwWXdFa01tNWVVZEtDZTNaaEdBRUl2Nl9aOXVrYzRtaWdXOF82MjN6aXYyQ2lZS2lNbENnZEhSNVlIalhyb3Iyc0NFSXgyam80ZnNuWjZJVUcyQncwczc2b0p1MU4zZnRlQm04?oc=5",
+   "data": "2026-12-19T20:36:10+00:00"
   }
  ]
 }
