@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T16:56:23+00:00",
+ "atualizado": "2026-12-19T20:13:04+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "CDB lidera buscas de investimento no Brasil, diz estudo",
-   "fonte": "Portal ABC do ABC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CX2FzSkxNc08ta0JHbFZ1NWZILVZRVnFmbnZuY3BKUVYwMklxNndKdFk2SllfTC1Zd0w2TndOZUdITEE2THpRYXlTN1p3aFQ1LUtSeTR4NWVHOTZnTmI2VVd0Y1g2UzJWRU94cGlSUVBoMHNBS2RDdA?oc=5",
-   "data": "2026-12-19T16:21:50+00:00"
-  },
-  {
-   "titulo": "Mercado cripto vive fim de ano brutal marcado por ataques hackers, temores sobre IA e mudanças políticas",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUzdjOTB3cFhMWk5GUFFuUVZTYjZ4WUNUX3JtMXhjbU5hbm96eVRjM293OG5aOWEwT0dpWkdoU0RXd3V4Z0pINjg1YWVtR1ByVmtTaDU3SVhUYVFjTVR1S3dJUkdDQVZKR1J3YWxFSm9abXpxR3pDWXRKb1duSkhzbTBrbjFCTGcxZTNHNlNybmxvUEllWWd1LVNZRmZjdVMwVkpWVlNDZTh2VDNaSkhuTHdadWZQTmIxYVVhWkJXZXNNajZIeFpJNEJqNlZYbDJKejNpTFRwQ3k4NDN40gHiAUFVX3lxTE9QZ05fajRsajNVVVVfVG85WC1xYmVRblVGQXBfNF9nanphaVJsSU1rOGpRdklycmhEaEF2VTVMc2oyTkc0X2lhVU5jVGJWLU9QenZlUkNlUEYzUTU5N3RSMHNUZWx6bVlwSVB2UUxrMjdjeDQxZVh5V2VqQUgzNzZvTUx3VmFKR0I0U2dCU1Jlc2tna3VaNy1YOS1Ub1R6VVdjRXNXYk5HaEZuTkVUUU5zTElMMFc2cFY5eFB6aGdaWUF1OUU0QWIwbkZVZDNIaENySmZZTlJNdmkxTm5WR3MwQ0E?oc=5",
-   "data": "2026-12-19T16:01:04+00:00"
-  },
-  {
-   "titulo": "Com investimentos de R$ 8 milhões em ferramentas e campanhas preventivas, AXIA alerta sobre riscos de queimadas para o sistema elétrico",
-   "fonte": "Expressão Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbml6Wlo0Rnl5V0RHMlN5WkE4VldvQTlHMEZEb3RxLXE5c0dZX0xrS3llOXVFTlZGTXFXc1RiTlJ6cDhmQkl6OXFGZ3Z5YWViTHhQQUxfVGh4M09Ma0oyMjQxZ09tZFNRamNLTk50QW5WdG5HZkczRUlhOEVsR2ptdWFRUzFkMzNKNkd2NndJQUREbWdQanJQSHBScV9JcUotbXRtZ2FxN2dMdmllbG9XWjAwSjBwVzg4N01HamMyYkVEZ3NuNGdnNzFVU3RoaV8tSm9kSk05UlRmZ1VXVzdVaUlSWG5kcm4xNS1IUEJQS21YX2I2aVQ2MGdFRQ?oc=5",
-   "data": "2026-12-19T15:36:20+00:00"
-  },
-  {
-   "titulo": "Brasileiros apoiam corte de gastos, mas rejeitam redução de investimentos e benefícios",
-   "fonte": "CartaCapital",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGxkdnlWS3ZXRmlvTmhfcjlfNzBhY1I0VXUzTWtjajdjN2lydkhiUVVrbXk2bzdWTmM0eHVTcGkzLS02TlgyNi14N242dHFSeW90V0RlYmlDNDh0emV1UUhlX1RhOV85azg5bUVnTF9SSTAtMllTbHFLdEVTdjBpX3doR3NqLVg5aTNrYmd4ZDlGamh5THVCVkZFOTRGMV9xODhvMVB6emthaTdmZnFBRjg5UEpKaWVoTHBMSHZJZm11a2k2Y0E?oc=5",
-   "data": "2026-12-19T15:21:00+00:00"
-  },
-  {
-   "titulo": "Banco Central prevê inflação elevada em 2027, mas projeta controle em 2028",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGlQbmdHZ3g3ZU9hSWhLMVpRMmE3WDZCLWpFamkxWjA1SkUxMHdrb2RJZFhGUGFIbk1PWlc0TV9SbnZaVi1IUFBJUmFRMUl6X2l2V1ZRY19Ic1JXc0FaM1M4RVVQRVhqcnkxalk2RV85N3QxQjhMTDR0U1JYa0VNcU4xODk3dW5CR3JUSjcxaFNiRVpxYnptNTUzQ0ZwMGNJNnF4NlpPQkZEYVJZ?oc=5",
-   "data": "2026-12-19T15:15:00+00:00"
-  },
-  {
-   "titulo": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdDRyWGNqZUIwdE0zMWFZdm1qWDRQa25KakFNNEdsS1didWtaamZpWk1OdTZBdUI1M09HRk9ZcmV1eHR3OGFrcjl2eHFCa05fY2pUOFZZV2tvUERiU3JIVnc5VE04ZXpTTzVuTDJZS1pnYU44UmE3WG5aTUVtS0FGMUtlTnVaNlRsMVMwS1J4RzllUktFaWJHOWVtNUMyOXpNXzVKcEplSERMUVBCcWYtWmk4OHF4Yk9SOEtwamJHT2tVQnhzY1RpTkxzRlJuQk81SDNvTTRCVQ?oc=5",
-   "data": "2026-12-19T15:10:03+00:00"
-  },
-  {
-   "titulo": "Por trás da IA que investiga crimes estão 70 engenheiros e uma aposta de US$ 40 milhões",
+   "titulo": "A elevação das expectativas de inflação desafia a política monetária",
    "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0hiX1U0ZXhPTkFNUFZRVzNERXUyTnh2cHZodmh1SU9YR3V6WDlTaXE3TVNuZWFvN2xVaUN2ZnlXNzRMTVhjQzgzUkcxZkRfRzd2MzVkWE9FQXMtQ1plbUNiVnFwU0ttcnlYU3JQSG1vVzhESXRodURxMFJhOXgtTXNDdEJWTHU2UVkwMGN1aFlnOUxmcTFNNkxmMFh4bUZl?oc=5",
-   "data": "2026-12-19T15:07:37+00:00"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmNOdmhlREJzckNZRUZDdzNvZkJEc1hQd0FyZmR6NGJ3amtBazNIMnFjTWxodW1BUTJIbzJBQUlUMW1udkJPMGVvZ1FnY1BiVHJqbEZwb1ZsbU94QTdZSTMtQVhGU3lIYXhfbjRodjEwX0R3TURLSy00OVJvNWFUYVNCVHVNcGRrSS04cm81bWZyNUdCVzdtWHFDTWlCSl9pdUh4MEF5cm9kWG5BQ1k4R0c5QkE5MlJrR3VZcUxKSHZmRDd1cXfSAcsBQVVfeXFMTU5ybFkwb2htRUJjYk02c3FQYzBleS1YSjh3OXYyREwzLUVkNXdibVFmTGQ5ZWctbjZlRzZtcVdnNFh5R2dYNUNDLXRKRFczWDZ2VXdOSU53RjJrR09Eb2pzcHhBTDBMbVVjMzI1UmFQTk52dkYwWXBjcUw5amk1WjdLdFJHZEJhZjVzY21HcjNDR1g4bFYxVWJvRmlJTnRYNkV4UkwtQWFpMUdUNHZOTUNSWXpza3hkdmIydnk0VTFYVFhKV3U3c0VOSGs?oc=5",
+   "data": "2026-12-19T20:00:00+00:00"
   },
   {
-   "titulo": "Com investimentos de R$ 2,4 milhões, Coxim renova frota da Saúde, Educação, Obras e Assistência Social neste sábado",
-   "fonte": "Prefeitura Municipal de Coxim",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1V3enQwM3VKejJZWTkwWUxsNXowVzQ3em9ZTFZDRHpCU0Y1TFU2ZEJJaXNteXF2VHJoa29xeDczdDRNbmlKb2lNTkVuT0hJZWVYNzRKRmR5RXlMV0trSllRVUdTeWQ5bXJVSHhLZE4xcktmVEduVUFZSVIxM2x6VVlGZ1VNTE9tcHBqOFljeS1paUF4Q2N4Mi1PWmJsUUlkSi1Xc2RzLXhVWUs3NzFGYTgzUGNsS3A4QlZiY1FVVEpPLUd1TjV0R3R1X2E5LWNxdlJ3?oc=5",
-   "data": "2026-12-19T15:04:22+00:00"
+   "titulo": "Dólar entre R$ 5,30 e R$ 6 em 2027 depende de fiscal e juros dos EUA",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFRYQXF6RV9MdHJCal80WUdhMWlOelZUMHNvZnd4WU1FdlV6S3NCb3FOaGhTWVFJR3VhMFQ0Qno0dmhBX0diSWw3QkR5d2dPNlh5ZUZrYXlON0lNX3pucEttS2g1dVlKcFBucmY4c3pOQjBhelJvQnhXbFBUS1ZENW5jdjd2QlZoRk42bU16a1ZhT3ZaU2JwOXhMVDR4QzFteE92OVA5Y9IBrAFBVV95cUxOcHRmRUdocXdSVTBZOG9YM3JEQkJLSktRcWZETjB3YkRVcGd2MjdoUXcyUEpFdUYxSlIyTC12bHNCNWxveXNfemQ3WHljLVQxQ0w4NmZRVndjaTJHblhLQVJXamU3endEWDlvWmxmMW5tVDduY1NDWnFlNmZmMGV2NnphTnk3djB1dnZocl96akRXTjMyZjhtQ252V2FaNnZOVGNrNnhjWEV4bXM5?oc=5",
+   "data": "2026-12-19T19:55:00+00:00"
   },
   {
-   "titulo": "R$ 1 bilhão da Mega da Virada rende R$ 5,5 milhões por mês na poupança",
-   "fonte": "soubrasilia.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zR1RORW4xNnZYY2sxT0xPM1BvaXVSV1psZ0N0SFMtS0NaeWJyZzI4OTB6Wnd4Qlp3UTFra3ByYTJ5Vk42ZFpVR3RYWmJ0UHYwOXc3Q3FSRUVDUF9WX0p1azF1S1ZLYTJvbjd1dzA2RTVvOHlHMDFMV2NNT3M?oc=5",
-   "data": "2026-12-19T15:03:13+00:00"
+   "titulo": "Vereador destaca preservação ambiental, agricultura familiar e obras na zona rural de Feira de Santana",
+   "fonte": "Jornal Grande Bahia",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRG96bE9UNVdXNEZfV0YtSU4xSTJsQmhJRnpFQXNPbmFvX2ZFLTNHOVZmXzhjanZPR2lqS01uTUhBalB1WkRtanBsbC0yOS1meS00eU9QNVBTUTVqQmtXRHRQMVVNUGp2a1FkNkFVZHFDTFpuQkozcjVBMXh6a2dIbTZxMndrOHNSUWIyVjY3Nlg1TWdNOXNkaE90NjFycVVlN0FRLVA1U1dDR192a3VBWjNlWHBLR2FIMmNfaEt2X0Z3VTdFZ2MxYnpsN0tIZmdnWklza0swaTdPb3M?oc=5",
+   "data": "2026-12-19T19:00:55+00:00"
   },
   {
-   "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3JWZXY2dTlTVnZKd1BpNWlMT2ROaExJVUFrZHZ1R2I3LVlYX2tIenZWeWUxLTlldVliQlZEOGZYTTg0Ylo4eEJtdVd1OTRYQmp2TlM3WFdfREYyWVNXLUxKclJ1TTFPYjE3OFEzNFp3dXNSanQ0YS01TTFzLVJ4VUF6UWpOZXh4Wl9sNm0zQjVXQ3E4Z0J0bGlkSl9jN1p4QzhpOEs4VjNDM1FhM25IRi1FdkdEUktPQ3pWU1pjYmZXbmVrejk1SlQzZkNiaTktMldiZmJVY0llVWpRUU1UTw?oc=5",
-   "data": "2026-12-19T14:50:00+00:00"
+   "titulo": "Joinville recebe conferência sobre oportunidades de negócios e investimentos nos Estados Unidos em janeiro",
+   "fonte": "Santa Catarina em Pauta",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbTNuQWk3bFRQaExqMjZsMXFYMC1PQzFBYzJwdUdHeHhGM01UcWl1MzhqLWlNNnJ5ajJwdzNHQzE1ZWpVMnRVQnYtWTh6cjdGb3EwSFZKckd0VGszVGEweEgyQWdBMVU5b0FXb3AzQnRUUXJiNG5CRGt2blpSS29NbDROUllZT2wxMnREajJDaGU1bVFDbWUwUjhjX1MyUzZta2VGSDBqcVhsR2RCT1ctbDdEUFN6Q1RYVTI5eExMWFpFOGFJanRrUi1WZ2hPQ0M1eVNvbEtweGpob2E4Rm8yeFBUbmVGTTNGUzl6Mkpwaw?oc=5",
+   "data": "2026-12-19T19:00:00+00:00"
   },
   {
-   "titulo": "Pelotas abre caminho para novos investimentos no esporte",
-   "fonte": "Prefeitura de Pelotas",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUV3U2NHSExSV2tUdkxoSHRrSXZ6QlcxM1gyWDZ1bXc2YUYwMk5SYUp2UVVLVnZ5T0l2SkwxZk8zcmZNcEl3aEs1bXJTZzB2UU5ac2ZNQ3FRWUlCZFoyb2pPU0FvbVk1LWNVUzN0Vzdrck1ORHBMeEZ5VU1oelFvb2ZCRmtoS2tISHZNdm9LbEh1dG1Ia3c?oc=5",
-   "data": "2026-12-19T13:55:00+00:00"
+   "titulo": "BC corta pela metade previsão do PIB de 2027 e vê inflação acima do teto até o fim do ano que vem",
+   "fonte": "O Chefão da Notícia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQURRYjhSbkFKQUotZ2E0WHFZLThkdlVYREpSdzE0ZjJnUlY3dDFZNW5DWTY1dlRBRGhzTnppeVRVbnVoYndmci11MUNXM0dnNFFQYXRsbm1wT0RlRjhaRVlJSHdSeWlKcFNkR1ZUWE10ekQ0RktlQVMzMTd2ZWRjWUF4R2h5LW9PVUxHUg?oc=5",
+   "data": "2026-12-19T18:54:23+00:00"
   },
   {
-   "titulo": "Williams, do Fed: inflação de demanda pede juro mais alto",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1djNGdIM2w3NVBRTU1GUFhKUFE0VWI4bXJheW9LQTlZbmZnYjhwVE55Nm1RYVRRZFE5VEo1Y3Q4SUNzRExVaHdzYnB2MXhpbXNIVEZlSkZlbXQ5OS02VmZRUE8yek5VU0xjTno5TWx0TjBrRUswWjVWTEZEYmk0b0x5VkRTS3ZtMkE?oc=5",
-   "data": "2026-12-19T13:45:00+00:00"
+   "titulo": "Fim da escala 6×1 pode pressionar inflação em 2027",
+   "fonte": "Real News",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yMk9ycEZsOFFNcEpXWGRQVV9QMWlDUDNxRmx0bkVHckxkcTBqVmtHR2lRVjFRQk9ibFh4NGNkbGwtQWxHeFVOV2RwbnBPem00TGZVM2h5aWhmQ3lUQ2k3YmJQdnhUSG5f?oc=5",
+   "data": "2026-12-19T18:51:42+00:00"
+  },
+  {
+   "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
+   "fonte": "Expressão Rondônia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEtUenNMTkQ1MXhSRlBIb1FUUHNkYjdKaEJWcTlGRm9EU0UyM25WeDJFOGJqWVFJcUVsSVFYNm5HRGJQSUZ0ak8yd0tVak9DMVBDZzlsVzdsVzc4U1I2Tkl1aWNuMFFFS3dhVHM0a0VhOWNmU1AxMzB2Y3VxNUdtclJEYWxNVE1XcEVTaEdIRDhzOFZCcmNjUkxMQXJSbjZydU9KTGR6YS1USElicHJ5NXItTVhuLUJPZXpPTw?oc=5",
+   "data": "2026-12-19T18:17:06+00:00"
+  },
+  {
+   "titulo": "Funarte institui sete programas e abre painel de investimentos nas artes",
+   "fonte": "O Fluminense",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUZTWjNNT3FHbGg3NWVlQ1JzM0d2ZnJUZFB6TXlvc2JtWW1mNmdaUHhCaDNlU1dzOG1lT0V0WjV2ckZjTUlzUU5OakFLMHBBQ0RNRVpXRnJ1SWNrLXE1emZxa1lGU0FQX3RPUUE1dlFDWUN4eC1NZzRjd09PNnpJNFJ5QzVsUUFHWEE?oc=5",
+   "data": "2026-12-19T18:11:00+00:00"
+  },
+  {
+   "titulo": "1 USD para KYM - Dólar americano para KYM Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WMWUyZmlBSDFkZ1JZMkh6RWJyd21vd3ZudUJMdmpwRmxRYmFFdFJiNWkxUFdTYlpSRHFNOWRldlRJVmkwNmdRMEdaV2Jfc3VNalpzZkp4Y1R1RmZEVWpSdWNBOXRBYVRoR2c?oc=5",
+   "data": "2026-12-19T18:10:05+00:00"
+  },
+  {
+   "titulo": "1 BOB para USD - bob para Dólar americano Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTM2RqVE05Q09KWDdFMVVCeDZKVkxOYVllS2FQMTMtVm9IUFBGenlnQU5xWFN5a1lYYks5aDNicEs1NHN3V1NnQVVObDY1aENpSmdmYkJrXzhtOHFTREY0di1IdzBaQzBSQmdvellOalRCRmFxYnpHb1lQZmk?oc=5",
+   "data": "2026-12-19T18:10:05+00:00"
+  },
+  {
+   "titulo": "1 USD para 1B - Dólar americano para Project 1B Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XUmxBMzF3R25DWnhBaTV1NnhGY3ltM0x5Sl9vbHhQMFhrcEVJcUk4ZzlFSFZQd3J2RlJsTnZpV0o4OTZpbUItcmhKeG10aDFUM3VsOFFuZVAzZkN1WXgtOGI5UU5ITXNlaXBORlJnX0VmTHc?oc=5",
+   "data": "2026-12-19T18:10:04+00:00"
+  },
+  {
+   "titulo": "1 READER para USD - Reader Time para Dólar americano Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YnZhQWJzUE9iQUtPVHFzb0U5UXNvNktmbXNEZVdIVXpST2tlaXN0ODZpNmVYVlFNTmFjYkZCOFV4N1lRcEJEZDhlNmFDajNKbXVMQVFGX1NVX0pWODkwNngyUERNR2ZjTDhFZ3Zn?oc=5",
+   "data": "2026-12-19T18:10:04+00:00"
   }
  ]
 }
