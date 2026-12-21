@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T05:23:05+00:00",
+ "atualizado": "2026-12-21T14:57:54+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "17/12/2026"
+   "data": "18/12/2026"
   },
   "ipca12m": {
    "valor": 4.82,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Moedas asiáticas operam mistas com recuo do dólar; won coreano segue pressionado",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzlWRmYtb193RlRHb0Y3c1Q1MkNQTmZqMkNvUUJ5ZUhhQTcybjE4QThXMkx2OW0wWnFwSG85cnN5d3N0TW1qdVVXcWI1dnNueW9HNWZxTjlUYUtnc1dxMEp4UUJzUXNsUWpyQWNHckFfVGlOTlJYckE2R19LQ0ZtaUNsc25JeTBFbFdFdmwxR2NlcW9Hd3g5bHlQb2xWNGtuZmloRWpoRmlVT1ZfTUdpUUwyZ25CM1JmYW84VUJ5LTRtcGN5UExr?oc=5",
-   "data": "2026-12-21T05:04:00+00:00"
+   "titulo": "Jovem resgatada em Lampedusa morre após internação na Itália",
+   "fonte": "Jornal Correio do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVU5JbmxpRVJnbTQ3WmxZbG5pdUNaTjNnekVBT09ybW9CLVBySWdzTnFHVWpmNExyOVpxd1NZTFh2Tk5iRExXWnFCMUVnTEQwUURlZENYU3hKTFI2VTl2SGswNGxoMlcxMkdmVHRCd3IxdjRtQUlmMm41VGY0MDBKUW1DSUxRWnI5VWlCdS00OHA?oc=5",
+   "data": "2026-12-21T14:51:08+00:00"
   },
   {
-   "titulo": "Preço do ouro estável, investidores aguardam dados da inflação dos EUA esta semana",
-   "fonte": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTFLN1RvX3JMMnYxN3hZVlRoMmV5WU1DOGRTXzFpRGQzdHZiZmh3Qnp0M3kySGROVDVzdGhmTTVxNUd4RlVIVmJFYzhGRnBRb08yZFF1bGltNmFFSmhreGJBYWlCZ01OMDlIdTgxQ1FhcVVqWEw3c0stcUNETmdMcHNUVlBDVERMZi1wSUN3Zk82djNFNHVwUHByZEQxSE9OZkhrU0RSVWxRUkc3d3FnSkNpWEVqVkdOMk41N0o3NHpkTTY3eGd3cUR6WVdvQlhRdkhEOXcwZEJHMldaVGc?oc=5",
-   "data": "2026-12-21T04:40:00+00:00"
+   "titulo": "Imagem de Cristo é vandalizada em mosteiro italiano",
+   "fonte": "correiodobrasil.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVE5Ud2NMQzhaWjhQREh0eUNWeFdFMGtXMFNWcFJPN3Y0dGdXZkJaU21xZzhvS0JvLWRNNVhBQWdudEJQQ2hGZGhIbmJwVXBNUXlDbjM2RUVMTHEyVjZFYktGMEpYdEVXb09OQmM0aE12MVVxOEhFQTZucmZnSTBxR1NB?oc=5",
+   "data": "2026-12-21T14:48:06+00:00"
   },
   {
-   "titulo": "Preços em Macau sobem 1.49% num ano. Inflação é mais elevada nos agregados com maiores despesas",
-   "fonte": "Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2ZSb1hBUExGSmNWSTZiWU5BOHpmRE9aVnpuT2paaXNrT0V0RXI0SkIxWVFIYXZjVXV6S1Vod2FrV0pQMEEwdUJwUnloUWtkSmhfdjJZNlhMTXU0VHZPY0FpRElpd0VXWjBSY1BBU2pndFI4d09KdXFuMk1aTmNDc2JRWWdhUHJ0UnM5c0hBZ29kXzItdWE1Y3lmSkxPNUtEYWE0bWRCcmxLemxnM0ZzdFJodzJSWm1FUWtoVVFYMndmNE4xQ3VDenUtcjRFZENfQVE?oc=5",
-   "data": "2026-12-21T04:31:49+00:00"
+   "titulo": "Papa Leo XIV reforça combate a abusos em mensagem de Natal",
+   "fonte": "Jornal Correio do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXdOeEpNNFpOaUFFVTZ6UzVMUXg1bTlzdzJEVVFHTEw4LXR6eFBVWkdUZVFCV1hhUWNwQzJmRTVCRTRwazAxOU9DMFV4MjVBRDN4SC1oWE81alJvSjhVaU5WclZfdHRvNmhHNHNKVjdYVlJZSzhNRGlKczQybnAzTzRrMjlLMW5fR3RJ?oc=5",
+   "data": "2026-12-21T14:45:05+00:00"
   },
   {
-   "titulo": "【Retrospectiva Financeira da TMGM】Dólar sobe por oito semanas consecutivas e postura restritiva do Fed pressiona o ouro – Os dados do PCE desta semana podem trazer alívio?",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWVZUUJaNVRna1hFZjQ1YWtKUFFhWjktT1lmT2dOMUpra2tNWHFzQmphOGMyOWFJakhHMHJpNWx5cjVueVJoMnJDbE4xMkFURUtzWFdmQnRtd09sOUlSNEhtQzhQVTVMeGJKN0pqNnIxb09Yd3g2RDBsajYwUjY4Tg?oc=5",
-   "data": "2026-12-21T03:50:20+00:00"
+   "titulo": "Ferraço defende moelo fiscal que combina controle de gastos e investimentos",
+   "fonte": "ES Hoje",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UVDFmRTljcm44N1FkRUZQMW9rSzhERm52eEZLME1fM01xMU5UUlFSMUhHaXJPbzJvX3hIYXVNTFRPLWgxYmZiNlBXeHppMEZscVZROHVsTXNoY0JpVGxuQmJFM2V2Q2EtM0wtcUc4d3Y3OHF2YXc?oc=5",
+   "data": "2026-12-21T14:42:01+00:00"
   },
   {
-   "titulo": "IPCA-15 e PCE são destaques na semana de Natal",
-   "fonte": "Bom Dia Mercado",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1ZmZmlsU3FlUjEwVndjenJqVDBVN3A0MXJ3MXQ2YjZyWnZJdmRDVXB1OG1ia0UwcmIwMWd5eWFNQkExSzdLc21felF5aks5aUJYUjBWRXY1am9xSEQ2OUFtNGdxcUdkd1JIc3lWb3pHWEdQZFFBV094d2VhWjEwb0FPenBqUjJkT1NVTGtXY0Zad3dTMEhpdw?oc=5",
-   "data": "2026-12-21T03:29:36+00:00"
+   "titulo": "Ibovespa opera em alta após Focus e impulsionado por ações da Petrobras",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFE4TTdnRUV3STZfWllhZEFiSGdoUEhJODVEZ05MQ09qZUl3SWdYdHlUMDVVWmlrSTV6M1ZpUDZGb3kyb3JZQ3B4UEQ3ejF1c0JYZkFjeWxHY1U2b1lUSVFzQjJCOWxsWkhDa2NfRWN3eGNqMV8zZXpWWGVvREhRdVVIQnRTbkszODJJanMxaG16SV9WdDlidnVBeXViSTVDRlZmclZR?oc=5",
+   "data": "2026-12-21T14:42:00+00:00"
   },
   {
-   "titulo": "1 BEACH para USD - Solana Beach para Dólar americano Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90TmxWc0xxYzR4SmxPdEN2cDBDVllsR1BRczk2YWZlMjhqSjB4c0tTQk9KUzJIaEdGQ2M3b05fVnhZc1FHZVlReGl3ZUwtZ1FWWFIwZDJCSzBmZEtwWkJhaTRQMlRCcFZZRjBXOGluX09lUF95LVE?oc=5",
-   "data": "2026-12-21T03:06:09+00:00"
+   "titulo": "The Four Seasons perde seu lendário vocalista Frankie Valli",
+   "fonte": "Jornal Correio do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnhqa2xtWDdaZWg3UlNfVlFQVUp3NHhpeU9FNjB1QkdRZGZxaXZLaTAyMVNrV3BVWV9kTktnSHlITjRmV21lT3ZtOVVnRWJXR00zdDZZTGlhRWdmb2d1ZVV6V3hBSnpNcUF5aW9WMHlLRzl0SHY3Y1JkenhvSFQ5bnR5VTRld3dkbTNRaFcza0Y0UQ?oc=5",
+   "data": "2026-12-21T14:41:09+00:00"
   },
   {
-   "titulo": "1 NOAF para USD - National Oil Asset Fund para Dólar americano Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXdsX1VET0lJWFFyak1adnRfNjl6TVI4elhWcFlJcnBQYlhaU01jTVB3VmxWazlsNG1RSGFiVDVQWmpqcnR3YjZ6dGtGZDdtRkY5ZmwwbXd3clN4Ym82RmFwMnM4Q3Njam0ySm52WUx2dUhIbE9EcWpsU2FhYVZiMw?oc=5",
-   "data": "2026-12-21T03:06:00+00:00"
+   "titulo": "Mercado eleva projeção de inflação para 2027 e reduz estimativa da Selic",
+   "fonte": "83 Agora",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGRaV3F0ZnotQmdxRDNkTk4xelNuVW82NkVpdGRoSTZEbHNJT1huZ2NaY2hVcFh5VTlza3Zjamt4RWFfaGxhR3lrTC1RN1I5ajZ5RlpRQjB6c2VJeHA4VldJR1ZHb09ZQm03V3RqU2xZUDQtT1pwUC1mX2lkQUxpMGd5MGtpcnJpUzJpNU1VQTZ3MzhPVkZoTEt5Tk4?oc=5",
+   "data": "2026-12-21T14:37:43+00:00"
   },
   {
-   "titulo": "1 USD para RENTR - Dólar americano para Rentr Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tdGd0MWtSOVdOSjVYbS1Od1F5T3l3OUtRRHlBanE4bkdzblB5MjJqMzduVjg4dFZZUmM4U2lLc21XaWhLaEdocnR2VlZFM2NfVDF5SGo3OFhzakV0cjJMVnlhSDVhSUNUOTdOMA?oc=5",
-   "data": "2026-12-21T03:05:59+00:00"
+   "titulo": "Bonds ou debêntures: quais empresas brasileiras valem mais a pena em dólar e em real?",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUFPZUNtYXRkSE1NX0w4eHVnOEV1WWVsazlOM0xTSHlaeV9kQ25xcTJNbmg4SDNxdXFMWnQwT3lSZ0ItUmh1dVJFTGd2MXVzeGhkemN3NnY3V1Z3Z0FWN0tSMVE2LWZSLWdPc2E4M0N1eUhmaGxCT2pPUVFNT0RQb2xtalQ1OVN6T01DSmlLX3VYNFp4eVJiS1JvVnU3V2NvaVF2eFNkb2hiaG9kbFhucW1UVDdUMDV1V2x5UkFxczNXNW5nWGN5am9uNW5sQQ?oc=5",
+   "data": "2026-12-21T14:36:22+00:00"
   },
   {
-   "titulo": "1 CSM para USD - CashmereLabs para Dólar americano Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94bWQ3ZnB5bHJ2WUtfczd0YUQ5RE44M3NJRWxlNnFmUEdDLTNBM085ZHpEM01RZmxxVnFIX2RTWjFBa210eEJ0d2IyV3ZMZ3Z4ei0wS0c5YnJYTDRYaWF6RVVKSFVlVzZEMFF6RUFCMWZUZ0xINXB5R0IwQ2xiN0U?oc=5",
-   "data": "2026-12-21T03:05:58+00:00"
+   "titulo": "Governadores do Nordeste discutem investimentos e clima com União",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlJacmNwQ0U2bUFTOThQczY1Ym40RGJ4ajBCSlRXcG1CUFEwaTZvZmxFeTRtT01MZFRIYmNZN3V0UHJBWTUtVzQ2Z1BoYm5MYnUwNTlIaXRndUFWamotMzZWdjJQQ3R0RF9LUUNtTnFkVFhmbkVZWUxZNmpxV0hWOTFmSzR5WHdScTZGMlRDaklIT0JRd1JXNkFQYlVRcTN2SlpaeUNvejhYeEZQOWEyZ093SGhoemI2TENTR01wWjY?oc=5",
+   "data": "2026-12-21T14:36:00+00:00"
   },
   {
-   "titulo": "Marília recebe investimentos com nova concessionária de caminhões",
-   "fonte": "Conexão Marília",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHJWUHpXOTd5WUlWYXRGODdGZHFZYnlyQnNEUFNTbGhFalRIekJLWDc0MTVQZF8xcWRaVHF1VlNlcnZEdzFUblBIckhlbmhaVUpSWWlyTGMzakNuOFloVWwtRWRjVkREbjhzeVVvdVRtbHRMWnE1dC1hbjItUjAwN1F6SkpGOGtQVURZUjJLZmU0UDRfQXkxakUxdFo3M1ZMYk9Za3pybzBJaW8?oc=5",
-   "data": "2026-12-21T03:05:47+00:00"
+   "titulo": "Secretaria de Obras amplia investimentos em infraestrutura e fortalece a prestação de serviços públicos em 2026",
+   "fonte": "Agência de Notícias do Acre",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeWxfR2VlZTJORjdLWUxiM25rV2hKOGNjdHk5bUZ4eFp0UGh0aWNyOHlKSGZuXzh6SGd5TXJFa2RDbVk3NUNzcHY4Wnczd013VGlFNDlqODN4OFhZQUlmN1JPMl9RVEVwRjBnN21KT0pVMkdkQkZubFdrTDRiWmRPRVByRzg5WW9Ib2VlNDFFSGFYOGw3ckd2bVJuU0twaklZbi1wYlV0NmMwN2k1b2RuY010bDM1QWJjTGc1VURHdjV4VElpbk5aek9EQ2VPdmEydEdDcw?oc=5",
+   "data": "2026-12-21T14:33:07+00:00"
   },
   {
-   "titulo": "1 USD para TPB - Dólar americano para The Pirate Bay Cotação em tempo real",
-   "fonte": "Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xdkkybU9KSzhBVFV5X0dZNHowcWdqRmVCUVRjQUFJSmxNRTVJUUJVUkxqdDFBNEhUZnp6UHRiWWlLWng2eFJKVVgwNWp1OWpNZ2hKdVRkdVJUMXJzb2ctVktLSjdHT2NobUx0MXRnbFBzdGpTZlhmUzFxY2Rxdw?oc=5",
-   "data": "2026-12-21T03:04:57+00:00"
+   "titulo": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmszNVZLdi03SGlRSldTa0JQeURKaFZZRHlmV3FTdkllaTdFdkhBeDk0REEtaXJiei1MX0REUzFkZ3QxNm5wWl83TUF0Uy11d3RIYXczWk85UVlsU3FfY0hyXzJybFBlU01XMXR6djVtMVRoRkg2NGRyeGVPUXRHVzk2VTJiVkRzRzFBbjBuWW95cC1fa2N1Y0pmMmdnY3N6TUtIR2dzbU9xdlZoSjVr0gG0AUFVX3lxTFBmanlxUGN3MmxoclNiazN6S3VxV1lnVE5icDd6ZjlDbXdnaUNGNm1ldGp0VHBIMmotTzFYRmgwRVZ5c2V1VnF2MXAtekVNYm9KZjVYcVloQ3Z4Qm9lR0dXbEpUR0NwZGMxdTk5REFkblNfV3lxd3AtUm9Tc3dIM1IwOEk4NXBpdnc5YV9KNTY3UU1oaGg3Z29ZcVFSeDh6N0poN1BoTzNDeVAyYUJVSllDLVU5Ug?oc=5",
+   "data": "2026-12-21T14:28:16+00:00"
   },
   {
-   "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEp5cC1HSldmS0hHZDVTN2RUOWZ2VDJQVXFIMTJaY3pCeEFLeGU4SERnTWVrTE1TZUxCbGdDaW80dDZvZ2VveldONUFockZEZWNsc2pwMHNPX2xqeGFJU3hRM05XZXRGY2tlQ0VtdnBkMFdETzNvZjczZDZ0TGozV3BUSlBNQy1vWWFGaG9NbHFQaUxjVWt3SXhDWmFtZ1JpZDM1Y0JJOWhlUG5fOUVBRG82S3JPd002dXVwSmtTa1A5UEJsSkk3eGl1dTlpTEZWTU1nNjItX2ZJR1RwYTdv?oc=5",
-   "data": "2026-12-21T03:01:29+00:00"
+   "titulo": "Boletim Focus: veja as novas estimativas para inflação, juros e PIB",
+   "fonte": "Jornal do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTBjTHdqVTgtb2RMSWxpVnYxTldsQm1rdnFHSlB0OTM4SWJyMFpqb2h1YlppbXdEX0IxdEZjYWxsbEFtdWdyd05KUHowZjdXWnpaQ3d0MUdKeV85S1Jsa1R2NkYzLWktNTQ5YjIxX05uWkFnaVk5WnJGVllPT0hHdEFzRjJVcDFteXVzRzBrTXVuZ01YT013bk9qN19tRDRJb2FYUDNtONIBrAFBVV95cUxQUUJDQjZOa0tXLUt6VW5JS0RSSEdOa2xNZ0liZ2ZvcExGZmh0d2tFck42WUhzcFE0Sk5KY3lpek5xRTdyV1RRTkg4azZoVThXa25RSkNQMVZUc3p2M1I5NE5MTkxjT3ZvVlJBX1BaRktaZVBLUUs5eXNvTTBGVEd2Z1FzZFpKdDBOSGNoeVczU0tSblA0bXE3ejhZMUV3c1hYc2U1bU5mNTBMYkRz?oc=5",
+   "data": "2026-12-21T14:25:00+00:00"
   }
  ]
 }
