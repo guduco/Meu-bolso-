@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T03:51:50+00:00",
+ "atualizado": "2026-12-22T11:25:38+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Barueri amplia investimentos em segurança e deve superar 1,5 mil câmeras de monitoramento em 2027",
-   "fonte": "Correio Paulista",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYzhiMS1xWTJCdXdxaDRsTnVPbkRrMW9FUUdBb25ZZFZKeVNkTVZqdFFVS0hISjFGLU5YdzNQV2VOSFR0RnREU0gyODhxX2pGaGNhYWEyX2ZHdDdFa3g1T0FLNWFhWVVnM2pzWnNKRUlFR2VvaV84RUluLWlsdGJBUC1qQ2xvY2FRenNqeWVKVUFfYmQ3dTAzcVA0dTctRFJod19RaEU4SXlDcW9uUUpSNm1lZ2dTN2t3UXBxRW9XS215a0E?oc=5",
-   "data": "2026-12-22T03:15:00+00:00"
-  },
-  {
-   "titulo": "Gestão Roberto Cidade reforça segurança pública com investimentos, ampliação do efetivo e prejuízo bilionário ao crime organizado",
-   "fonte": "Arena de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGM5OE92Q1ZSNks3YUxQSl9BSlE5V2hIeTlDRmJMSml0bHJiampuSmF6bnZVdVg4aWdBWFdPZHhwRmtkeGQzV2lfb29hZFZoRXB1NzhMU0Z6V0RQdFNmNkxrZ1VlMThaVlduUDdaamg3SnZ0Y2NBanNCX18zSFh6QWI1QmZmTU5YWUFhUEJ0bkpOM3B0eUpZUDA1TmhwaXJhOEMyMXpNelo3THI5RnBPc3VOdjNDVXJZcUdmN3NCdXlSVWc0a3dXbW9jMmllYkg3TDdNVnE5SS1ycnpPMnY4UW5UWVE1Yms1UDNBRklkdWItRWZvYUg5aTNPQjhqeHdDTWxIMg?oc=5",
-   "data": "2026-12-22T02:49:12+00:00"
-  },
-  {
-   "titulo": "Ibovespa sobe 1,41% e fecha aos 167 mil pontos; dólar cai",
-   "fonte": "Diário do Sudoeste",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE5rSU82dU9XTGZHbHluazlqYXhCSmNOcXdMdGRRUEZPZk9RQTZMckRmRVFuUVFHT21PYkNPaEJ0eGZfQXRrNUI3X05paXk1ZWpwQWJYbE1FRHBOWmpRNUJETXR1QTAxQzdDOGVMVlRncjItR21kSnN4RjAzN1JSeDlPelViMFJJWjJhVnNHUFY?oc=5",
-   "data": "2026-12-22T02:36:57+00:00"
-  },
-  {
-   "titulo": "73% das pessoas defendem investimentos de empresas nas comunidades onde atuam",
-   "fonte": "ANF - Agência de Notícias das Favelas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRXUtZXdtMlV5N3hZTlZ1SWpxVWlFSzZnT0dUZEhOOGI5NFZvbnNIZVEwQ04yZjZaeTlCYXNYN0NSNVhHVG1VaG1Qc2tsSk80Q0lORUxMamZfU2xOc3dVSkFoc3RtanYtUXd3TjNOTDlRa3BBZHBvVFRaY0VLTzNfU042MFZpeWlSdmFGWHJ2M3hEV2U2U0RJcUtJS3dDOEJOWVE?oc=5",
-   "data": "2026-12-22T01:54:49+00:00"
-  },
-  {
-   "titulo": "Boletim Focus eleva projeção de inflação para 2027 e reduz estimativa da Selic",
-   "fonte": "Acia Araçatuba",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclRHYWlMX2JaTVhESGhoaXczNjRkdUVhWjFheFRoRHRzQUJmZm9oTmlTVVZZMmJVYnJva0dFR2N1eGxyd21taDhyWmp0Z3E4amktek43dk1oTlhGSUZNYm5NWVJUYldpNDQyWEFybmM1WGtKNWF6MlNpTTV4blZUZHMxQXBpYVNONFpOX1c0aXlsc054cWM5MTg0ZjNkeFdF?oc=5",
-   "data": "2026-12-22T01:52:22+00:00"
-  },
-  {
-   "titulo": "Dólar recua para R$ 5,65 e Ibovespa sobe 1,4% na segunda",
-   "fonte": "Portal ABC do ABC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMk9uYzZqR3drNnlUUFY4UVdvSk11aGRoM3otdVRzZmRVWEQxWmFLcjhONUZ1dndqYkFFYmkwTGtEOFFRVFlEcGgyeW9DQ0swekdqRjV1aU0yZnExY0MxMFJENG1scGdBblI4Sy1QWHlKVXJDeWxNZjdhQQ?oc=5",
-   "data": "2026-12-22T01:41:31+00:00"
-  },
-  {
-   "titulo": "Ibovespa sobe 1,41% e fecha aos 167,3 mil pontos com apoio da Petrobras e do exterior",
-   "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3pSaHE0dGpSUlVsQWxpSXk0d3ltc2ZpYmNsSjNxU1pXUW5QTnV6OTNCazhiOXpXdzNjUHJXVldOZzZoWVZzQUFKR04xUThvcEJSbHZYZWFVdzNZaUdQTGcwbWNkTG5zTVl6a2kxcGtIenR1UTlpVFItV1AwNm9wN3VNZkZhdXVUV0xLT2J1aU5HSFJ1ZG1OQkdkLWdFZzdhRGJmTUdXYU5tV1JpYkRoc0FyUlVad2hkQkpZ0gHAAUFVX3lxTE9vYjJzVC0wdktwLXh1aU9HSjhYX1BuNDNqR0haOU5rdjFwMVlNTlpkVEJUX0NLU2FYcEp0S01oakU1QzJyTFFoRzhnNkZfZjFLRTRQbzV5WGlJNWttX1NQVFNWTFFWck8tLVMwamJ1eFFDY0RrWndJbHl6QXJwMmRvc3UwMWZiajVXSENHU1hoT1h6bEl0Zl9hSi0wcFJXZ2Z3Y2FlaEtvVjhGbHRrUUl4YW5JOFBjMkZHUkFPSWhHSg?oc=5",
-   "data": "2026-12-22T00:15:00+00:00"
-  },
-  {
-   "titulo": "Preço do dólar cai 0,07% e fecha a R$ 5,65; euro é cotado a R$ 6,08",
-   "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM19OdU5DMGRtb2ZJV3ZPcmtvakpEVHQ3dHFPSHlEQ3lSXzN4ZF9vRlJlVVNLYm5LOFlZWHVXVS12S0NMUDB3VkhhRC1RaUtnczQ3cjJzUndOc01uVU9kSGpaaWlUUXY2TEVQRHZwVWNYSjJWNXdSMmZuT3dWcEpCMkw5VFJoZW5ueVRjcGdkbTBHaTg4WDd6azFMWERtWnPSAaQBQVVfeXFMTlBkWXotQ3VfU0hjYnlEQjZ0NW95akI2MEI3d3NWVVZRU0FEdk1NR0ZueXRjQUdMNVg5eU91RjdQRWlEd0dTRXkxS0l0Y2ZCdmY5NDRXUmxlRDkzcDJaRUw1ZjdRcHh1VmI2SW80Y2htRmF4aC16amNNUnRKSGxPeTFPQVJ6V3JYUkxOQ25pQnBxNFR0UHJ1bTN0UE5tTEVoY1pCa1k?oc=5",
-   "data": "2026-12-22T00:10:00+00:00"
-  },
-  {
-   "titulo": "Tendências 22/dez/2026 | das principais ações da Bolsa",
+   "titulo": "News XPress: 22/12/2026",
    "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3o2MzZCT3V3UEhLLUVJVEUyQ25vQ0RyaHVEaG9TUFZCNE90R2Nqd192T2c2MGlWeUtpWkN0ajhXN0NDU2QwZERxdktDd09iS3BfeFY3cGdTZEJpRnpWZVhPTXRhZGp2M2NSQXFZQW1sOGJJMFlFQzFBVmIzWUV4VldqMHluS3BGV09uZVpaSXM3RGVwV2NnY3hNSzBzQzJKb2hlZmVHM292ZzlhN3c?oc=5",
-   "data": "2026-12-21T23:40:10+00:00"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQVh2WEctZTlZNl9fT0R1elVRcm5LbDVfRHlRWFNaaFlGbURGY29pa3YxMjFBWlRxZDhVSUJBMTIyRzVHeURSeU1LQXBGdFFRVWJIVFgtMVI1Z25LcHBya0E0MUppM2lXWUVXbjNn?oc=5",
+   "data": "2026-12-22T11:16:41+00:00"
   },
   {
-   "titulo": "Comitê prevê R$ 30 milhões em investimentos ambientais no Vale",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbllVdTZnTkFPd1QyclVvNHhLc2lWalI3cWFtTGJCWGVoVUg5d3lULUpMQ3RxX0NJcjRGSklwOUpqQ2JPTHJQbkNrT011NkNKT0l2ZUNGZFlmcjl0aDJNcDFOQkZjYjNibVQ3RUVQUVlPSU1yNmh6djdnbEtNQi1ScmlTQTd0aFdBai1CbzgzYUpFQnFMNXlUdFFkWmY2akljSi0wUlRNRkRPTGlfMWp1YVRxT1hBZ0VQcTRDYjZRZW42MlFldjRySkltTXhyQXhadnY4elc2emNVZkNlcDJLczd3dURtM2pE0gH3AUFVX3lxTE9DVVlTZDRjSHJvWDlNeUxZcEpRVkQ3SlhabGJyN09HNFhwLWdGaU1aS2loWlBZdHVvcl9yUkhHLWQxQS1WLVllalotMmpiWmtpTXFQN0h4aG1rMkViNW5waTU2X3Y3UTZoY2E4NmZ1QTdYRXliSzY3SEViWnd5YWZOM1VneF9lRl96ZEhpaERCUzdVZXlHaXpteFp6bWhsa0h1UFhsblJ3VlpVOEp4TXp5N1QyNFF5T1YybGRmNEh1akV1b1dtMm1jRnVJNW1SQkFBT21RZkVNaWhoR1FlVnphTWlZS05uR3RtM3BTYWdXaTFUazNaRjA?oc=5",
-   "data": "2026-12-21T23:32:09+00:00"
+   "titulo": "Dólar no exterior opera estável antes do PCE nos EUA",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0RxSEVId2dyVVZsSWtub08xZ1dlblBXZDdPMlktM1J4cDRSa1ZpT1M0Z1R5VmpPbGFaODh6S1daaThrSl9JZFJMR1psV0pIQ3A0TTBBZml4QVl5MTN1ZFVfVXJVMTNXWDVKc0w1a0lEQm94WklFeVJBVXZTeWVDWTBXeHdUMVREN0hFT3lteHhUWllKcENRR2g0YVZxVmZJSHQ0azRtVWRzU0pY0gG7AUFVX3lxTE5FOEdrZ05lcUtmUk5fYUV1dXRsX1pEcHJfWS1pYTlDZmZUT2U4WmtXTmc0WHVXWkNtXzk5MnBTZ01wYlk3Qm1VQmdYWEY4S3h5dExRWVZjOW92RHhJNzluOGl0aElMdFMyUkxCclBFbDU3bVR2Z25nY256VUVkSWNqamxsTXpPSWhTdTFFQXRwRjY0VDZnb0RGdmFBdHhhTXMxR2VYaFJyQ0t4OVE1Nlg2WG1GTUgtbnF1bHM?oc=5",
+   "data": "2026-12-22T11:15:31+00:00"
   },
   {
-   "titulo": "Infraestrutura para financiamento da B3 funcionará nas datas comemorativas",
-   "fonte": "Monitor Mercantil",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUdzV21qd0Z0bURQcXJkSlBrVFpSMVMwT0IxbGM1VmhINWg1dFZ2d0g5S0ZSSm82U2RoVDIweEg1U3ZuRHZUcFJJbGFESVhXc2hZcldsLU01dzg1ZzFWV05MX1h1VGQ2czR3d2E2ck9UeWUxb3BWZVNMMXZEZmdVMVRPb01KeDhTdm0zRmNneFBnX0NSdFlwVDgycGhoZDJhNzNHejBKT1cwYVE?oc=5",
-   "data": "2026-12-21T23:19:00+00:00"
+   "titulo": "Ibovespa sobe 1,41% e fecha semana curta em alta",
+   "fonte": "Portal Terra da Luz",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnJ2elB5ZDQyM0E1bjNzV2JZWDdVUDNyR05xSnQ4eGZ6M1JWWXZhNmx5MDNzd19Pd1VoODY3T0lmaXgweWpOeTVTbVpuTUlTQXJuVUp1cnNqZ0ZWTUsyMGlGOWRYS0tDT1ZxVTk1Z3RlU3hPeV9YZklBSk5kV0dfTUFFak1ueUNhQ3dnQkR3aUhmX2NrMy1OLXVocjQ5LUd4ZXgzSG1HWFcxdw?oc=5",
+   "data": "2026-12-22T11:09:01+00:00"
   },
   {
-   "titulo": "Dólar comercial fecha a R$ 5,66 com adiamento da reforma tributária",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc09kOHdfTFRVdms1VUtwV3Y5V2lhUzA1WmU2X3Q1Y0RkQkNnNjl1Y191czc3dUNJTXlZOWFYd3B3Tk5PVEZuUVQ0WGZyNmZiazlZV29WWk5GMUpBRWZIY0FxbzV1RlNfM2xIU3BhX3hPM1JjQWxpV3VldThEbXhPb3VJMHI3QzJJRHlDMXJEWkNqb2o4anpuZnBMaDZtMG9vRDlHd1dxVWdFTDNEenZj?oc=5",
-   "data": "2026-12-21T23:00:00+00:00"
+   "titulo": "Projeção de inflação para 2027 sobe a 5,38%",
+   "fonte": "Acionista.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wLU43MEtLMzVYaW81TkhSY1dHSEl1UUVkWDQ4dnhBVURNcWRLeVRDaVBZOU1xTEc5d05GUXJiM2JtUGZITElkNTVabDdsZUFtWGpWR3c0NU93M29r?oc=5",
+   "data": "2026-12-22T11:06:51+00:00"
+  },
+  {
+   "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHJ0dUIzVkxVTzVQRFVMaVBlSnpxRmkwMUhjMjJSZ2pDWU5vTkFxcDJMWHg0TV9WMWwwUlM2SzU1M3ZQNDI4WlBzNW9RaUY2SDhoWDJobXBsN2hSZWhvSExORVZaemkwZzVjR3FHY2VEUjB1cHVFLUlmZUJQa2t5aUZ2VGRmV25RQklsSy1CSQ?oc=5",
+   "data": "2026-12-22T10:58:36+00:00"
+  },
+  {
+   "titulo": "Ouro cai abaixo de US$ 3.600 com dólar forte e expectativa de alta dos juros do Fed",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUkJyV1NwX1dvV09YSmZsNWllSDJlMThEUDBEemhvM19Va1NBWldLTGRXWDk5XzFGeEkxcFJDRUxvY25yYWtUdUNUV1h4UmFOM3czbm5Uc3FDcFpWeXRuMkkxTXF3REtiQncxRjl6M0ZQOXR5REhTRmFLa3duUU5kdk52dw?oc=5",
+   "data": "2026-12-22T10:46:11+00:00"
+  },
+  {
+   "titulo": "Dólar cai a R$ 5,6565 e Ibovespa sobe 1,41%, aos 167 mil pontos",
+   "fonte": "A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObC1FcDV3LUpBWWhNZFFwTWRJY0Y2S2pLTkpGbFVXY2tsSUhYVXZZZzdxZkxTRUo2QjduUWZVUXNDbFBWcER4T3BuWHdqbEc0SGhxZ2xVdnNMMUdZaU5DNk00NVQydWIteFFuTW43MWtrZE9KUkllbWNKNXdnU2dUcG5fQzlXNmR1X3FrUHZSYkhjZjZpdGdWTXNR?oc=5",
+   "data": "2026-12-22T10:45:00+00:00"
+  },
+  {
+   "titulo": "Euro registra ligeira recuperação antes dos dados de inflação dos EUA",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50UmJOT1hodEJYRzVVcDY0TDhTVWlvVm9IOFczdldTVE9mT1UtRHFJcHhMaUxQUHdpQWZHQzdVMFdYZk95UFF2VWR1N3pmTEZwUHNiNEItaFo0R3ppakMtZ0NBVU81WmZvZjQ2MzlPSkYwX3Y1Qk00?oc=5",
+   "data": "2026-12-22T10:41:31+00:00"
+  },
+  {
+   "titulo": "Andrei Gonçalves destaca investimentos na educação e diz que Juazeiro busca se tornar referência no Brasil",
+   "fonte": "Classe Politica",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbjdwXzJNMXNDMDlrazJmeldPTlRqVWktaWJ6dURIamhVMm9Fd0lmcGl5YjM4OTJFTzJ2SERmeWhlRlBHTFFmYnMteGczbUNCcHc5VWhvM2JiZTZIbWs4Y0xMWnc4QVhDTXVqc0F0SWJsMU1TUEh5X1A1U2Zid2ZnVGlvYXlXcl9PRFRXVzAydHpta0NaZVJfTVkwSGxfZF9iNktTMGFKaEJKVU5zOFpGaExsQ1htYTBHQmpOZVNsRFBnNzIwSHFpT1l1S3laYWhWOGNod2NQNmpnMnR2?oc=5",
+   "data": "2026-12-22T10:36:00+00:00"
+  },
+  {
+   "titulo": "Café com BPM: confiança do consumidor e estoques de petróleo movimentam a agenda",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXJVMUxYRmpxZ2V6akxjZnpKUTM0ZElxN2FzS1g3V3haQ3RacHdlUnFsMzNGYk5LaVdyaVpuYk9DcHE0QlRqRktkZFdMWXdONUdZTTk5N214WmNBeGwwbHZ5SXRJVVpjMnNwTVp0WF8zb0RoVXRSMzVFaThtbnhzTkRteXZvc2VHN0NldFJjU1dqWVlUUzBZVmRxNkI2ZFdJQ0dNcUZFSTlNVVgzbmhxTQ?oc=5",
+   "data": "2026-12-22T10:30:00+00:00"
+  },
+  {
+   "titulo": "Libra sobe levemente antes dos dados de inflação dos EUA",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmkzTEZOUXZRUENpX3ZoR2RNVURrZVV6ekl4NWFfNUZTYmRLanVOWEVaZW9wT2ZhVElPakppOFg5bUtuakw3dmtzRE9Ka285SGFfSWp5QnNKV3F6SUExZDA4ME9PTFBQZWxHVDNMaDJRbkJvLUh4Ump4QTlzYVZZdzRReFNyUVpYbzdjMEkzbFBOTjY2UDdfS3prSENDVlB3WHJiMlI4Ylc?oc=5",
+   "data": "2026-12-22T10:24:00+00:00"
+  },
+  {
+   "titulo": "Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVWEtZjNQcUp3eWtQdzJtRFJvdmhhaVVDY2FVazh3anVIcXdYQ1dTYzRzQ3BLWFc0WEJyWUlDREFVekJDd280dXNEZXliM3RuSjdtT09yeEZGbXM4TUk2OEJQUXQzZGVuV1BQRmVCV2thTHYxYWdYUFpwTXF2NVBTNmlpZXp4X0VjZWpjYkVyU0JndlNGVTEzOEFtYk91MVgxMGpkQzZ0N1k1T19FSXQ5aFFYYjFZTjNMUzhxWWViaHJuX2JiN3kyYndLdktlZnRPYXY5cW42dzkydHdTcVVFZ2cyaw?oc=5",
+   "data": "2026-12-22T10:16:00+00:00"
   }
  ]
 }
