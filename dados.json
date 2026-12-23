@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T07:09:17+00:00",
+ "atualizado": "2026-12-23T15:44:13+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "21/12/2026"
+   "data": "22/12/2026"
   },
   "ipca12m": {
    "valor": 4.82,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "ApexBrasil registra recorde de US$ 16 bilhões em investimentos estrangeiros anunciados no Brasil em 2026",
-   "fonte": "Jornal Grande Bahia",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3g2Qmp1NExXc2FaUkp1ckVsWEF2dGZHb0FmbDVWa2xMTE5SaDB6SXB5TkVDM2wwV3VhcER2VWVON3FYbkxpNmNhMkk4VnZwSXBwaV9pbDMwU1pNcmVzVEhUM3VEcms1WkdsTDcyeWtNcld6VEgyNGF5aF9TMzhsLTI3azZ4a0lwRnNuZTMtSmY2aGtMUWhRb1ZEWWdwSFpqekUtcE9TQUI0TndHTWlsRWFoR1hMWk1pSlpFMkVVRWVialVSNUlUenFIdVNYVjVVcHd5UHRXVmFWejJSWEE?oc=5",
-   "data": "2026-12-23T07:00:15+00:00"
+   "titulo": "Piauí receberá R$ 140 milhões para investimentos em assistência social e infraestrutura em 11 municípios",
+   "fonte": "Portal O Dia",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHRXYVh1a0VuV3NSREgtSW1MYTRxZlRVRkRyODV0WlRiVjJIOXlkZUsxNXFHWTQ2bER0XzhucmQ1cmt3V21QQi1YMGpzQ0RXNlJmbzFwelgtdGE2Z0JTM1Y1NEVkdlRVaDhMekRfY1l3RlduS1R2R3lFOU9WeFAxSlNwRE9STWkwZURhVjZiN3ZZT25IeVpPSGN3MF85Qk9YdVZpNHA1SDFxVDdxMUVqdFBpVGs1UWxvYWRHSk41Wm1iSlhNX1c2OUhNUXlKbHJUMkQ5aVJ0WlpKd3FWMU1DMV9ISklrSDhTX2lzOVg4U04?oc=5",
+   "data": "2026-12-23T15:38:12+00:00"
   },
   {
-   "titulo": "Okser projeta que educação corporativa definirá retorno de investimentos em TI até 2027",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNci1GTjFQclhZVkROcTE1WXZMUVZPekpjWXlFWWVmVDlRZXpKRVBKRno1UUtpanBURW5oeXZDX1FZd0JNTWFXQkNjem9kM2wtQTdYd0lNMTVKeEpEM2dEZXZjcEZsQzVOVmVtVE5nb1hqMG90emVGVjhSOE5mQ3p0TFdybnpFSDRUcTZiLWN6cjltZk1IQ05rZWVDQWY3a1BHSVZzb3hmRlJoVjlKd1NGN3dZUTdHaW03bEE?oc=5",
-   "data": "2026-12-23T06:25:04+00:00"
+   "titulo": "Balanço 2026: Prefeitura avança com redução histórica de filas, ampliação de serviços e investimentos na infraestrutura",
+   "fonte": "Prefeitura de Aracaju",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZnZOemljam9qTVBXVjRXLWhOX00wdnR0YlRWdkZoSTZUS3JLSzY1UHVYRlF2NkJuMUhHelBua3E0UTdjV0UtTF9ETkkxT1NLMm1QbFBEbmpNUGN5ZHFoQlNkZ2YtVDZ6V3o0UE95Yk9zOUhXa0EyTjVyQWdfRGo0NFU1QTZKWTQ3X0poRThjbkt0ZlJiVnllUkIzZC12YUswX0ZTeTZjaGI5OFFta2gzN1F4cWpSQjBuR01BXzBMcUdBTndwLURvb2JfSlhkWmJBVFc4UkRSWEpvSHB6Y3JBWXBqa3hIbHhDcEN4d1lXbTFCTW9wT0E?oc=5",
+   "data": "2026-12-23T15:36:45+00:00"
   },
   {
-   "titulo": "Inflação de Singapura sobe mais que o esperado com pressão nos preços básicos",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFlySXMxVlpSSjN0QVhkRnhtalUyNW0yLVFmNFZvV3Flb3haVllnSXMwbEV4WjVKNTRaZmF3dzZhTms1b1NJRjJvT1pNNzNUT05YTDkzQ1NveEc1LURMVC1pVTQtcWZma2lmVWVocDFRTzBSbWY3YmJib0NlVkNWQ3VQNHFXX1FWSElpYV9TY2JKcDlpRlNfckFxaDBRZ2pOeWZnbTJlVW1DVDlRdUxwYWpkS09iSjA5NUNwVjlCNFBVVmZOUG1keDdBa3REYUpL?oc=5",
-   "data": "2026-12-23T05:23:00+00:00"
+   "titulo": "Conta de luz volta a pressionar inflação em dezembro, aponta IBGE",
+   "fonte": "Canal Solar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwZzVJTFB2UE4wYUI3UXQ3U3dQOXRCN01TSW1RNS1uQkZEcTRXSUVnMjlkQkdHVzVVQVRjY3lLaC1tMWc5Ui1rQ2hKcWFTTmdEUFJEakYxTG5LV1BkZ0MybDQ2c2hRcUtaXzRGRw?oc=5",
+   "data": "2026-12-23T15:34:37+00:00"
   },
   {
-   "titulo": "Moedas asiáticas estáveis enquanto dólar se mantém perto de máxima de 21 meses",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3NaN1BBMk5jQUlZak1IMEtYN1dxcFowVEV0aXdqeHB5Y2FYY0ZObDY1Nmh1cXI4cnR2MjNTRGs4YjhHOUhFMVBVelViMDN5dVo1R2s5eW80M0VIdkpoLTdWZGNqb1RzdHZ0MXdra0FoM19kdC1jUW1YZ2pDTzR2SlcwVXkxbHo1ekZPbUk2cUNBM2pqSzBSZEJnVDc5RnE5NVlEWXNTNWYwSlJuZjdmZ2JyYnVodWgzUW44Qk1fZUd2cDFlMUE?oc=5",
-   "data": "2026-12-23T04:33:00+00:00"
+   "titulo": "Você está preparado para investir em 2027? Entenda o que está em jogo para o seu dinheiro após a virada do ano",
+   "fonte": "Empiricus",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUjRRWU9NemhuV3dfVXA0a2tmY1VVTmN4SnFIQzVyLTBZSnVhN1dianZtd2dyMGRUNUZMTHB5OHZzSGdZa18xUzZPWFhYQy1lX3lvaDBHMGNzT1VxaUpzZVFDM2RKWTJmR29zSUxoNUtWUGNUNnJGTFhINDNSenZ1Y1oxRnBjRldqRlYtS1JPenh4cnBUN245ZnNtaGk2LXkybmhEVjJRM0t6QV9nVTRIdW43Rmlmcnc5T2pqbnpvWXlDcXJzSVFlckJwOXNlOW8tcy1DZk5SelY4N2JQOXRjQW1WMTZHQQ?oc=5",
+   "data": "2026-12-23T15:27:00+00:00"
   },
   {
-   "titulo": "Inflação domina último pregão antes do Natal na B3",
-   "fonte": "Bom Dia Mercado",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSERuXzBFOUVpTlBxUm1RSlBpd2FsMlo3WnlBTE1ILXh5Vnk4RXRLZkk2NVdPaVg5eWRPMDhvWG54X1dLZ2ZRMzZRamhOb2xOYnZyTWFKaHlQbWpaT0s5MU1sR1h5d091aG9ud2lndGplNTVBZlFWZlRkQWlaR2hlSTZXUUh5ZF9JdEUxRkFneU54cVpnNHVZRU13dVNUZw?oc=5",
-   "data": "2026-12-23T03:08:29+00:00"
+   "titulo": "Prévia indica maior inflação desde 2022 e sugere efeitos do fim da 6x1, apontam economistas",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLTQ4TXJqWUdUb0lJTzQ4YVNIY2hDN0xXVTJKaXRFTTNjNGlkYmVXODE0OGpZX1B6SzRhUkxyWHlvZDlTcVNoenhDRmlRUFFtd3VmdFNCZDJQZjZzOEFDZlM2YmFPQlE3c1A5VkQzZDNuUHMyRmZiMkpRam1hLXZDVWRMNjBoWDRNamZrbV9reThBdkx4YzdjQUJ2Ti1WTzlTSTBtaThXNVJzSk9yS3d6a0FfbXViaGNJNEF0UjdtZmNReUszQVpjTEMxSE9XbUV4d3hDMlRiQlZHdUnSAeoBQVVfeXFMTUg1TDJwQ19uc2lxWVVITWVwQjBtRUxIWHBIaFpuUU9aRmxUVDNranFLbEZqWlJXY1ZYVmZ2ZDBVenl2R3NYd05vclJSTmZVYlgzNVJ2Rzl5Wlp4bHJOdDhFc1pERXVVNFc5TzFQQmRnbTd0dW5zYTFMRFlGVUpmVVg4T2xvaXljX0RydHJlRnRpWEZhemRaUjZwdEpxUnBIN0gyVXVIYTctdDVrR1JDY3EtQUR1ZFNmSXRsYVNocUE1QlNrUHhaMTlkWGk1MTVweVFZSU5JTFJvWDV2Ny1GUW5DbDF6RE4wRVFn?oc=5",
+   "data": "2026-12-23T15:26:12+00:00"
   },
   {
-   "titulo": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027",
-   "fonte": "Portal IN - Pompeu Vasconcelos",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlJQNmpHVnhncElkYUttal9fVEYyV2k3QVY4eFEyd050cmEzb1JBUU9nLWc0OXpwTDVSLWlTRG1Ub0JheGkwdnBleWMzcGZZZDFFU0dIb0xBOV9sbkhsX0lzQXJmeWhRZTEzM1dwUXRDMVNObDBsLWM5WC1HUXYxNGRIamNaXzNkdXoyRDJKU2hBQnJvR3NvcVJta3VDNVJ6Y0V2dWJHNThlc1hTdHhyZXdST1FGeFE?oc=5",
-   "data": "2026-12-23T03:01:00+00:00"
+   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHZoZEJSdE94aWxOeTBYd3Y2MHV0S0FvbDBCamdRTVR5dml1T3p6aThnYlNxVVBJYTBjVUF4Y2x0SGFtRmV2NnVYMWRXcmVPQzM1UFNEZEU3OXAwVTNlV2tQZ3IwLXNZdnpfTTJzWEhWRlh3MkZUWW1ndjdhNnYwbi1aTkpRN1M5NzBWY25BLWpKZy1Uems1SERnN2NYNTBaQUJRNlZ4Q0VObmVpdUZ6UTM3RlJJZEd3SUpKT0M1QXZZRE9BelE?oc=5",
+   "data": "2026-12-23T15:22:30+00:00"
   },
   {
-   "titulo": "Ceia de Natal fica 7,7% mais cara e supera inflação oficial",
-   "fonte": "Diario de Cuiabá",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlAtWGYtOEt5NUxDdkxmZGdJdnItLWlacm5TSEx4Ui1LVThWcVR5RFNOcWs0bXpBbWJ4TzUwVWhPb1duUmwySThaTnNGWmZyMXc3WGRWNWZNQzdRWGUzZHhMeGNPck9vQUxDOUFocTQ3Y2ZhdG9lYW14V3hQd3R5THNiN0REc3FPaGt4STB6a3FyRE5sOE5FcFB2UXBuZTQ2VWVBd29vUXVHRFk?oc=5",
-   "data": "2026-12-23T03:00:00+00:00"
-  },
-  {
-   "titulo": "Prefeito Juninho Cantarelli participa de anúncio de investimentos para Itacuruba ao lado de Raquel Lyra",
-   "fonte": "CBN Recife",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOems1THBlMHJOV1NybmJYRW51dHNiMUVlUzZUYzNvSkJwUFFEUUQ5YVQyYnd0NlFvZHk2ZGpyaUFKTXQwSkhmNWFBeG1oT203bFRsa0hnUXNDMllBVWtubjJBQUw0MFpCdGVGQ2lTYmI2bUNNWUhHVHpVbXVTNUVvUUxZbmQ5NWFmYV9ob3NXbERHM0hMV242VU5kUTBJQmxhZE1nanoxRkVWNEhuWlpXeWQxcGtTSFVOMHdnd1RiY2lCbWRyLWtZdDZheXUtVzZ3Njc2c09vVElMbnFIb0FSbEhrMnNMN1VyZFdwdg?oc=5",
-   "data": "2026-12-23T01:43:57+00:00"
-  },
-  {
-   "titulo": "Ibovespa cai 0,86% aos 165.944 pontos com Vale, bancos e exterior; dólar fica em R$ 5,65 no Brasil",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzJsbmFsTEdLbWRlaGhISGc5UmF3R3FhbUVRYTdCNGs4aVVpeXEyNjNRTGdUQS1KbGlXVHY2cVFVLS1LTUtXWlRqbDdhODVGNHlfa1Q2bHZCS1J6RkRtSXZkeVFfTktpNWxvVXZfdlFEYXBUOWNIVlk1RVoxSU1FeDYtdEdlNWZ1NzNXV2NEVVhpZ0I3bW1HMloxMlJvUV9fekNmTUNaMXF0ZlNvVUxha2tHTnhqWEVHU0pGd2Nyb3Q?oc=5",
-   "data": "2026-12-23T01:24:37+00:00"
-  },
-  {
-   "titulo": "Ibovespa B3 sobe 1,41% a 167.388 pontos com petróleo e exterior; dólar fecha em R$ 5,65",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUlPYkx2aEVRLUFwU1JJNE5raHBWSmZOVDRRR09XMlZWaWFkazZ4RHlYZXYxd0xxUHBOekw2MWFONzgzQ1J0MWdqOUFTdVhXU3UtdEJPQm5oWmdRbmgxM2plbUd4dUs3MFQzWVhsdTBtMFNPQzc4cUZzalo4b214blVndHlzWVhzbW95T2RtMkRJNHhzTXZReGZ6MkkzUkNhTzl4UXJLV2FXNVRQNnBmWFl5bw?oc=5",
-   "data": "2026-12-23T01:20:11+00:00"
-  },
-  {
-   "titulo": "Arctos levanta US$ 3,4 bilhões para ampliar investimentos em equipes da NFL",
+   "titulo": "Monte Bravo recomenda investir cerca de 30% do patrimônio no exterior em 2027, diz estrategista",
    "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDlDNWlHZEt1cW5QaTdyLUFySHFwM0xJR1ZuWkQtcmpRT1c1b2xkSkNVMHRySHdMVG45VlZFRTZ3aTdiWlhPNzdBb0hJVEVxTjd3ZU5yMVE1dmsyYUN3b0xqalNLSnFHaTFNU2RJclkycF9VdjlzTkZWUnN3NG9Ca0NpX0p4Z09ZYlBlRE9IbzA5NUZUUHEyX19JSExSN3hYeUM3M1pEMHJrVU9XbHJv?oc=5",
-   "data": "2026-12-23T01:15:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEtaTEowMmVTaGpOSDRGcXN2b1ctTnVsazJ4VmpGbmNuMThFeFk0eWVFSGM1SjkyNXB4ekNsdERXLV9nZmFvNldCS2t3MXdqaHN6NDVvTURzU2wyTG9oX3p2SHVQZUhxYU5zZ04ydk9CS0J3MjIzNGJmUWhTMXNNNFlzY2EyeEJOcFBkMTRLQm9FWk1kb1NV?oc=5",
+   "data": "2026-12-23T15:20:00+00:00"
   },
   {
-   "titulo": "Soluções financeiras: CDB é o investimento que mais interessa os brasileiros, estudo aponta",
-   "fonte": "jornaltribuna.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWZaZkdXdXZuaVl2ZU9nLWNidEhwWkhwT0tkYmpuOVgzbm51MGlVcXdqSDUwMnkzcHF5NmExUHhKSkJ4em1XVGs0OU9EWFpGX0p5V1ZiWHB0MS1pYl9VWVlDTEpwR194THg3MTNNUnpaeUltZkRxRmlKclNNVzFyeTdFM2hYeUdVNWhjbHpmSGdpelVrck11TEkySHo0V09IRnY5Q3RvSWFyMC1sd0NzN2RtZ25KSk1FWGt5aGtEWTJjVWJkS01fdjdsNlI?oc=5",
-   "data": "2026-12-23T00:40:20+00:00"
+   "titulo": "O que mais pesou no bolso e o que aliviou em 2026? Tomate subiu 188%; veja os destaques da inflação",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ3VpQTcxd3BNZEpCamxJZ0FWWnN2cER2Yl9wd29sRVh1bENpMnM1cDVqOWNRVHdiTTd2cGozNHJTMUNQZUxkYzFWV0hoLU1GSlpCWW1Sd2NsTTNBU29uTHl6anB0NTJfdm1FakY4SXRlakZ5eklNYmtoSHpHWWFUSF9LeVQtX01wWVhyWjZzN25QMkJmT0E0aU5YLUM2ZTJWMmJmYUVETEJVanNpU2ZmaHgxRHgtQm5TYzZhV0N6M0h5SmMwSEFJLWx3X0JCdkIxeDRGN1NoSGtrSFdOMHBfUDNXNk5EbFJXX05tR1h3eUJTVGFy0gGDAkFVX3lxTE9vaHRFcTAwUHMzZlQwUUJLNWExeXdJUkdGeWE2UVRGLTRfSTRHQ2wzSlVYdy1ITzNJQXhLcUZYRGpBZmhvVVcxZEk0ekJMYkhueUJfVkZxUWhCZ0FYV0NFakh1dTNiUHQ5dm5tVDNNbWNiTjBvUEM3VFZPMnMwbmZCOWM4SnhpMVk0N1RILTJfMkhKZGM3TjU3aDE3UDFyRzZ1M1pXSEtJLUh2ZmloZXZUMkJqbS1HSWdYZ19Bc051Vzh4cmQyLUhPRlZmSnBMSjBmcFgzX29WZ1pFTkJ0V2MtdTByMXN1VmVackJNMEZVNFZKRWhMbVgxaVlLVFBBeEc0MXc?oc=5",
+   "data": "2026-12-23T15:18:06+00:00"
+  },
+  {
+   "titulo": "Itaú BBA aponta 3 ações que ganham se a Selic cair antes do esperado em 2027",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEpxTVNyeGU5ajRrdk1ZX1libjJjOVlaOXBwdFZuUXB1OHFqc2t4WS12RGJ2MG8wRVUtYmZwZ2VJLW5nT3MwTTBLSUZQV2xZUTF5WUhYVldnZjJTNDBRVzc4a1pqWC1ZbHJRODMzWnVhOEtmMGlBV2tUdl9wZEZkcGpB?oc=5",
+   "data": "2026-12-23T15:10:24+00:00"
+  },
+  {
+   "titulo": "Brasil e Rússia destacam avanços em comércio e investimentos em 2026 (Parte 1)",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeWNhdjRReWNLTDhMaUJnLXkycy1va2tNM2xhajU1azJkbXJkOGREdzVZQWliVmZwdjctNi1nRTlDX3VaYWI5VG1Ca3hZTXN4SDB6SnNmSWR2YVMyTENGaEtnUTlxQWdSMHUyeFNXM1c4Ymx0Q0t0UVA3SWw1MEVuTTNmX2FNeHY2Tmh0N3dCN3JkU0hwOEFmSDF1QlJ3TTNheEtYTXhkTkhVeTFVMTBpWjlTQ0dBZzU2aHVpVk9Rak93V1lyNXpoaG1nMGxrbTh1M3c?oc=5",
+   "data": "2026-12-23T15:08:00+00:00"
+  },
+  {
+   "titulo": "Copom e Fed em 2027: datas e expectativas para os juros",
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzJOQlpLbWxzVUZycTlrUXM4OFFYZG9KYjVVdi02RVBGSnJ1RnF0UXVRajVRLTFIOVRYYzZSNFFWS0JEd1VTNmFBRU5nLVJwX0UxemMxamhFNjR0Wi1MUVk3QXNZZjA2anpmRjZYeW5qRThFTV9GaHkyX1lDUzd3c0R2bm41M1JocDNlSjVOeGlJaWJWanktRdIBmAFBVV95cUxNTzJOQlpLbWxzVUZycTlrUXM4OFFYZG9KYjVVdi02RVBGSnJ1RnF0UXVRajVRLTFIOVRYYzZSNFFWS0JEd1VTNmFBRU5nLVJwX0UxemMxamhFNjR0Wi1MUVk3QXNZZjA2anpmRjZYeW5qRThFTV9GaHkyX1lDUzd3c0R2bm41M1JocDNlSjVOeGlJaWJWanktRQ?oc=5",
+   "data": "2026-12-23T15:01:55+00:00"
+  },
+  {
+   "titulo": "Ibovespa abre em queda após prévia da inflação subir 0,67%",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVZDTHJtSlNUSERNTlhaWEwycEctVllQSFNod3BKYkhrcDdGTUhWTlF2QTFTemVjRm5uQnViWllVeFpOeTVERUt5bThMZTByVFNKSm1qTW0xd2VkbTh5bmxJZUdPMHBwQy1TUTR4V3psdGktanJNQVNRU05UYTkwUUpEOWY5S1VYUXJGODgwMXFNeXRjTHc?oc=5",
+   "data": "2026-12-23T14:55:05+00:00"
   }
  ]
 }
