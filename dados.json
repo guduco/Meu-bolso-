@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:40:35+00:00",
+ "atualizado": "2026-12-24T22:46:33+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Goiânia lidera a inflação no país em 2026 com alta de 6,29%",
-   "fonte": "CBN Goiânia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0Z0eVhhSjk3TDlhRTJWR0lob0xqMjdrUERvdTYtalEtT2V3ZVBmX3BWQXpiajZMa3I1V0RuYU9kdHBtamI5NFB1dFBIaHNtM21uSWtKYlZueGRNajJDaWt4NnVMMmNnZk0xODlOektXRkZaTnJtNTd3cGxYQm9XZGN6NFQ2Ul9SNFNFY3c4VE5zX2o5WGtGUWdWN3JzRnNKRmZDcWhDdFhnU3RnS1kw?oc=5",
-   "data": "2026-12-24T17:39:52+00:00"
+   "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta quinta-feira (24/12)",
+   "fonte": "Jovem Pan",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fR1ZVMVBXaGJRZjY2MXVZR0hQQ3B5WFVQODhUUGktRnlobnpvUnRMcnhrcGpqYmg1bTNscmdMWndBUDJGaXVuc3Q5RWxRcUxxVmJNa3VkMGVPMnlVdnhsQnJQTUJvcHBpc1Rv?oc=5",
+   "data": "2026-12-24T21:31:59+00:00"
   },
   {
-   "titulo": "Descanso projeta investimentos de até R$ 40 milhões em pavimentação para 2027",
-   "fonte": "Rede Peperi",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFlFV3pMdW95NEdSbTVFcndEbHkwUDFDaTdCcDhZS3RYUkNhQ2UtelcwOGU5MlhWNWR5YmZLeV8yZWs5Yy1iMThkcWFmY3oxSnBfbUktVHQ2eEJjcFJtV3dvMVNLbVVSXzBocjBEQ3JyMy1WMlVNQzRUaGVSVHVpUGdyWXJ1VjRkX0xoNDh0TDRkLURuNGdsUTVaT2laR3E3bFBJZlZrYmlhVWZVVWp4ZE5nU0xqQQ?oc=5",
-   "data": "2026-12-24T17:30:00+00:00"
+   "titulo": "Quanto investir por mês para garantir uma aposentadoria de R$ 10 mil?",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY2w0aXhkaTVnUUYyNW1oLUZnYVNYbFJHN0k5LWxQMXE1OW83OTdtaVJRY3dXYW0tVzZnUG9xWm56UHFuRFlGS3NvSkVxMXIwektReFJJbzNYSjd5Wk5tanFuRGFTZC1hZFhRN1VvZXZIX19nQ2NleC1NSUsyUmhvRjFKSnBzamdLOUhQcFkxQlNFYjRPNDd2MmFmWUhsWnJMUmtFTQ?oc=5",
+   "data": "2026-12-24T21:00:00+00:00"
   },
   {
-   "titulo": "Cuba acusa EUA de preparar terreno para ação militar",
-   "fonte": "Jornal Correio do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEZDeFN1ODdmYzJ1aExMQUNiUnRaVEIyZ1JabjM0cTRRSTkzWks2czVEN0JHazlKZHIzVzJWRXlIRlR5aGhBcG1aSzZyb0gzTWdja1NPNVktWkFJaVpJRkVGUzd0c29zREtncFpjVExpMkNvc0JUQU9NSHNUZ2dqV2thVQ?oc=5",
-   "data": "2026-12-24T17:15:53+00:00"
+   "titulo": "Com dólar em alta, conta global ajuda brasileiros a economizar nas viagens internacionais",
+   "fonte": "Foco Nacional",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzRDczJ2TnlSRkEwVU53SjlEZEVTejd0d0UxZ252OElfS3hUUmFPM0VIdkJwM2t6SGN3S011Nmhvdmg3ZWtzT28yQXQ4dVlqRTgtZFpBR0xGT0lGSVVMUk4yaUNzU0J6SlBUX0dPd1JaWFcwbHBpQkJQTEdJY2JQQ3l0NmtlY2tf?oc=5",
+   "data": "2026-12-24T20:39:00+00:00"
   },
   {
-   "titulo": "Títulos ESG superam R$ 157 bilhões na B3; conheça a renda fixa sustentável",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VVW1uejBZZFM2T2FfbHFOdnlzVnJZbkFMbElTTGIyekUwRHhYNE9zQjdoX3ZYZ2QyR3hCc1ZZLVJ4RTJqVDRKNTlxY0dISzdJZzE5bGFLbURlakU1ekJXYXdKZU1rcGltUW1ScE1ka0piNGxRdWF0TVp1b9IBgAFBVV95cUxOTlUzWVdDZzQzYjlnbVYxZC1CWGd6UjIwdVAyNnB0X3R5MDdLQlBNZXNTRHlBZ3pwMnVhZGd1UWlBWW03SmVIczRaVXpsYkJZLThVcU1yMzFkOVFJb05HeG04MlAwTFFhSkJ6bUtWVDdXRDhHa1VuUzZXZVhJYmY4Tw?oc=5",
-   "data": "2026-12-24T17:11:08+00:00"
+   "titulo": "Interior de São Paulo concentra três gigantes da ciência brasileira com investimentos bilionários",
+   "fonte": "Âncora 1",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS3gzY0hVZWc0dzFxRWptT3pKZFJwSU12SmxyN1lHUHh4elJSbWhUeVhHWVlWWWptbnhUbUhIM2tDMVJZc2YzcWFqNDVmSTlmR2NDcDdVcG5mUV9fWWRqNkRNcDRFQXQ3anZFbGtfZXlPRVZOcVFRZWR2SDBoVExickYwSFZJa0ZoSzJGVnFNQ3NCWjJGRllXQ3piTkMySDJEUWZ2NDd6V0RjUmN0SU9uMkpxNDhINHdLVUxoTnN6RQ?oc=5",
+   "data": "2026-12-24T20:35:00+00:00"
   },
   {
-   "titulo": "PRF reforça fiscalização nas estradas do Rio",
-   "fonte": "Jornal Correio do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YdmFaZk1BV2R0MUFmQTllelRJNGxNaHVJRDhQWkRUVXpSMVcwTkJQNm9kMGNKTVZuNVE0bUs2b3VjLWpLY3NGYmZDeDZ4YXhfOVY5MVN4ejZjWDBfQjByUmRaZUIyYlJvVXJkZmFmcy1mQTlZMFNXTkNR?oc=5",
-   "data": "2026-12-24T17:02:23+00:00"
+   "titulo": "Wan Borges projeta avanços e novos investimentos para São Mateus no próximo ano",
+   "fonte": "TC Online",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMlhqSWJNVEpRam9jZDZDWk9iME9xbnk1dEZwQWhoMlVXUnhNSHNKam8xbk5wR2xZZklyNEVUZ3J6X0lTdXF0SDNZekNVVzZZdFVDVzJNTWNSbFBBVjMwSHZkeVlsZzVuQ05IenVSeFhCLV9tWjZRSjRIVjNnTVRsekE2UmR6c0RQVUZBaFNaSGd3YjRXTDJ5WEVrNzBOb196eHAtN2dBUQ?oc=5",
+   "data": "2026-12-24T20:05:52+00:00"
   },
   {
-   "titulo": "Lula pode encerrar terceiro mandato com a menor inflação acumulada desde o Plano Real",
-   "fonte": "Gazeta do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmczVGllTExPNEtpTVFRUVBxZEdNNlpqRDBfZ0U5NENwSmxKMWRuMTNsal9JV3h4cl9VWmlMRUJBeFM1bkxBOEpraGxhbWF3anRhdEltQ2FUYWtwVTZkUWd1OTZlYzlFenRyWE1mYmZHSEd3VWNVVFRQNUdDT3JpUWJ4R0pvTzlISGNoVjliN1gxd3hJbkU0enNmNnRhMS14ekU0Z3hIT1RCRWdldUVQa0ZqX0ZmVmplSDZ6a0JMbl8?oc=5",
-   "data": "2026-12-24T17:00:00+00:00"
+   "titulo": "TIMES | CNBC LAWINFRA: energia limpa não basta para atrair investimentos ao Brasil, afirma Sérgio Leverdi",
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMWtOZ3F3NVFRUFBrQ1R3V01NRmxPZGRTMnJaYTdNUFBWazRYdHRzcFpZREhueXdLM3NtdmczbUl2bWVCY1dVUmRsSVRUakEwdXpvQ0tvUWVIWG1RWGtxdFpodWQwLXpCOE1LVmZ3U2lHUjdRZXJ5UmEtS1VLbFNqRnFaZnRPOVA4bk54RXVraWtGczVxVUlzNm84WkxaOE16VDNjTnFNdG1CODBoN0VjYjdTcFJNQ2pfamduSmVUdlJmakJERVZJRmJoSTB3aEhTNDk0S1UtQ0h2VEhRbUN1OFFFa3V5b2hkWmltRFFB?oc=5",
+   "data": "2026-12-24T19:56:00+00:00"
   },
   {
-   "titulo": "BCE deve pausar altas de juros na próxima reunião, diz Stournaras",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUFPcG9BVVRTM1F1ZWpmY0ViTEw5RG5LbDJJVVlrUU4xSFdtOUpfcEVzaUVSVkRMWlhoNDdGSnYzUUYycEN4VGRtVExmbGM3SG1JWGx3M1BJVzMyTXFZU3dJNnZ2V2RoUHI2bUYySFYtSHloNG9aVFNzRGtYV0tmcEFuSVJtY2VSOHRTYnI0eWNLSWpCN1JNeDYtMU1tMmhpUGh0c09MOS1TbjVwMXZ2OGpmRHd6a0M1NGFaQU9HLUk1dw?oc=5",
-   "data": "2026-12-24T16:57:40+00:00"
+   "titulo": "Wall Street sobe, dólar cai com Trump prestes a assinar repressão ao setor de chips",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTdXBKSFlTSnA2UDVReEVHZ2laSDY5cmxRRGMzWXhZNmlEdGxKV2hVajAzYjhwSjdNOTA0V0FBN20yRnFWR0NhQ3phaEhJOUUzazlQcDJSVTlaMm4ycktQREFpWktKajJndGVTT1lkQ1BNX2JQQmlj?oc=5",
+   "data": "2026-12-24T19:41:01+00:00"
   },
   {
-   "titulo": "Nos 12 piores meses da Bolsa desde 2000, dólar subiu em todos; veja os efeitos na sua carteira",
+   "titulo": "Bolsas de NY fecham em alta com ‘rali de Natal’ e trégua comercial entre EUA e China",
    "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWklLMHZIazVHX09hcENOQVNmeTd3cGxTSWI2U3d5d0JZTDNsRGFnRVRMTzh6dFQ3R3pmMXFPcjEwZjJIVmNPZnl2MmVDS1dDbFJTNkJhTTlINGpjR29FNFpsa3lITkVIOGRmbkJlaDkzb015alpaYTlVMVpYTDFpbFdQVmx2TUVpRUtBZnZnWG44UEIzT0lPelVZdTlwcUhSUy1uX19hZ1JaN2pJd2JXbTNJUURWYVZHMVR2dWtneURaS2pBUzRlbdIBzgFBVV95cUxOUmg0S2Izd1lxNDBsdUtGck5DbWtsek5sYXB6VGhpZThrZ29TTTVmaFl3aDZQRWNtVVNvcEN6U1hPVlZCT3o2R0g4elpYcHpYTTNXT0c1dFR1bElVSGsxSzFEZ3RtMklqcjBqUGlld01fWDItdllDQy1XU1NKZDRaQXZLWmFXVmtqcTVWWVBvWlNTbkN1ZDlEWFFvYkhxM19OUk5nUzdCLXB1ZmpGenNVcUJvYUlVZG9MQ0xvS0IwUEE5LXVpb04zSy1QRldjZw?oc=5",
-   "data": "2026-12-24T16:37:11+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazNES1laOWpBRFBYMEVITklVZWlEYXpvc0VBV0c3SGtjN09hODR1QlJXMS1SRzFYUGpLQXhQcVVBbkY0S25TUG1VMG01bjBxZGljbm1kaGFtQ3JBNGozVVhPeFdYVXc1amdHS2gtNVRkRHQtUEtCSDR1SHFsVFRfckh3MnFESkowbEV0amhYUnVlTjE1RG8wdEFyUEVpMG5YNnN5RFJhemRVVFpiQXE4NW9VV0Y4bS1YSFFTYkdSUVUyZFRCb1FscHptcVBLN25DWERTZ0hlbjnSAd4BQVVfeXFMT3BxU3libGhvQWg4UzVRd0tqZ2JpSU9JNjlEQ0JrN3dCRUJyLW9WdU05VmdrRFJDcWhwQTllTzBXM05wWERFQTl6dllBWTc2T3FDUzI3R1hDMFBvSV9iLTIyV0V4dzZ3ZFVicmc0VmlwSFhxTU5QUDk2dGU1NW81QXBDQWpkZFN6MENwT0xGOVluLUxsaUxrN0FJc3FpRGNDVDllVkQ0ZGFYM0hDcHNtWlJyc3dkU1NVSDlWVk8xeXhuUzk1VXVzakY3WjllYmpTRFUtVWNodG1OeWEzdGpR?oc=5",
+   "data": "2026-12-24T19:28:00+00:00"
   },
   {
-   "titulo": "Retrospectiva: Resende fortalece economia, atrai investimentos e estimula geração de empregos em 2026",
-   "fonte": "TV Prefeito",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEw2d1QtZUpGT04zbklWek5DYldhLW1HNFRZVk12MUhpajdEZTNHODB5WS1qb3lqeW5naU9STmdmc3dKZERGM0ZhUEduRW5Ia1NvZ1YxVWhOSHU0d1NmTE1kVk5Wak9EVm9YWTdxV0xYaFYzLWVvZDdPYm1yQjhWaHk1ZVRSbUYyUUNRZjdkYm9kenVLcERVUk90UzZSN1RCeldreTd2SVBDZ2VIR0poN2pIV1VESjBwVjgtdjNuZmk?oc=5",
-   "data": "2026-12-24T16:35:26+00:00"
+   "titulo": "Como o dólar amenizou o tombo dos investimentos depois da reeleição de Lula",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmNudXBwa1Y5Q3dWdUFXUXpwNlBHd1Y0YXhpMkhfN2s4OGVRMnltZlQ4UWctVmVIdVFWbnpBa3ZGTmMza1NaNHZtRl9XZWl5OW42SndVUHhheHkzd0ZYM0dxbGZJQm1xVlRtbUUwTl80Uzh5VFBueFEzYldVQVdyU3V5NS1LLWhEUGc?oc=5",
+   "data": "2026-12-24T19:11:03+00:00"
   },
   {
-   "titulo": "Inflação: prévia de dezembro sobe 0,67% e fecha 2026 em 5,08%; tomate e carne pesam na ceia do maranhense",
-   "fonte": "www.cachorraotv.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUGFETzFMN01aOVMwcHBKdnZxZjdyckl2ODllWUxHekRWcUduU1AtdTFjMkxjMWRDSFN3NkZfNEQ2UEN6Y2tzYklRMWJkcGlYZFYtOXhVUVFtUVdrT1VaTWd0djdOQkZqLWhfN2FNR2gza3RHbXZjSkRKeElWMVF1NTF4d3pDczItZDNUbXBOSmxsR2ExcVhYYnZEclp5cjY4OThmWTdaTWw5dXBuYkVoQkhCVi1ldzNaNEQ4Vjdaelc1N0RVcVZXTFQyTldINV83cFc2NlFFQUJHTDBNcmpRNg?oc=5",
-   "data": "2026-12-24T16:33:24+00:00"
+   "titulo": "Quanto rendem R$ 10 mil na renda fixa? Veja simulações",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DcUJqQVZtUEt5dXI5bmRkRTlXZGF3cU9nMkkyVUNhSGxMMVNYYlJOYkREcVVVWjk3RVdadFh4ZG4yRVV5MVZzM245QW9XdHpYWFBORl90ci1WSHJDaTRYaktCSkZnRnctYzRHbG9Fc05FRzN2dHAzZw?oc=5",
+   "data": "2026-12-24T19:00:00+00:00"
   },
   {
-   "titulo": "Boletim Cambial (24/12): Euro e Dólar PTAX",
-   "fonte": "TradeMap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HNTJVUGFyS3VQSTM1QlZFR2xhWU9na1RJZWIwRzZ2Y1Jrd2lQUHh1VXM2WUlQVFhwM2JrNzBxck96bHNuTGNHbDVTSkdRbkRRZERUbEc4U0k?oc=5",
-   "data": "2026-12-24T16:32:00+00:00"
+   "titulo": "CVM amplia lista de certificações reconhecidas para consultores de investimentos",
+   "fonte": "O Tempo",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFEwenFDZWw5dTIwZzBLY0F0V3dZZ21aZkxpdWRVRXFwRTgwODN0WU9WT0VwYkRvRVFaUDBHN3NKX09XUjZuU1JEaG9tbzZCYjJtVGtCNU5mQ2pDa3A4RGFFT0t1V2g4NEl3R25PNFAydEV3d0ZjcGROWkY1VkNLcV8xN1J4aC1SNm1VNnA4MncyZzZYSDJEZWlMNlNPY3RZWmtQY2lyLUtMUnQ4M1lmNlVCTUZuQ01Ia1RueS01TDVIVWFh?oc=5",
+   "data": "2026-12-24T18:46:04+00:00"
   },
   {
-   "titulo": "Dólar canadense estável na véspera de Natal com dólar americano firme",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSndxYzFLbW9tUDNjR3prYmpjekFXNFBQSEJSSUZSMjVDMDRPWG9Zb0hYeldXZElGdnMwTXprcDdNQXl0QXdCNDdlOG45N2RzQkdkWkNBZkxzd3pCbzVROF8ybjZrVjNEeUx4YUtMMU95dHhSRVJBM0hGa3ktZDM3aXdtZE05dEc4VFdYOTFyeW13RDZ2dzlVajFUNWF0bmVMcEx0THZ2anByUVFqTHhGUWhiMU95TUR3TWc?oc=5",
-   "data": "2026-12-24T16:20:00+00:00"
+   "titulo": "Lula caminha para registrar a menor inflação acumulada desde o Plano Real",
+   "fonte": "Rede Estação Democracia",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jRUt2ZUg5djRJOTdyLU5JdEV6YXFLVjg4VkRhME5wazl0YUw4ekgwaGdXMnJ4NVFMMndoVm9LYUhIUW1DSXV2RkQwME1WM2JfSTFpeDQ5dmhyV3dscXE5TEFsM2hOb01ZMUJZdDVNMDF5MDEtUk4zSw?oc=5",
+   "data": "2026-12-24T18:30:00+00:00"
   }
  ]
 }
