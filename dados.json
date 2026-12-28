@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:44:32+00:00",
+ "atualizado": "2026-12-28T06:06:27+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,22 +17,52 @@
  "cotacoes": {},
  "noticias": [
   {
+   "titulo": "Economia | Dados e comentários sobre Inflação, investimentos e empresas",
+   "fonte": "CBN",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ndFZDeHRBaXdhem9fbDdFLXVXZFk0UFNuYl93eHppc3g2ZXhvN1poZDdmZWI2YVQtZko1TnRfM3NFUEtlVlVJYU9MWGJuUUFXNF80MEl0eVcxRlcxUXhWX3JB?oc=5",
+   "data": "2026-12-28T04:01:35+00:00"
+  },
+  {
+   "titulo": "Marroni projeta novos investimentos para Pelotas em 2027 e 2028",
+   "fonte": "Jornal do Comércio",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFliRmtKRDc2TG1hVDM0OXdWSjcyYlp6R3FCLVBYOWhpSUFqZWFwZmlqblZCa280UkVaTVdNN2s4MG1reENHWXFsVFkzQW42UnlUZmdYakRUSXRsaXJWVTJnNXhFUGowQkpWSmhiWHZZMXVNbUI0R0g3YS1rb3pBVTdHdWU0NTFQU3Z5Q19vTzF3LU5JQWt4b3gzSy1DeEdXejh2ZVYyRUJYZV9ocVZTMDdrdmZXUXc0WGNpSjNhekhEZ3NIWHhwRlFJcU8?oc=5",
+   "data": "2026-12-28T03:31:46+00:00"
+  },
+  {
+   "titulo": "Resende atrai investimentos e gera empregos ao longo de 2026",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSUlwT1pxZHdFd3UtQkllNmQ4ckk2dzlLWHlIZUtjRWVxaTZrcGUydzN4REszSUNibmpzVmk5ZS1mVEwwLWdYc0ZocWxnaHZMeFg3Wmh5aWtGN0hnZFpRRG80eERjaFdMbnNUaHdxcDBROHZpZzFyZzB4RHh2T01wNER6OHdXdmZMM1Q3aHEzOWswb1pfU3BIQmtYNGE0TGpWVHRwaG9pM3BPYmkxWElvcGdSelF3Smkxbl80dW90NTBtNkc0aWtuZFNLZTdwSTN1Qk5zYURB?oc=5",
+   "data": "2026-12-28T03:01:00+00:00"
+  },
+  {
+   "titulo": "Macau fixa em 100 milhões de patacas o limite para investimentos públicos de grande relevância. Fundos têm patamar próprio de 300 milhões",
+   "fonte": "Plataforma Media",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRkFJWVBQM0xWaFJTSFc3TWV4OXN5LURrR2JjYkJIZWhkODZhdHMxVGU3TXowZnpUVGFrYkp1WG1kQ1hQUjFWOUFNYy1BdTExOEJQWUs2djAtX1J3YjRVcWg5ZkNmSFNpN0EyRjNZd1c5WEpLZmdXZjI4RE9vdUFtTkVlU0FZMFpmcmt1ZmFnNEJ6ZkNEcV9NaEluWTl4dTVyamllMVRUTk5tX2lnWkp3Y1BnT1I1LWZwbExpOFJWX3BWWC1rakxUOGFXbloyaHR5bXRBQzNZdUJTYlBfWlRNV2lkZDA4dm1YTENlZEZGQ3RzRHpJSHhKUHhITWlONjVZb25veWs4M2FucGNW?oc=5",
+   "data": "2026-12-28T02:56:18+00:00"
+  },
+  {
+   "titulo": "Assistência Social encerra 2026 com investimentos, melhorias e novos programas",
+   "fonte": "Prensa Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJoNEFyN0hnU0FJRTdIc0RncEkwdnFfWDdyTVRwc3lRb1lVOHl6Qlo3VnI4NERCdy1DV2IyQkNRX3VSSjZleXFnQ2V2dVhYRXpob29tQ2pwZldsMnl6Tk5kcmlDd3Y0akd1TjR3QURaSTRld29HeWJ4ZDNONWhoY0VHdFk4ZjZfT2dtRVBFejY2R2xjbXlGMlNiTElKWlU4akdtbmM3bnJBQmIwZEZWOXVzSkk0Z1U?oc=5",
+   "data": "2026-12-28T02:42:50+00:00"
+  },
+  {
+   "titulo": "Governo define critérios para classificar «investimentos de grande relevância»",
+   "fonte": "TDM",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZW1DbjhXTmt3eWdOOWNrTjNOZXZQdmhXSEJ6c2xvVW80UjVKSi1PZWJkNGsyZTU4MS15Ui0yVnRPMWsyTXFLU2R3R3VpbC1ZSkhjalEwaENhUl9FLXNXMEhsZjhfR1B5M3RkWmRTSTUwRWFjNW5XTFZOUzhSWUU4YTZUWVdfUkE?oc=5",
+   "data": "2026-12-28T02:20:53+00:00"
+  },
+  {
+   "titulo": "Especialistas defendem expansão das ciclovias e mais investimentos em mobilidade sustentável no Rio",
+   "fonte": "Diário da Guanabara",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDlrc3BfTGt5SXlQU2VqTnJPMU1uWUc3Y3FXNmh2dVAwSXNzbmV2SVNkeTNUSGxtN2lncTc3LWpyR25tU0NTRm92TFpqOFNVMjlaQUdNZndiVTZiZXE1eldpaXZ4ZTFZdk54Z2Ewdk9aVHVwR3Q0YUwzUllTTEVNRVhiS05nS014VDNPTkM0WGRjSG53Q09jZDltUUdVSGR0cTM0R2lnaWozZHc1YkZFZ1JzanV4MWQySDNsWEFianJocGlxNlE?oc=5",
+   "data": "2026-12-27T23:46:30+00:00"
+  },
+  {
    "titulo": "Cedae lança pacote de investimentos de R$ 144 milhões para implantação de sistemas de esgotamento sanitário em Mangaratiba",
    "fonte": "TV Prefeito",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQS1MRlNRU2hGTFhDLVdYckpiRTFSRkd3akYxOVpSaFZaSGY2S2NGNEhaX2dCRWsyUGVXUHFSMnBUNndXWkZNTDJxVU80WGhoRDZ3SmxQWU9NMFJTdzlNbnhVZzZaeGx3MkJ4aDFCWkVJWVpaeElEUERPd29HUEt2TW1fb1lST2VDT2ZTaHhhOUdDeGZNRm8tUGxGS3Jac1p6TEt5dTJjWUxUZUFEQVBUUTVPOER0eng0ODB2aFpfOWRjNll0WnJrdXpSUXFJUjNBaDRfUUpoVUwxOTF6N1E?oc=5",
-   "data": "2026-12-27T23:38:48+00:00"
-  },
-  {
-   "titulo": "Alta do S&P 500 em dezembro e os sinais de cautela",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUG56enJnOXk2YUVBWU1QNGRVeVJmS21FRWxhOTA5MXRnVUpsallvVWd1MTNQUUFYNnpKcHNZOFA0a0otWG05d2JmVmlUdVcybGROQlhoXzZDaUpWcElrUVc1cTM0Z1Q3Ni1iTklLWTdvbWppb1FPX0RodFlQQk5pYjlJNUNJXzJlRzNkRnZjUWpWLUk?oc=5",
-   "data": "2026-12-27T23:37:00+00:00"
-  },
-  {
-   "titulo": "Próximas TVs da Samsung terão IA agêntica com privacidade",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFVvRHl3ZnNzdG5sYjkyRFFRbFJVWHlsblJiLVBtcnlhMThNamhsQ2U4VG9ScFhULUJfd3hLYk9sVjBfSHhYR3AzUElDOTRhTHB5QmFNRXZTWjFQVmFJZU1XVEw4TUgtTkpXbDZ5ZUJqallDQnNBTlJ6bnJjM0RMNDU1bw?oc=5",
-   "data": "2026-12-27T23:36:00+00:00"
+   "data": "2026-12-27T23:38:33+00:00"
   },
   {
    "titulo": "Americana recupera mais de 272 mil m² de asfalto em 2026 e anuncia novos investimentos",
@@ -41,52 +71,22 @@
    "data": "2026-12-27T23:32:57+00:00"
   },
   {
-   "titulo": "SpaceNow ao vivo (27/12): Ibovespa, dólar, bolsas e cripto hoje",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwS1hCSHRSLWZaTFVyTWVJcFBVS25sYVVzX1d4d0hya1JKbWY3WXU0RFRyME5tZ3BpZjVQWW9GeDdzcVZQMVQ5andVZEFQSTlTV0d1MWMzZVdmenBkcmNmb3p1SnBaSGNBajZBbnNobG9aNm8zc0E?oc=5",
-   "data": "2026-12-27T23:19:56+00:00"
+   "titulo": "Conheça a estratégia de investimentos de Luiz Barsi",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2s5NHJmeDlfeF81Rm1nX2wzV25INE43MWpnUlFBSHF0a3A2YkpPOWNjaEZrcG1aS1N5VGoxSnN5bW9qTGR4UW9rV2VMOXJYbzZWei1jOW9fNUxNWXRVLXZGdHBGamJxckhYb1FvSWxBTW9ZLVRSd2pQWHZXSEdRa0hjQzgzZm9IOEdtc3FNUFBqNHBvWm1nNw?oc=5",
+   "data": "2026-12-27T23:00:00+00:00"
   },
   {
-   "titulo": "Trump chama Fed de inimigo dos EUA e quer juros menores",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHh1ZWFFaFNEeUl6OGlfbFpDckFad2FaemZ1Y1JXV2FTQjJyOTNNQWJYOENUY2YxQWNTV2FRWkd5aEpCY0p0MWhmV0Y0cHdNWktoYXlYbjZWT0RtNmFZS2UxUndGZU1zRWRVYm9hWTRqcWVaVHctV1p4Z2VRMWw4MUFCaTdmQ2IweG9SNDI3MjRnVV82SkU5eklsUmhTSG5jTzRSOFhVUQ?oc=5",
-   "data": "2026-12-27T23:19:00+00:00"
-  },
-  {
-   "titulo": "Espião russo é extraditado e Lelê Villar volta ao Brasil",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzNFN3FJUUxVSW5aQlRaWGNIRVBKOEhKQllrMmlZZE1kMmdNLXR5eERyTHNLMExPaTZnOGxyQl9La1E3NjlVYVFjdTNiM3laUjJQU3RwLXFYUzlkSnZFTFlDOERfMHlPRHJpbXczd1VZWWxlQlpZZEZ1bjJVWkJ0SWptd2xXVUUtN09veUtrWEo4LUtieFJ1QTdaUmY1QmtUaTNMSw?oc=5",
-   "data": "2026-12-27T23:19:00+00:00"
-  },
-  {
-   "titulo": "ISS: segunda caminhada busca trocar bomba de resfriamento",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVFyY0VvVHU2dExNTUZFUV9rWkk2ZU41ZUZZd0t1YklJd2RfaWhya0NFUnkzYnZRY2tLVWs5djBSampCMVNPdklNTmNDaG9FaXg2MFBJSUFBSHZRQXE2Q1c3bmNWaWJyOEtrNEN2NHBIdUNsdU92YUhucWthLWtER3JjNFRpZXNUNndHSjFaT3BBQQ?oc=5",
-   "data": "2026-12-27T23:06:00+00:00"
-  },
-  {
-   "titulo": "Copom projeta inflação de 5,1% em 2027 e mantém Selic",
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnR4U0tvdmw1c2dlYU9tYkVycnViT0gwRlFTMnVkNDVYeFp0dWxUNHpETHVFNFZqeThYaTBXLUdkcWk5UzlkcGdfRHlRMEI4ODRpV3RSd1RGd1NmTXdlMUhuOGN6a3VtcW1PMTc3c3p1cDE5WEU0UEtVT2ZoMkhIai1n?oc=5",
-   "data": "2026-12-27T22:59:00+00:00"
-  },
-  {
-   "titulo": "Tendências 28/dez/2026 | das principais ações da Bolsa",
+   "titulo": "DAY TRADE 28/12/2026 | Abertura de mercado e minicontratos",
    "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWxydFNlM2t3RzhpZG5iU21YRlBrMGhaX3BRSjB6ZjNwZzR6ckJzdmxYYjRoeEphbm9Kd21mNUVJZmQ2MHpNdkRENFlJbnY5MU9oTmlBeTVqQXZ2bmpGNURicDNvdjVmdWIybHM4dlZXeEQ0SUcya3EwYXR3Vm1nNnlEeDMxNW5TQVZCSW5JRlJmdGtSTUNaZTRqZ3p5YTFTSVdQUnpvM25RSFJhUWc?oc=5",
-   "data": "2026-12-27T22:52:04+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2dQOEZ2eEwzNTA0UWE0YXlHRnFZUDdWQWdxdWwtZXRzV1hDeklpY2xYNzFXaG9PRlo5WEcteXZ3Q3RVeVN6U3dTS3ZFcHhIUDhNbHdMZ1B5Q1dKQmFEUHJtTFdGaEtDRHZqcWFRU0hjQmFxdjlsNXVwcENzejdmS0VXN0kxd3QtSjdGLTV3MXB6eEJIYWRLZXJsVHlDUGNmeU1hc2pjaGdzeHlSZXA2OFQ1OA?oc=5",
+   "data": "2026-12-27T22:52:05+00:00"
   },
   {
-   "titulo": "Dólar a R$ 5,68: sete destinos saem por até R$ 210 ao dia",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0RxcVhHVm1LcTg0LVA3cHNwaGx1SXBqYVlLQVBDSGUzWE41U3V5QlVQV1J4WUdkVHc4cHhNVTNJNFV4R0NEeEY4bjY3NGhWM2tzMEtVLVo4OW40aUpuUDVrZ3hlWnBGMkw0RWc1cWpwV05hY21JdTBHLWpXeUwtbmc2LWg0al96dU9Jb1hObFhiclR3NjlFRmctS2k0Qmx0WUE?oc=5",
-   "data": "2026-12-27T22:46:20+00:00"
-  },
-  {
-   "titulo": "Zodíaco e Cidade dos Sonhos: thrillers que marcaram os anos 2000",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnBZX1h0MmoyRS1rWm8xNEUxaWRiUHZkaVVmakpiWVZFa1dhdVF5eHR6NDJ4LUlnSk5qSW9FVzl5ak1zTENVTjlsTFNFYlM3RFB1OFQ1dEFmcTYyNGFCdWY2bExRRkVsWmJtQVRyNVNidFhCM3EyTk9kWTVlcTE5WTBsRW80WFlIVzY5OHhMaWZnQ3ZBSndwTldXa0JLRGp1M29KVA?oc=5",
-   "data": "2026-12-27T22:45:00+00:00"
+   "titulo": "Camaçari avança em obras de infraestrutura e amplia investimentos em habitação em 2026",
+   "fonte": "Revista Metropolitana",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWhMUGV1REN4a3FxZDBWT3hWMGIwNlVXbHZwVG9rcmJHUk1QczRzYkNnanFrb2xYbDBFbGlKTXdtOXM0RGxHdW5MVU9CWTI1QkJsdHdnT1cxbnlyTkV1NXFiVjIzSFlpTEhEQUFNRFFiMENLVEFHRHZYSlB1TG9TLUFnSEMtVGk2SHljaGtUSjFRVFpOOXVveDFRSFJPRWsyVGlBV0MzVDg0Ti1KODhmOUREWWVYQ2p3X2lpVkg3M1RxdVo1bFMzaWFfN2lsR0EtaUE?oc=5",
+   "data": "2026-12-27T22:28:00+00:00"
   }
  ]
 }
