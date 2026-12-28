@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T06:06:27+00:00",
+ "atualizado": "2026-12-28T16:30:17+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "23/12/2026"
+   "data": "24/12/2026"
   },
   "ipca12m": {
    "valor": 4.82,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Economia | Dados e comentários sobre Inflação, investimentos e empresas",
-   "fonte": "CBN",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ndFZDeHRBaXdhem9fbDdFLXVXZFk0UFNuYl93eHppc3g2ZXhvN1poZDdmZWI2YVQtZko1TnRfM3NFUEtlVlVJYU9MWGJuUUFXNF80MEl0eVcxRlcxUXhWX3JB?oc=5",
-   "data": "2026-12-28T04:01:35+00:00"
+   "titulo": "Ager abre consulta sobre remuneração dos investimentos",
+   "fonte": "FOLHAMAX",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMENDU0pYaWY0S2FDdnZoVkJHR1JRZFdYd2ExVlBjZjdVTW5vVDFwVUZxSkdyTG1jajFXNDZFWlRSdzRvdl9yV2h4M1FlajZaZzhLNENGTEpfNWpyQ015UjMxOGdjMmJ6MDZ2dTBnaWtXRUlrRFBCYThpN29DYWdaZlhrdnkyVzlHUHBMZ2ZUNDJpZGJwVzNrMjVPcw?oc=5",
+   "data": "2026-12-28T16:20:00+00:00"
   },
   {
-   "titulo": "Marroni projeta novos investimentos para Pelotas em 2027 e 2028",
-   "fonte": "Jornal do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFliRmtKRDc2TG1hVDM0OXdWSjcyYlp6R3FCLVBYOWhpSUFqZWFwZmlqblZCa280UkVaTVdNN2s4MG1reENHWXFsVFkzQW42UnlUZmdYakRUSXRsaXJWVTJnNXhFUGowQkpWSmhiWHZZMXVNbUI0R0g3YS1rb3pBVTdHdWU0NTFQU3Z5Q19vTzF3LU5JQWt4b3gzSy1DeEdXejh2ZVYyRUJYZV9ocVZTMDdrdmZXUXc0WGNpSjNhekhEZ3NIWHhwRlFJcU8?oc=5",
-   "data": "2026-12-28T03:31:46+00:00"
+   "titulo": "Ibovespa recua e dólar oscila após anúncio de ataque a Cuba",
+   "fonte": "Claudio Dantas",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RRWpXem51MWZWY2I2Vi14MWFnQzE0aEZRSnpMX2pZVVZEUk5XWmdKN3hLUjVMMGpwVW9MT2xpSmtUcktGbGl1VVlQSUh1ZjNhcTRtcEtRLTNOb1NaanBPaTJHSmpOZXM?oc=5",
+   "data": "2026-12-28T16:19:23+00:00"
   },
   {
-   "titulo": "Resende atrai investimentos e gera empregos ao longo de 2026",
-   "fonte": "www.correiodamanha.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSUlwT1pxZHdFd3UtQkllNmQ4ckk2dzlLWHlIZUtjRWVxaTZrcGUydzN4REszSUNibmpzVmk5ZS1mVEwwLWdYc0ZocWxnaHZMeFg3Wmh5aWtGN0hnZFpRRG80eERjaFdMbnNUaHdxcDBROHZpZzFyZzB4RHh2T01wNER6OHdXdmZMM1Q3aHEzOWswb1pfU3BIQmtYNGE0TGpWVHRwaG9pM3BPYmkxWElvcGdSelF3Smkxbl80dW90NTBtNkc0aWtuZFNLZTdwSTN1Qk5zYURB?oc=5",
-   "data": "2026-12-28T03:01:00+00:00"
+   "titulo": "China reduz investimentos em infraestrutura diante de preocupações",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWF91NHpPVnhMOGhlLXRSVUx4bzZKRFEwRGRhLXE2cnd1czVQTDZlQ0lrMUprcFo4aDhDZDFleU94QjVFZ0ZUM2k2LVRNTjJYVlFKNGRnRGJsTHdoRGhvb1FVQVJXVFFNdzRBMUtNcTFNR2FJS0lZNXhHZFhDRVloTjR6eExmN3NKNnFqYWJGa19YQkhMV1hzVWZkNTlHUlJ4MnVB?oc=5",
+   "data": "2026-12-28T16:17:48+00:00"
   },
   {
-   "titulo": "Macau fixa em 100 milhões de patacas o limite para investimentos públicos de grande relevância. Fundos têm patamar próprio de 300 milhões",
-   "fonte": "Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRkFJWVBQM0xWaFJTSFc3TWV4OXN5LURrR2JjYkJIZWhkODZhdHMxVGU3TXowZnpUVGFrYkp1WG1kQ1hQUjFWOUFNYy1BdTExOEJQWUs2djAtX1J3YjRVcWg5ZkNmSFNpN0EyRjNZd1c5WEpLZmdXZjI4RE9vdUFtTkVlU0FZMFpmcmt1ZmFnNEJ6ZkNEcV9NaEluWTl4dTVyamllMVRUTk5tX2lnWkp3Y1BnT1I1LWZwbExpOFJWX3BWWC1rakxUOGFXbloyaHR5bXRBQzNZdUJTYlBfWlRNV2lkZDA4dm1YTENlZEZGQ3RzRHpJSHhKUHhITWlONjVZb25veWs4M2FucGNW?oc=5",
-   "data": "2026-12-28T02:56:18+00:00"
+   "titulo": "Itapema amplia investimentos na educação com novas creches e escolas",
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQWptdzlMLWlPbzB2WmwxempXX0Z6ZzdfVVNETGRuNDFoelpaaEFKVXRyc1FTNXUzeGNfd1h4OFpQVHFnR3BIYzNZenVPLWtCSHg3RkY1ai13MGJobVN4WlpYbUowYkFucm1XbTFSMGhHM29Zb3pSQVhqV2daOHh5QTE3R2Z0S2V4dFA0MFp6MV9WUWh4RDI1U2k2ZVFfUQ?oc=5",
+   "data": "2026-12-28T16:17:42+00:00"
   },
   {
-   "titulo": "Assistência Social encerra 2026 com investimentos, melhorias e novos programas",
-   "fonte": "Prensa Mercosur",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjJoNEFyN0hnU0FJRTdIc0RncEkwdnFfWDdyTVRwc3lRb1lVOHl6Qlo3VnI4NERCdy1DV2IyQkNRX3VSSjZleXFnQ2V2dVhYRXpob29tQ2pwZldsMnl6Tk5kcmlDd3Y0akd1TjR3QURaSTRld29HeWJ4ZDNONWhoY0VHdFk4ZjZfT2dtRVBFejY2R2xjbXlGMlNiTElKWlU4akdtbmM3bnJBQmIwZEZWOXVzSkk0Z1U?oc=5",
-   "data": "2026-12-28T02:42:50+00:00"
+   "titulo": "Último Focus do ano projeta inflação maior e crescimento menor em 2026",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcS1XNm4yQjNfMHFYTHJWTkZGUjVUOUdoTk5UbXlETnhSVUJQQWQxazRUN0dYTnkxZkx3VFR6NDBSOWdBOUdWcHotX1hnQmFfLV9DSjl4WkUyTVpkNXVybDZSQ3dwM0hwNEk5Wk1CWWlTMEpqSVBPUjczbXZwRG1EQllDX1R0dHdtZ0VVUk9TWTRBMHFMbC1HTUlrU0ZGSHlmdkU5bDVpbw?oc=5",
+   "data": "2026-12-28T16:17:00+00:00"
   },
   {
-   "titulo": "Governo define critérios para classificar «investimentos de grande relevância»",
-   "fonte": "TDM",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZW1DbjhXTmt3eWdOOWNrTjNOZXZQdmhXSEJ6c2xvVW80UjVKSi1PZWJkNGsyZTU4MS15Ui0yVnRPMWsyTXFLU2R3R3VpbC1ZSkhjalEwaENhUl9FLXNXMEhsZjhfR1B5M3RkWmRTSTUwRWFjNW5XTFZOUzhSWUU4YTZUWVdfUkE?oc=5",
-   "data": "2026-12-28T02:20:53+00:00"
+   "titulo": "Encurralado por inflação e Irã, Trump busca ‘inimigo externo’ em Cuba, diz Sergio Vale",
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0MxT29hQVdUbWRDbjE2b2xSWFRMcVNUeF9yemxZUEpCMFYzSEVPQ0dwblFGZFVnb29MVnFDeVdQSHpsenRlZW5tUkV6UTVOYjRXZnE1WFUyN3dRd0NJYjdjNWZUdWtROGxlWkJXT0VrWFV2MlRoZ2Q5Wk1XNjZaMWFhUjJZZldjdmJIeDRuelB4NXE0X1hBMzRFbGNIblRLV3BYZkFRS0xwS0Vhd0IyUzlKQ0tSVGd6US1JOXhTaWdmY3lrc1ZhSVBsQdIB3wFBVV95cUxPVzRNS2RtWXlEYW5JMjdhalVOUlhiNlBEb2wzUjl3Qjd1ZlZlTFI5S3pzT0RaUlgxbEhTSDRwd0JhNUd6amxnM2FrcmM5V2Z0Mk4yUGkydEdYM2hfUG9peFZXcGV4WTJpZXAxV01IOGFSMXdVUlRPV2dxRGxYZWN3RUFZWG1DMkEzYk9oaVZiUTJWOGJ5WUdoUFY1SmNNbXNWZHo2cXE3NVBDTnJ3eTVsUENWN1VLTlVISFlyZTVXR3JMVUgtRU54TjF3azBuMDAtMG9jblpQelJKdGItRGlB?oc=5",
+   "data": "2026-12-28T16:16:40+00:00"
   },
   {
-   "titulo": "Especialistas defendem expansão das ciclovias e mais investimentos em mobilidade sustentável no Rio",
-   "fonte": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDlrc3BfTGt5SXlQU2VqTnJPMU1uWUc3Y3FXNmh2dVAwSXNzbmV2SVNkeTNUSGxtN2lncTc3LWpyR25tU0NTRm92TFpqOFNVMjlaQUdNZndiVTZiZXE1eldpaXZ4ZTFZdk54Z2Ewdk9aVHVwR3Q0YUwzUllTTEVNRVhiS05nS014VDNPTkM0WGRjSG53Q09jZDltUUdVSGR0cTM0R2lnaWozZHc1YkZFZ1JzanV4MWQySDNsWEFianJocGlxNlE?oc=5",
-   "data": "2026-12-27T23:46:30+00:00"
+   "titulo": "Tande faz balanço de 2026 com obras, investimentos e avanços em Resende",
+   "fonte": "Diário do Vale",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeldteU9tckpyQkt5Uzc3ZDRIdGhhX3lXZnZaUk0tNUF3TDBMQkdnTUtUSENPQzRqcEI0RlN2OHNrZG5oeVhMZmJ1QW01enM1UWE5Q0xaUUFyVmF2ekVsZkVjdmNCNE5UbzJOR0NUNEVna1o3bDJWOHowdkFmd2JWcXlMdkNmWU5OWXBhUW83TW1NN0p1V3JRd05teTZfS0R3Nkh5TGJDR1Y3RV9R?oc=5",
+   "data": "2026-12-28T16:15:08+00:00"
   },
   {
-   "titulo": "Cedae lança pacote de investimentos de R$ 144 milhões para implantação de sistemas de esgotamento sanitário em Mangaratiba",
-   "fonte": "TV Prefeito",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQS1MRlNRU2hGTFhDLVdYckpiRTFSRkd3akYxOVpSaFZaSGY2S2NGNEhaX2dCRWsyUGVXUHFSMnBUNndXWkZNTDJxVU80WGhoRDZ3SmxQWU9NMFJTdzlNbnhVZzZaeGx3MkJ4aDFCWkVJWVpaeElEUERPd29HUEt2TW1fb1lST2VDT2ZTaHhhOUdDeGZNRm8tUGxGS3Jac1p6TEt5dTJjWUxUZUFEQVBUUTVPOER0eng0ODB2aFpfOWRjNll0WnJrdXpSUXFJUjNBaDRfUUpoVUwxOTF6N1E?oc=5",
-   "data": "2026-12-27T23:38:33+00:00"
+   "titulo": "Max Russi destaca investimentos em Conquista d’Oeste; nova escola tem R$ 16,7 milhões previstos, mas licitação está suspensa",
+   "fonte": "JBNEWS",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUS11R040ZUcxeUtXdy1pYzdBTlBxLWo1NmNKNUJ6ZHZFNlNORnNQbTI3MGIxeDd2Z3NYV1BxWDhrM0pHUU1iWEczTUlmQVY1SFFFS0k3enhveDI0MjhJYklDWS1LVlVBeEQ4Y29MWFp4MFlnTXlicjA1ZDc4SkhCLWNjdEhfenFkdExBeUEyQ3Z1VnZ4YkJnZGtVR1ZQUGpHNExaVGVPVTNNSFpwR3RPTzMzTmYyejF0azlLWlhDMk1VdFRkVUJSeVBjSGpBN1VoWUtSODVNU1k4Sjg?oc=5",
+   "data": "2026-12-28T16:13:38+00:00"
   },
   {
-   "titulo": "Americana recupera mais de 272 mil m² de asfalto em 2026 e anuncia novos investimentos",
-   "fonte": "Jornal Americanense",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQak9USElKYnZIZzBqMzFYYkoySE1henpseGctQ1Y1OVdSdzV4cXg5STFhbUsxTy1DeExwbGJpUVZRQzVCSjZDdjh4aXFMWFc5eDA3dXhzOWFwSGpSVTg2WGVqdEF1enFLdDVfaEtEejZGd2VzZEJ1YXlrOFZLaXFyVndZLVdlQ2M1V3RSSXEzMTBXTUVZXzRsUlliS1pEaU1DOUF0WlRKSzN5LVhLY090cEZqQlVodDJ5TGZaMHpJZlg0b2RFTllIOW9CNkRGSms?oc=5",
-   "data": "2026-12-27T23:32:57+00:00"
+   "titulo": "Novo presidente do BCE assume sob pressão de dívida pública e inflação persistente",
+   "fonte": "Vero Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY2tpTVFwaTZzcDZIQzVTa2pJV2MyZzZSc0JDS3M2dXh0T2xrbDNtLTlBWEwtUTZ3NEhuTFphTE1PQk9aUHdDVEx5cTZVc1RMM3V3SFZYZFQ5MlowR085SDFMVFJXYzRodTR0MU9vNnp5d01iMC01X2d0Q3Z5dV9CMVg3VHdnMl9DUVBfTXdVYlF5UVhmTjdVd0RFQ3FnbjJyR2UtdWFWQjRsLWFsSThPa3ljalp0eFJX?oc=5",
+   "data": "2026-12-28T16:13:07+00:00"
   },
   {
-   "titulo": "Conheça a estratégia de investimentos de Luiz Barsi",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2s5NHJmeDlfeF81Rm1nX2wzV25INE43MWpnUlFBSHF0a3A2YkpPOWNjaEZrcG1aS1N5VGoxSnN5bW9qTGR4UW9rV2VMOXJYbzZWei1jOW9fNUxNWXRVLXZGdHBGamJxckhYb1FvSWxBTW9ZLVRSd2pQWHZXSEdRa0hjQzgzZm9IOEdtc3FNUFBqNHBvWm1nNw?oc=5",
-   "data": "2026-12-27T23:00:00+00:00"
+   "titulo": "Ministério apresenta balanço de gestão e carteira de investimentos até 2030",
+   "fonte": "Canal Rural",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3BLNE44YnlQU2hqMjg3MUZfWkdkT1p3TlZQaDVSWDByZkVENHdlVW8yNExfWFFhTTRlZEVYV2R5OTdweVdMMTM3c0R5V0JMRXYwRC1BZG52amNJRUZaYVdFWUwwWHlkdXd1eUw2WFEtbVVycDNiR0FlUGZ4VkQxRkFUVkpfQy1od3ZBTm8xM0s3WlNpT2FLR2l0NlhHWVEzaElDX09aTjczWS01NERfOXZoQXdTZw?oc=5",
+   "data": "2026-12-28T16:08:55+00:00"
   },
   {
-   "titulo": "DAY TRADE 28/12/2026 | Abertura de mercado e minicontratos",
-   "fonte": "XP Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2dQOEZ2eEwzNTA0UWE0YXlHRnFZUDdWQWdxdWwtZXRzV1hDeklpY2xYNzFXaG9PRlo5WEcteXZ3Q3RVeVN6U3dTS3ZFcHhIUDhNbHdMZ1B5Q1dKQmFEUHJtTFdGaEtDRHZqcWFRU0hjQmFxdjlsNXVwcENzejdmS0VXN0kxd3QtSjdGLTV3MXB6eEJIYWRLZXJsVHlDUGNmeU1hc2pjaGdzeHlSZXA2OFQ1OA?oc=5",
-   "data": "2026-12-27T22:52:05+00:00"
+   "titulo": "Ataques dos EUA a Cuba impulsionam o dólar e pesam sobrem o Ibovespa",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOHVnMUpkX1Q2WF9fSFQyeG4yWDR1X055U1ZoaG1Jc0h6d1otQTUwV2ExbU1fNkFKcVRVbU1NVXRWc2tZTkNWN2FBNGZkRUdMSm53NXVoYl9TSk5sakxNSmlsdnplZXpNMmVqTHdHTXNaOEpBS28w?oc=5",
+   "data": "2026-12-28T16:06:42+00:00"
   },
   {
-   "titulo": "Camaçari avança em obras de infraestrutura e amplia investimentos em habitação em 2026",
-   "fonte": "Revista Metropolitana",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWhMUGV1REN4a3FxZDBWT3hWMGIwNlVXbHZwVG9rcmJHUk1QczRzYkNnanFrb2xYbDBFbGlKTXdtOXM0RGxHdW5MVU9CWTI1QkJsdHdnT1cxbnlyTkV1NXFiVjIzSFlpTEhEQUFNRFFiMENLVEFHRHZYSlB1TG9TLUFnSEMtVGk2SHljaGtUSjFRVFpOOXVveDFRSFJPRWsyVGlBV0MzVDg0Ti1KODhmOUREWWVYQ2p3X2lpVkg3M1RxdVo1bFMzaWFfN2lsR0EtaUE?oc=5",
-   "data": "2026-12-27T22:28:00+00:00"
+   "titulo": "Dólar hoje mantém alta após ataque dos EUA contra Cuba",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXdXRk9nQ3RCeUJ5b2hqS2FkQWR5QXlSOWtlZG9sOW1adWxfNmVzQ3F3WXdTLW8zdHl4N1VWOG9odURNNC1Za0RIaHNwNmZuMlNDeHRsbUJ5QXI5bnN6dDllT1NoRG9rS1BZUmIwY2Jkb2Fnek1mRy1pRVhKNl9WNFJBRDVYaHVGRVRyQlFtMnA4M0VNOVZsTW1MV29NYVnSAaQBQVVfeXFMTkdsREtxZEEzS2dNbGxfdjJtaENpYVd2UnVJckREV1dBRWE5YTY5Zjc2Ul9lOGpkQUxiY0UxOVVaZGZidGpTSEp6eWNuNFd6U20zdDRjQ25Wb1RTYkxIVlF0RVZIcFBHUFlJeUd2eFltWjV0b2lNU2tYV0psQ3dWSmRlUlo3X0EweFh6WXlrRk5ubzRqZFlBWE4xVDBWNThZU3hFVUg?oc=5",
+   "data": "2026-12-28T16:04:24+00:00"
   }
  ]
 }
