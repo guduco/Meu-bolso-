@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T00:21:40+00:00",
+ "atualizado": "2027-01-01T08:06:32+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Poupança perde de novo para o CDI em 2026; veja quanto rendeu",
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX29sYjdQLU1BbFBxU2cxV3ZZWklEbURIV0MzekszVWIweFl6Sk4zUlQ5SWZOR3JHdm40M3R5RldhVkM4OF8zZ0NXRmZlUjM5cEhXcUlZUWJQdWdDbTRFaUd1VnZmcUtwRUhaRGg2XzY1TUFoMllCZ2N3SXR6Rnkwei1KRGtWS2Y5bVlWbjZ1TE9PQkZoRmtzVEg2M1M1eVhhcGFtaC1MUExaTmo3ZTA4RWVRY21rRFRz?oc=5",
-   "data": "2026-12-31T23:19:16+00:00"
+   "titulo": "Índice do dólar sobe 9,3% no ano, registando o melhor desempenho anual em mais de uma década",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNekFTZzNLaURwdWJ6cm8yaUxQUmJSQ2xTX3ZvVGMxMmNKbnhRTUFvQVlpQ0lhSXpwd3RsQjJDYlN2YS1UUTd2OWJTS3lWV1FaTlphcC0yTVRLQXB0ME5SajdWVFdXXzBxc1I2S3B5V1kwTnVNRldrQ2JNanJUdWRHb0JMcEY3ZV9oZ2FnWXVwa3BuWUhvc2R3eHBtUVZod0RoeHE1QzhUSHlQUVV0NEd1ODV2alZMeDlzbW9Wal9pSmdkcFdQYkdoVnluMm9lOWZDX3JjaWFWRzVMSlNtZzJRYXpQSEp0alE?oc=5",
+   "data": "2027-01-01T07:53:19+00:00"
   },
   {
-   "titulo": "Orçamento de MT prevê R$ 5,85 bilhões em investimentos para 2027; veja áreas que devem receber mais recursos",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcFItNEJmRUlVdGpfbmFQUnZIUWdTYU9ocnlYMkZyM2ItQklYUk9iXzFIUFFMSW9uSjNnWEtmME5oTW1abzdacFNoNjYwUzNpX1FNMzhJVUY0YUljY2doVmNiRjFJZWR0RkZMUnpEMWZoNWZKOWhPUC1XenlUVWdFQWhqZjliQlBIdkduemEwZ2dJZlEtbm1NbGJpdXV3dGNBTV9zQUYySHphN1U4STNYU0hsUmw1NU1JbmtXRjliN3UyelJIWHpVN0htQmdVMEgwYVljdVpHOTUyQ1lTMU1lOTVBMXoxVDQ0amFjSHRGLWk5djlxNC0yUS1R0gGIAkFVX3lxTE1fUzREVTN6S3NpQ3FBYUh4SExpVzh2dnl6TDdHbjBvSUxvSFg0UXlpNWhJdXlCRmE1aGY1RDI2eloyRHN6dzJPaEdMOHRoRXNqQ2IwSU1fdEF0eWJLZGVWLUlaNXg4c2U0cl9oV1JxSHdudUp1b0duc1VDTEJodmVZZ1lvRUMtdEdYaDZLOEdBMzExS25DZjhOd0k5SGZ6T0ZGaWNuX2NVTU50RFNuSmxpUExCYWstajN3Mk5zSU9wMWtORkRYZkpqal9VaU5CTzJQN2dXWGlHRlJ6ZXlMb1VKNUoxRnJnMnZfaWN2VnM5dXFPeldEbi1YOExRUG9Ob2VIamJUb3lZOA?oc=5",
-   "data": "2026-12-31T22:57:50+00:00"
-  },
-  {
-   "titulo": "Poupança rende 8,24% em 2026; R$ 10 mil viram R$ 10.824,20, menos que CDB e Tesouro Selic",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93eXZBOVNEV21INzQzT0ZuYkVKb1FsYkRhajFnZ3hBaEZqVW1xWnJ3Um0taW5hOGI0MGs4ZnFXRWNadU9HV1J5T2syS3VpV2lMdmFfNEoyREk3QjdFTEg5QVI5ako4eS12?oc=5",
-   "data": "2026-12-31T22:57:28+00:00"
-  },
-  {
-   "titulo": "Dólar canadense encerra 2026 em baixa, com queda de 5% no ano",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFlmeTVsckQzUG51anBEYWx4VzBIR2tkYmRNV0lQcjB3NTlyblBpUlJ2T19pb09fU1o5MjNwMzdiRm1CNmxzMk9WUldCRjk3Wk1LMDBaUkVEbWVSd00xaTcwUzNpd0NVa2tBb0ZKN0ZQUDVJakpYUnlkcUMwT213R090SkdLeS1OZUVEZmt5bTlOT2l1U3oyZGRGZEJaWWIzMVVYMGp0U0hJUEhm?oc=5",
-   "data": "2026-12-31T22:57:00+00:00"
-  },
-  {
-   "titulo": "Orçamento de SP 2027: governo promulga R$ 411,2 bilhões e prevê R$ 44,7 bi em investimentos",
-   "fonte": "Espaço do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ia2dZUExUZ245YlotVUU1Qi11ZnlGenVmNkNLVkZMWEVteXBmQWoyZzdxRHF0ZGxfcW0yandQMm1JTlhRaDI5Q1BURS1zRFBURzF0U2JueTF0SWJ4SjltSVRjcHFLWV9lS0E?oc=5",
-   "data": "2026-12-31T22:55:52+00:00"
-  },
-  {
-   "titulo": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQW84YlhFUS11TWI1cFdmaVR0YUJJMXVMcHRBc3dqZS0zNHcxa2lDc2FCaWRZRi1wbldBeU9RTDlpaHJ2TWRJZHhHeU02TDh0NmhJS04tYnVJTlI3bVEtQjNmOUMwR1ppUzd4Q2ZaajJnWG9zQl8wb0RqLWtzemV0dm42SkZjeXV1eHg2Zndpdmc4RkhBWThvaDFHX1d1cGhETmRicHlKTQ?oc=5",
-   "data": "2026-12-31T22:45:18+00:00"
-  },
-  {
-   "titulo": "Renda fixa domina rentabilidade em 2026 enquanto bitcoin amarga queda",
-   "fonte": "Jornal Metropolitan",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RVc4T2k2NXB3Z1FpUkJpUWx3MURxQUJlNVdDWjJmTWd6Wi03MEd5b1gtNE9KNk96SVU5SVZ1T0lubmxUczZsVW40MnlZVlBUOWpTTW8tN2duZlI4V2JueERLcFprd09NZHp0My1zcHRaS2VXaEhheVIzUQ?oc=5",
-   "data": "2026-12-31T22:31:34+00:00"
-  },
-  {
-   "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5",
-   "data": "2026-12-31T22:12:06+00:00"
-  },
-  {
-   "titulo": "Peso mexicano registra desvalorização de 11,31% em 2026",
-   "fonte": "Tribuna do Paraná",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVklQamZpcmE3UFZhMzdobFhXTm5hdkF1ckZXb0pVUVNnVkh4aDhkYjJBeVIwNmFqUjdEeUNFS3VYZzZzajNyOXVzUUFBb0V5dkZzRkpLdmFhX1RkLWdMUWpNVTh3SWVVbHhIS2hzcW5RTnp2NzM2ZHNBQ21BbmZlRVYtODM0dXJqaU0yNTFmNFRIVWdRSkFuLXltY0JaYmtHMFlj0gGoAUFVX3lxTE1KYXlWTllucFhOSXkydHpZSWNBY3luLXJzTzB5bFFoRHZxSnBQd0EyRUg3NG90Nmxkd056WG03V0pWOHJ1ZDlPeE1FTWJjeXVVZno0MkJ5ZklWRVVReS1zbzdPXzExU0tZd1ROMnF2UUUtWHJkY3ctVFdJVXVwOU1qRndleHBTRExwYmE2UDJIOUd4eUo0YTFIY3JadVphcFFhaGhCVXBYTg?oc=5",
-   "data": "2026-12-31T22:07:00+00:00"
-  },
-  {
-   "titulo": "Peso mexicano fecha 2026 com queda de 11,31% ante o dólar",
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkhQdm1vTU02SjBaQ2hPRzhVU25KS2NUWnNtMFR4NUdGSXQxUzU3eklaVm5pMWlmdHZmU0Y1b2lMQm1GYjhYNFp6NHpLclB1NzJnbkRPczZGeEpMQUs2RzRiOFY0UW1zNUdmRUpjLUVPWW5Dd1JOaXpzc3QxSF9jWXRWbWs0dFU5Z2RMSUktSU94ZUZScWtpeHUtOS1uZFVId2xtYVEyN01vLUtGNUdBUzB5MDc0aWNFQmtpdzF3TzRybDJFWGtybDJHTEdBUE1wU1c2TVFxMA?oc=5",
-   "data": "2026-12-31T21:46:00+00:00"
-  },
-  {
-   "titulo": "Ibovespa caminha para fechar ano turbulento no verde, mas desafios de hoje pavimentam estrada para 2027",
+   "titulo": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
    "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHdNS3k2QllBVS1RRzFZMnlSVkc1TW1YczFNMU1zYmdFdUl0TjJsNkJVOXBOM1dEa0RFNVpwOUVkSG9UaUVaMVU5V05iZlloWThpb0E3S3NPUmo0eTktYWVMbjUzZWxVVnNtOW9PTGVfMDRIUFBKUk52aEI4cFY5S0ZkemRTcmcwMWxscEY0eGcxaDk4ZWFNZlNkOHNWOGx2bi0tSVo0dHRxcU5OWld2QVE4MW94M0FYMEdZMG1FZVpHaEVnUGZHUTFqVlNKVXg2bmRBMDA1cmUyV0hGYUl4Z2lUMVdCd01WcFRB?oc=5",
-   "data": "2026-12-31T21:42:28+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNGZ0eGlYREJyZTJXWnYwY3hyNlY3QXlPNlFiM2VBSnA0SktHQjJodjlfQWRWbGw5U3BxODQ5V2p2b2EwRzI1ZkR0T2g1REZlbGxKOXBUQkQ0VnF4WTc3QS1Tc01RV3dTMmt3al9pQU5CZDJpSG43YTlDY0ZCTTlhRGozZ2d1YzlDQWZIbkY1WkEwcWlSS18tQkNzbFJnNzRCdmhHX0FHTW1pY3E5VjZVSW81NW9HVFA2S2ZOaVluTEk1ZWI4cV9JX0Q3R2d0a1R1ZGVEeWMxWU9jekJ1T21tNjNSUEFfNnhUZWVR?oc=5",
+   "data": "2027-01-01T07:10:35+00:00"
   },
   {
-   "titulo": "Melhores investimentos para 2027: o que o mercado espera",
-   "fonte": "EBC Financial Group",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckFRd05QeWtBVm9rRHJVOW1JbUVsSHRKVFU1VkwtTW0tYXZ4REJ2RUh4VDd4cFJoRlNOa3dNSGNPdkk1X08xQTRtcDQ4T0UxWTA5MEdaSXJNdGNCc1BuUDlDV1JNUmd3U2RJX1UzMjBXanFxdk1FeC1fTkJNS3U1YTBzeDdIajlZZjA2Mw?oc=5",
-   "data": "2026-12-31T21:36:00+00:00"
+   "titulo": "O ANO DO PRIMEIRO TÍTULO DA CDB | Copa do Brasil Feminina",
+   "fonte": "OneFootball",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaW1HYkhKaTAwZ3VVdHpZLTlWY2RCU1ludDNkSVpjbXp3UjVPWFVBX3NhS0ZqWDlsQ3huSVlfaHZuVWtETDNqTS16bm9Mdlg2dWl4NUtnRjlNRUF5YzB3Q2Nhc3B5X2FnTDlybENaMzczMGZ6TGNTaFR5SXRHN01oTlpUdjBKXzRkaTFfeGJSRi04U2FhdzQ1eGF6ZWhDM0g0Rmc?oc=5",
+   "data": "2027-01-01T06:03:55+00:00"
+  },
+  {
+   "titulo": "Ibovespa escapa da queda puxado pela Petrobras após ataque dos EUA a Cuba; dólar sobe",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaUNyOHJIVzA2bU4tc0ZOTXowRlFqZ0stVFloeGV2NzQxcWVOclhROElQcTh6VXdUby01WmE0Q3gtdzNXVWdlNlhCQ2dwUjl4Y0FhUVdObVE2T1JLV3pqUXdEbUNEcklHcW9ubjJxdU5IcG1CcGZIeldfa2F1MzZib0Zva09mS3R4THpBTFN0dFI5UTV0UlpCVmpFX3FRWTlQX3B2eWV6M0E4OHlQcUpjNGNrcURnX1JtWlYxQTRwQ1hFSy0zZkZERm5SU01ZQmdMaDU1WkhwZkVLXzJzcnVpS2h0UWZCSDUt?oc=5",
+   "data": "2027-01-01T06:00:01+00:00"
+  },
+  {
+   "titulo": "Investimentos públicos do Ceará ultrapassam R$ 7 bilhões e batem recorde em 2026",
+   "fonte": "Ceará Agora",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakwwUXhJbEViU1JMYk9Qc2JaNkU4bmZuVVVERExUN0lqTjFNUWFtOEpjV280QXA3OEJGZlNHVE9jNU5sNzRLNDk3dXF2UTVuX0wzVTFzYkx4MWotNnRXYkY4bU03TU9kN25oMUFheTltZ1RzRmw0TDRNb01wVzZFekRaLVJtMGYwckJMV1FET25laUlMcGtpZU43T3I0Mm5YUzVaWk91UngzQQ?oc=5",
+   "data": "2027-01-01T05:22:45+00:00"
+  },
+  {
+   "titulo": "Feijão sobe quase oito vezes a inflação e encarece o prato nacional",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1B5eGlFRzFwck5SeC16eFRaTTRXQ1d6eEJhVDE0VmJKT3U3aTh4ZndEOGJ6ZklmdEFsRDFqV0k4ODR0RjJ5U1FRQTQxMmtGbjVwdE5pS0l6TXZxVWxIc1F4dkVMaVlWUTFVeGdqTjJta1dxbW9NX3NrNTZJSW42OGJIaWlac1EtNWVoZDlJY0lBYTNiR2lWa3dCTkY3X3JESGtLX3FfcEZDZ9IBrwFBVV95cUxNY2dzdDllVzI0Z0szYm1keURHeWc2MG9rZTBSNEN0Q00wNW1ZWTRJNm1aSkpjSHR4OVdwNVludTVWdWk0Z2pxOEt1U09ObDREY29adGJvSGxPLUd4VFkxa2JKZTRnZ2pqTUlpY3p6eTJ1MlZQOG9hMUJUNGVOdENpQk93UWNNYjd1SWQ1d2dVbU11QkVYQVk3THdkeUNtRm1MdzYydTg4MzRJWHVVMHNJ?oc=5",
+   "data": "2027-01-01T05:00:00+00:00"
+  },
+  {
+   "titulo": "1 USD para UOAF - Dólar americano para United Oil Asset Fund Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLZ1NlZng4eEUwYkNxMHh4bTd5dlN3VjdEU3ZFZWM0bDdoazFfN084amlYMHhHTV9NWnN1MmZyS1dyaXpBN0VuZzNkZ1BfajZKNUt6aHk0UTVlQ2JRY0FOcFlOX1VwY191bTM4?oc=5",
+   "data": "2027-01-01T02:46:50+00:00"
+  },
+  {
+   "titulo": "Bruno Reis descarta aumento de impostos, defende \"reajustes\" pela inflação e cita devolução de R$ 46 milhões da Câmara",
+   "fonte": "Política ao Ponto",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3gyYWptNW1Uc1N5V0w3cThrOTctV3g3ell4cVZRclBFajZkY0pRQTZuQkRYT1M4LUNTMjhKQTNUVFEweTlWRHZLYUZsVWg2NmJRak80X0xHbnZQblZEeFl5eEhoczBLckdvU2ZFX2dpYTJYel9FWDBaeWszcmF2ckZaUVdZVk1wMTdQNDdPRTZQXzRfZWxiMVd1Tm16aXppdmx2bkh4MTVsT1pISVhIUGVWa210QmE2RVkwb2JIR0FZRVphQl9pdzd6VDFEMnlMdnI2VFVfV1VhSl9Od1hZ?oc=5",
+   "data": "2027-01-01T02:45:01+00:00"
+  },
+  {
+   "titulo": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72",
+   "fonte": "Drops de Jogos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdmUxek80dWtHaU96SHk2UHVzQzZ6RjRyYjhsVGhIaWVYbl9GdHI1eEY1NHB2WkxDR0Q5Qy1SNGhnV0V6ZWtRUndSZlFPLWl3Zk80WjB1SVFLSkxiRnFtU2tFblVCUE9EZFpBWmY5YmhUX0xqbmk2cG5nUTA1dzlLTTBVN2FqV0ZBVzZiSUNxVQ?oc=5",
+   "data": "2027-01-01T02:39:48+00:00"
+  },
+  {
+   "titulo": "Boletim Focus: mercado encerra 2026 com projeção de inflação acima do teto da meta e juros elevados",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPV1d5d3BVcDFkejRlMTdRVThVYnU5QVZCS0lQbGlseTZKRUtmd1ZROXhwU2h3WGFsY200dGQ0ZWZOM2hNYk9oVlJDTFI1SkZHVlBsSUFDRHE3MWVDN1d3clI1cjdvR20wSmp3S1NSUnlXcWtuR2xWTGRuNnpHMWVEclpfRDZFTFBldE5ERnloQVBWRUxLV3QxUnFKaXY2ZGZzNE5zdG9lTmQwcnZWQkhxS0RiYi1iakNURFlrZ2FFbzU1UXotcDJRc21Xc296ZWpJSHZUWmhQc1FqTGhHYWhSSnkwT19rWDlfUFBfcUFUOXhPMzhmX1dJQw?oc=5",
+   "data": "2027-01-01T02:24:35+00:00"
+  },
+  {
+   "titulo": "Ibovespa seguia em direção a encerrar 2026 no azul",
+   "fonte": "Acia Araçatuba",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIczJSRW5LUGtzX3NIX2Z4VzdDTUR6TzJod2VXaW95ODJORlhVZ1NDRGN2RnlXY2ZWaHBSZUFlQzQ5QnhPWl9UM2JQWk1iNUNHd0tXbkdvb3JyTkZRMTJjMmkyQnlGVmw0MUNRZW9UWjEwTTlDNDh6Z1NLcw?oc=5",
+   "data": "2027-01-01T02:13:16+00:00"
+  },
+  {
+   "titulo": "Comércio em alta e novos investimentos aproximam China e Brasil e beneficiam população",
+   "fonte": "南美侨报网",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeklrM1VPRXVWLTdnZ0dXWjIxX3NBbVBCT1ZEVWRXN2x4MlgyWjFQR0FiZWVHVlE5ZDBiaHprYmRiaVZnV1dweTJqcktLWVh6RUYxM18zY2JwejgxUlZxSVFNem93cmEwMjBSY1I0MHFBV1VvVk9pYmpxekdHdkM3ZFdIdXlmSktLdEE?oc=5",
+   "data": "2027-01-01T02:07:30+00:00"
   }
  ]
 }
