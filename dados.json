@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T18:38:26+00:00",
+ "atualizado": "2027-01-01T00:21:40+00:00",
  "indicadores": {
   "selic": {
    "valor": 13.75,
@@ -7,7 +7,7 @@
   },
   "cdi": {
    "valor": 13.65,
-   "data": "29/12/2026"
+   "data": "30/12/2026"
   },
   "ipca12m": {
    "valor": 4.82,
@@ -17,76 +17,76 @@
  "cotacoes": {},
  "noticias": [
   {
-   "titulo": "Prefeitura de Hortolândia solicita investimentos da Sabesp e orienta uso consciente da água",
-   "fonte": "Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVFBQWJMT2RfUDhFbXNOVEpMcVVGN0hiSnhhRUhUUkd4ZDJZdlJnWVpBWW1vc3Q2Szd3aDIwZDQ4UUNZMzlwaTFpdEdySjJNTDNrYmJNWnpQN3RxN2Y1ZFFWeE9kRlZVaG9tOFBHMlFoM05qU0s5UGZqWlFzdWpJOHVuWEJYaGZ4WlE2ZzJUUlp4NDRHR1I3Y2g0VEhoUkppeWt6blZzZS1qV25Qbmp2bHNKTUxmaU8xU1NxaTlzNm9vVi1kRGxaUVNB?oc=5",
-   "data": "2026-12-31T18:29:26+00:00"
-  },
-  {
-   "titulo": "Com R$ 104 bilhões em quatro anos, Governo de SP consolida ciclo histórico de investimentos",
-   "fonte": "www.agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVFUUDFJSlBhRzVobTVHQUZKTUE2N0x0azNaTmR4eFJHR2o2LVphQ1J3M1VQbENUS08xaGRQN1kyRWE2cW1LaGdwSExmendDZ29KbEZhSXVQa3RuNm5pWmEtemlfYUl2MWdUeXNpdmtGeWhUMTVDQlJjektlUHNpRGhnRXd2RkRLUmxDUXl1cWFYQ2pwZ0NlM2J2bnN4dmhPX0ZVV2E1aXFZRHBiQzVBaWNpTGZEb3NNdjlvWUYzR0htSWl4TVdQendn?oc=5",
-   "data": "2026-12-31T18:28:11+00:00"
-  },
-  {
-   "titulo": "Câmara de Mesquita devolve R$ 500 mil à Prefeitura para investimentos em infraestrutura",
-   "fonte": "Jornal Bairros Net",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd1lySFdreE1jNDUyeWp1WHF1NVo2MU05Y29La05EOHJvMHNvaF9UeWFWdkx0Y2JwOTJoSW5GVEZfbEUtV0JrWHViQUE2MC0tSDYyNGRBODlQQ1MwVk1MckdaNV9kT2hXX1N2eWlncXRWejE0QlpGd3pvaWxscF9PMDFpVUgwRC1MOWthTkNJTURhaUVxV2Q4Tk00YmdhYmNfRjRQRUpGM1daWVNDX20zRUZfaXVMTDBYSTQ2dDlGNnFHSi13dmJwVmk2ak16Nlp6N2dsVQ?oc=5",
-   "data": "2026-12-31T18:16:19+00:00"
-  },
-  {
-   "titulo": "Leilões de transmissão podem atrair R$ 50 bilhões em investimentos em 2027",
-   "fonte": "Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWVSTE5MZjJHcjRCTlA3dE1HTDYtdXBWSkIwRGd0YlZaNUo3WGVXSnU4c1FrZHZPN1Z3d0ZWQW8xb3ZpNEc3aHZBWHpqNW9QOXljR0F1TnI3WmxJbUtjQmpjUHF5N3lxa3ZJVEVvLVlNcVNLS1JDVUhlVkdhdmlkVVA5TzViNWFabkp1ZHFoemlPYkpVQ3ZicTNTREM2YV81SEtYbFBuSVd4bVhE?oc=5",
-   "data": "2026-12-31T18:10:09+00:00"
-  },
-  {
-   "titulo": "Inflação da Argentina de Milei estaciona perto dos 31%, seis vezes a do Brasil, mesmo com consumo em queda e recessão",
-   "fonte": "Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rU3B1MkF6Y2xiX21EWUhIUlhJMVF3V1ZiYkFqendnR0pIWk1PN29sN3dXdC1RdHQ0QlV6LXVreWEzVlRjZzRiNE5lYlZuZDljQzdfanBzQ09pbWFnUDU4Qzd1M05OaUVRNnVmUERUUWwwckVzcEE?oc=5",
-   "data": "2026-12-31T18:07:42+00:00"
-  },
-  {
-   "titulo": "Governo de Sergipe",
-   "fonte": "www.se.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2NqZU90anV1NHhNRWYzMm9pVVN6QjFKSk44YWE4X0l6VWZ1dDJHTTdzY1ltQ3NxQmNvQndYckRsbWM5ZlpwNmU1QklFT3VKRVkyVHVVYk9nR3p6Wi1xVUw0bWVXaXVMVndXR1R1aUdZc2F2UVNRSGcwbjdrUjdlRU5KdjQ4cWR3TGZxUmd5OTdCSTNzZzhPUTVQU1VZaTBsQkN1Q2lOalFMWDBzaFBfMngtQVdGVWtjaEt3MXJTYjhOalM3TGwtQzJ6TXpiMUUwbDJmR0F1UmgxY2lmcmJ2LQ?oc=5",
-   "data": "2026-12-31T18:00:00+00:00"
-  },
-  {
-   "titulo": "VEJA DICA DE INVESTIMENTOS PARA O VENCEDOR DA MEGA DA VIRADA",
-   "fonte": "Bahia Econômica",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmdZelhMRkNQYXdiRkU4a19aektUNndhS0lnZzFKTkVDZFVNWnUzRnZIVnBncjFPeVJINFFsY2pidUpmNW1yenJNY3BtV080UmhFbko1N1pYcEs1RFNIRFlDMXFJLTVveFNhS0tseVlFOVdWaGY3MjRjbXEwcVF1eHVRcDZHa1pCUDNlZ2d6M1J0WVMyRWoxeDlJVjNVX1ZYUTJDU0RSU1k2Z2xuT2FiamJZQQ?oc=5",
-   "data": "2026-12-31T18:00:00+00:00"
-  },
-  {
-   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-   "fonte": "Jornal do Commercio do Amazonas",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkxQMWl4SUMyN0dXandBNm5GTFk0MWhUYU85WHZKNWxyV1hfa09QcDNQWVRBUXVOc0tTWERpR0Z2bmFiTVVkS1NYbG1ONnN0RWpQSUhzazdJZ2RIQzBPRjNzMTdmSjI3OW9iRGQ4Z0w5eFMxN1kwbFJKUXMydmotMzZHa0RtMGQtbGhBQko0VElBbG54NGVoQUdn?oc=5",
-   "data": "2026-12-31T17:26:11+00:00"
-  },
-  {
-   "titulo": "Bolsa encerra 2026 com alta de 4,33% e dólar a R$ 5,73",
-   "fonte": "R7",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWVpVVRvYXNwRkptRjVrYlFSMnByN1JFSWhnM1ZacHpxZ2FmZ1dkZjFhOU51cnRHX1dOM29ja2doYnowdFhqLTJ2c3hYaVAybUFJWnhzVzAzbzNOUmJBQ2M5ZVJxQXdELXI5OXotSWpwR3BfN1c5eS1rTVc0OVBOYVZkNDNBQUdCbTlnemlfQzdzeFRGcXRfSFJrdndtelVJVnQ4Q21xWm1qeTdFclJGdGVZY3lOSlU?oc=5",
-   "data": "2026-12-31T17:26:03+00:00"
-  },
-  {
-   "titulo": "Fundos imobiliários: o que esperar do setor em 2027?",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVFRdUZNQXd6NE9ORzlfNDZWSUVRMFIzTXVkTENMMjRaU3haOEdDSWllSXo1WGx6d1dfNjR4eVItVHRwWFJ3dEVTZjg3YmxEb2xDZnk1TmdUUDFFOFBudndDZ1NOam1lZF9FQktYSW9QN3ZtUmJUZmNsWlNSWnNjS19yMllhU3RHR1E?oc=5",
-   "data": "2026-12-31T17:00:00+00:00"
-  },
-  {
-   "titulo": "Ouro e bitcoin afundam, mas Tesouro Selic lidera em 2026",
+   "titulo": "Poupança perde de novo para o CDI em 2026; veja quanto rendeu",
    "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWxyRm84U091ZHFvYlhZR0sxcXlBNllPX1g3NVo2ZmpMSTJWek8zeGRjbDVnYVhnZVBzS2NRTXctT2djNTVmZzhuelEyRDAzNEtjVXh0c3BaUV90RjdSdVl1Y3VHeERyVzI3WGF4UGZtS09wQzNaQm5KUThLVVRheUEydzRra2Z1UWtlWGVYMlBIaG1vZEEwZFVrOWMxR0xnc2JLdDFPOUVNTlVBeHZISUxNa1d5UQ?oc=5",
-   "data": "2026-12-31T16:39:16+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX29sYjdQLU1BbFBxU2cxV3ZZWklEbURIV0MzekszVWIweFl6Sk4zUlQ5SWZOR3JHdm40M3R5RldhVkM4OF8zZ0NXRmZlUjM5cEhXcUlZUWJQdWdDbTRFaUd1VnZmcUtwRUhaRGg2XzY1TUFoMllCZ2N3SXR6Rnkwei1KRGtWS2Y5bVlWbjZ1TE9PQkZoRmtzVEg2M1M1eVhhcGFtaC1MUExaTmo3ZTA4RWVRY21rRFRz?oc=5",
+   "data": "2026-12-31T23:19:16+00:00"
   },
   {
-   "titulo": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkd0TlhqLUhUYTZjQWJPbWVsNGFWQ2JEUm1EcUV2SU1tYm1SbWRiN0h6YXdLLTB2N3hpOHFPQ3Bkb3BfNEwweGw4Z2tBMkJlVHlqaS1JQTdLUDN0b2ZiOE9rR01RbXRkMzVIRU9BY3o5R1RISWpnekVPX3VtRjRmQlNQWktHZWdsbzNnazkwSEtZTUt4NXMzXy1WTHZQcTZRQ2JGa09peWUtYkdQLUJoSHhsWUV4TXVaR2sxNWhR0gHDAUFVX3lxTE9lMlg0ODNidlZhUmg2dkp4RWR0bTV3dVUxWGZSU0VGMEQzUk5lSDZzbGozbTRBU3VzVVBLMU5SRDN6WWs0bVctTkJFMmJtVHlRRV91a29sWElqY3dlem9sZ3NiZ1lWSHFBd1N3M1MtTnFoUXFWT3pVTHVoazUwMTl6eFBtMnRhTVMyV3JHS2pUYmxoWm1YY2dGVEYzcW8ycjlCVDFUano4UjEyN0trTWM3dlhqNVVyeHZkT1Fzd1RidU9Lbw?oc=5",
-   "data": "2026-12-31T16:39:00+00:00"
+   "titulo": "Orçamento de MT prevê R$ 5,85 bilhões em investimentos para 2027; veja áreas que devem receber mais recursos",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcFItNEJmRUlVdGpfbmFQUnZIUWdTYU9ocnlYMkZyM2ItQklYUk9iXzFIUFFMSW9uSjNnWEtmME5oTW1abzdacFNoNjYwUzNpX1FNMzhJVUY0YUljY2doVmNiRjFJZWR0RkZMUnpEMWZoNWZKOWhPUC1XenlUVWdFQWhqZjliQlBIdkduemEwZ2dJZlEtbm1NbGJpdXV3dGNBTV9zQUYySHphN1U4STNYU0hsUmw1NU1JbmtXRjliN3UyelJIWHpVN0htQmdVMEgwYVljdVpHOTUyQ1lTMU1lOTVBMXoxVDQ0amFjSHRGLWk5djlxNC0yUS1R0gGIAkFVX3lxTE1fUzREVTN6S3NpQ3FBYUh4SExpVzh2dnl6TDdHbjBvSUxvSFg0UXlpNWhJdXlCRmE1aGY1RDI2eloyRHN6dzJPaEdMOHRoRXNqQ2IwSU1fdEF0eWJLZGVWLUlaNXg4c2U0cl9oV1JxSHdudUp1b0duc1VDTEJodmVZZ1lvRUMtdEdYaDZLOEdBMzExS25DZjhOd0k5SGZ6T0ZGaWNuX2NVTU50RFNuSmxpUExCYWstajN3Mk5zSU9wMWtORkRYZkpqal9VaU5CTzJQN2dXWGlHRlJ6ZXlMb1VKNUoxRnJnMnZfaWN2VnM5dXFPeldEbi1YOExRUG9Ob2VIamJUb3lZOA?oc=5",
+   "data": "2026-12-31T22:57:50+00:00"
+  },
+  {
+   "titulo": "Poupança rende 8,24% em 2026; R$ 10 mil viram R$ 10.824,20, menos que CDB e Tesouro Selic",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93eXZBOVNEV21INzQzT0ZuYkVKb1FsYkRhajFnZ3hBaEZqVW1xWnJ3Um0taW5hOGI0MGs4ZnFXRWNadU9HV1J5T2syS3VpV2lMdmFfNEoyREk3QjdFTEg5QVI5ako4eS12?oc=5",
+   "data": "2026-12-31T22:57:28+00:00"
+  },
+  {
+   "titulo": "Dólar canadense encerra 2026 em baixa, com queda de 5% no ano",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFlmeTVsckQzUG51anBEYWx4VzBIR2tkYmRNV0lQcjB3NTlyblBpUlJ2T19pb09fU1o5MjNwMzdiRm1CNmxzMk9WUldCRjk3Wk1LMDBaUkVEbWVSd00xaTcwUzNpd0NVa2tBb0ZKN0ZQUDVJakpYUnlkcUMwT213R090SkdLeS1OZUVEZmt5bTlOT2l1U3oyZGRGZEJaWWIzMVVYMGp0U0hJUEhm?oc=5",
+   "data": "2026-12-31T22:57:00+00:00"
+  },
+  {
+   "titulo": "Orçamento de SP 2027: governo promulga R$ 411,2 bilhões e prevê R$ 44,7 bi em investimentos",
+   "fonte": "Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ia2dZUExUZ245YlotVUU1Qi11ZnlGenVmNkNLVkZMWEVteXBmQWoyZzdxRHF0ZGxfcW0yandQMm1JTlhRaDI5Q1BURS1zRFBURzF0U2JueTF0SWJ4SjltSVRjcHFLWV9lS0E?oc=5",
+   "data": "2026-12-31T22:55:52+00:00"
+  },
+  {
+   "titulo": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQW84YlhFUS11TWI1cFdmaVR0YUJJMXVMcHRBc3dqZS0zNHcxa2lDc2FCaWRZRi1wbldBeU9RTDlpaHJ2TWRJZHhHeU02TDh0NmhJS04tYnVJTlI3bVEtQjNmOUMwR1ppUzd4Q2ZaajJnWG9zQl8wb0RqLWtzemV0dm42SkZjeXV1eHg2Zndpdmc4RkhBWThvaDFHX1d1cGhETmRicHlKTQ?oc=5",
+   "data": "2026-12-31T22:45:18+00:00"
+  },
+  {
+   "titulo": "Renda fixa domina rentabilidade em 2026 enquanto bitcoin amarga queda",
+   "fonte": "Jornal Metropolitan",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RVc4T2k2NXB3Z1FpUkJpUWx3MURxQUJlNVdDWjJmTWd6Wi03MEd5b1gtNE9KNk96SVU5SVZ1T0lubmxUczZsVW40MnlZVlBUOWpTTW8tN2duZlI4V2JueERLcFprd09NZHp0My1zcHRaS2VXaEhheVIzUQ?oc=5",
+   "data": "2026-12-31T22:31:34+00:00"
+  },
+  {
+   "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5",
+   "data": "2026-12-31T22:12:06+00:00"
+  },
+  {
+   "titulo": "Peso mexicano registra desvalorização de 11,31% em 2026",
+   "fonte": "Tribuna do Paraná",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVklQamZpcmE3UFZhMzdobFhXTm5hdkF1ckZXb0pVUVNnVkh4aDhkYjJBeVIwNmFqUjdEeUNFS3VYZzZzajNyOXVzUUFBb0V5dkZzRkpLdmFhX1RkLWdMUWpNVTh3SWVVbHhIS2hzcW5RTnp2NzM2ZHNBQ21BbmZlRVYtODM0dXJqaU0yNTFmNFRIVWdRSkFuLXltY0JaYmtHMFlj0gGoAUFVX3lxTE1KYXlWTllucFhOSXkydHpZSWNBY3luLXJzTzB5bFFoRHZxSnBQd0EyRUg3NG90Nmxkd056WG03V0pWOHJ1ZDlPeE1FTWJjeXVVZno0MkJ5ZklWRVVReS1zbzdPXzExU0tZd1ROMnF2UUUtWHJkY3ctVFdJVXVwOU1qRndleHBTRExwYmE2UDJIOUd4eUo0YTFIY3JadVphcFFhaGhCVXBYTg?oc=5",
+   "data": "2026-12-31T22:07:00+00:00"
+  },
+  {
+   "titulo": "Peso mexicano fecha 2026 com queda de 11,31% ante o dólar",
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkhQdm1vTU02SjBaQ2hPRzhVU25KS2NUWnNtMFR4NUdGSXQxUzU3eklaVm5pMWlmdHZmU0Y1b2lMQm1GYjhYNFp6NHpLclB1NzJnbkRPczZGeEpMQUs2RzRiOFY0UW1zNUdmRUpjLUVPWW5Dd1JOaXpzc3QxSF9jWXRWbWs0dFU5Z2RMSUktSU94ZUZScWtpeHUtOS1uZFVId2xtYVEyN01vLUtGNUdBUzB5MDc0aWNFQmtpdzF3TzRybDJFWGtybDJHTEdBUE1wU1c2TVFxMA?oc=5",
+   "data": "2026-12-31T21:46:00+00:00"
+  },
+  {
+   "titulo": "Ibovespa caminha para fechar ano turbulento no verde, mas desafios de hoje pavimentam estrada para 2027",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHdNS3k2QllBVS1RRzFZMnlSVkc1TW1YczFNMU1zYmdFdUl0TjJsNkJVOXBOM1dEa0RFNVpwOUVkSG9UaUVaMVU5V05iZlloWThpb0E3S3NPUmo0eTktYWVMbjUzZWxVVnNtOW9PTGVfMDRIUFBKUk52aEI4cFY5S0ZkemRTcmcwMWxscEY0eGcxaDk4ZWFNZlNkOHNWOGx2bi0tSVo0dHRxcU5OWld2QVE4MW94M0FYMEdZMG1FZVpHaEVnUGZHUTFqVlNKVXg2bmRBMDA1cmUyV0hGYUl4Z2lUMVdCd01WcFRB?oc=5",
+   "data": "2026-12-31T21:42:28+00:00"
+  },
+  {
+   "titulo": "Melhores investimentos para 2027: o que o mercado espera",
+   "fonte": "EBC Financial Group",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckFRd05QeWtBVm9rRHJVOW1JbUVsSHRKVFU1VkwtTW0tYXZ4REJ2RUh4VDd4cFJoRlNOa3dNSGNPdkk1X08xQTRtcDQ4T0UxWTA5MEdaSXJNdGNCc1BuUDlDV1JNUmd3U2RJX1UzMjBXanFxdk1FeC1fTkJNS3U1YTBzeDdIajlZZjA2Mw?oc=5",
+   "data": "2026-12-31T21:36:00+00:00"
   }
  ]
 }
